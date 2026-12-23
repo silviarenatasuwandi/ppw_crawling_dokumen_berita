@@ -1,0 +1,236 @@
+{% extends "base.html" %}
+{% from "_macros.html" import icon %}
+
+{% block content %}
+{% for message in errors %}
+<div class="alert alert-warning" role="alert">{{ icon('info', 18) }}<span>{{ message }}</span></div>
+{% endfor %}
+
+<section class="page-intro">
+  <div>
+    <p class="page-kicker">Sumber Data Penelitian</p>
+    <h2 class="page-title">Crawling Berita DetikSport</h2>
+    <p class="page-desc">Pantau sumber berita, jumlah artikel tersimpan, status crawling terakhir, dan daftar artikel hasil crawling. Dataset penelitian Tahap 3 tidak diubah saat halaman ini dibuka.</p>
+  </div>
+  <div class="page-intro-actions">
+    {% if dataset_complete %}
+    <span class="count-pill count-pill--success">{{ icon('check', 16) }} Dataset Lengkap {{ articles | length }}/{{ max_articles }}</span>
+    {% else %}
+    <span class="count-pill">{{ icon('articles', 16) }} {{ articles | length }}/{{ max_articles }} Artikel</span>
+    {% endif %}
+  </div>
+</section>
+
+<div class="grid-2 crawl-grid">
+  <section class="card crawl-action-card">
+    <div class="card-header">
+      <div>
+        <p class="card-kicker">Kontrol Manual</p>
+        <h2 class="card-title">Mulai Crawling</h2>
+      </div>
+      <span class="badge badge-primary">Aman untuk Dataset</span>
+    </div>
+
+    <dl class="crawl-info-grid">
+      <div>
+        <dt>Sumber Portal</dt>
+        <dd><a href="{{ base_url }}" target="_blank" rel="noopener">{{ base_url }} {{ icon('external', 13) }}</a></dd>
+      </div>
+      <div>
+        <dt>Batas Maksimal</dt>
+        <dd>{{ max_articles }} artikel</dd>
+      </div>
+      <div>
+        <dt>Request Timeout</dt>
+        <dd>{{ request_timeout }} detik</dd>
+      </div>
+      <div>
+        <dt>Request Delay</dt>
+        <dd>{{ request_delay }} detik</dd>
+      </div>
+    </dl>
+
+    <form method="post" action="{{ url_for('articles.crawling_page') }}" class="crawl-form">
+      <input type="hidden" name="action" value="start_crawl" />
+      <button type="submit" class="btn btn-accent">
+        {{ icon('crawl', 17) }} Mulai Crawling
+      </button>
+    </form>
+
+    <p class="card-caption">
+      Tombol crawling hanya memeriksa ketersediaan artikel dari DetikSport dan tidak mengubah dataset penelitian.
+      {% if dataset_complete %}
+      Karena dataset sudah berisi {{ articles | length }}/{{ max_articles }} artikel, sistem akan menampilkan status bahwa crawling dilewati.
+      {% else %}
+      URL yang ditemukan hanya ditampilkan sebagai hasil pemeriksaan tanpa menimpa artikel yang sudah tersimpan.
+      {% endif %}
+    </p>
+  </section>
+
+  <section class="card crawl-status-card">
+    <div class="card-header">
+      <div>
+        <p class="card-kicker">Status Terakhir</p>
+        <h2 class="card-title">Status Crawling</h2>
+      </div>
+      {% if crawl_result %}
+        {% if crawl_result.status == 'skipped' %}
+        <span class="badge badge-warning">Dilewati</span>
+        {% elif crawl_result.status == 'urls_discovered' %}
+        <span class="badge badge-success">URL Ditemukan</span>
+        {% elif crawl_result.status == 'failed' %}
+        <span class="badge badge-danger">Gagal</span>
+        {% else %}
+        <span class="badge badge-neutral">{{ crawl_result.status }}</span>
+        {% endif %}
+      {% elif dataset_complete %}
+      <span class="badge badge-success">Dataset Lengkap</span>
+      {% else %}
+      <span class="badge badge-neutral">Belum Lengkap</span>
+      {% endif %}
+    </div>
+
+    {% if crawl_result %}
+      <div class="alert {% if crawl_result.status == 'skipped' %}alert-warning{% elif crawl_result.status == 'urls_discovered' %}alert-success{% elif crawl_result.status == 'failed' %}alert-error{% else %}alert-info{% endif %}">
+        {{ icon('info', 18) }}
+        <div>
+          <strong>{{ crawl_result.message }}</strong>
+          <div class="alert-meta">Waktu aksi: {{ crawl_result.timestamp | format_tanggal }}</div>
+        </div>
+      </div>
+
+      {% if crawl_result.collected_urls %}
+      <div class="table-wrap">
+        <table class="table-compact">
+          <thead>
+            <tr><th>URL Artikel Ditemukan</th><th>Status Dataset</th></tr>
+          </thead>
+          <tbody>
+            {% for item in crawl_result.collected_urls %}
+            <tr>
+              <td><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.url }}</a></td>
+              <td>
+                {% if item.already_in_dataset %}
+                <span class="badge badge-neutral">Sudah Tersimpan</span>
+                {% else %}
+                <span class="badge badge-primary">URL Baru</span>
+                {% endif %}
+              </td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      {% endif %}
+    {% elif latest_extracted %}
+      <div class="last-crawl-box">
+        <div class="last-crawl-icon">{{ icon('clock', 20) }}</div>
+        <div>
+          <p class="last-crawl-label">Ekstraksi artikel terakhir</p>
+          <p class="last-crawl-time">{{ latest_extracted.timestamp | format_tanggal }}</p>
+          <p class="last-crawl-detail">Artikel {{ latest_extracted.article_id }} — {{ latest_extracted.title }}</p>
+        </div>
+      </div>
+      <p class="card-caption">
+        {% if dataset_complete %}
+        Dataset saat ini berisi {{ articles | length }} dari {{ max_articles }} artikel DetikSport dan seluruhnya sudah tersimpan pada artefak penelitian.
+        {% else %}
+        Dataset saat ini berisi {{ articles | length }} dari {{ max_articles }} artikel DetikSport.
+        {% endif %}
+      </p>
+    {% else %}
+      <div class="empty-state empty-state--compact">
+        <div class="empty-icon">{{ icon('crawl', 24) }}</div>
+        <p>Belum ada riwayat crawling yang tercatat.</p>
+      </div>
+    {% endif %}
+  </section>
+</div>
+
+<section class="card">
+  <div class="card-header">
+    <div>
+      <p class="card-kicker">Hasil Crawling</p>
+      <h2 class="card-title">Daftar Artikel Tersimpan ({{ articles | length }} Artikel)</h2>
+    </div>
+    <a class="btn btn-secondary btn-sm" href="{{ url_for('articles.list_articles') }}">Lihat Kartu Artikel {{ icon('arrow-right', 14) }}</a>
+  </div>
+
+  {% if articles %}
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Judul Artikel</th>
+          <th>Kategori</th>
+          <th>Tanggal</th>
+          <th class="num">Kalimat</th>
+          <th>Status Pipeline</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for art in articles %}
+        <tr>
+          <td><span class="index-pill">#{{ art.article_id }}</span></td>
+          <td>
+            <a class="table-title-link" href="{{ url_for('articles.article_detail', article_id=art.article_id) }}">{{ art.title }}</a>
+            <div class="table-subtext">{{ art.url }}</div>
+          </td>
+          <td><span class="news-category">{{ art.category }}</span></td>
+          <td class="nowrap">{{ art.published_date | format_tanggal(false) }}</td>
+          <td class="num">{{ art.sentence_count }}</td>
+          <td>
+            {% if art.pipeline_completed %}
+            <span class="badge badge-success">Selesai</span>
+            {% elif art.pipeline_status == 'failed' %}
+            <span class="badge badge-danger">Gagal</span>
+            {% else %}
+            <span class="badge badge-warning">Pending</span>
+            {% endif %}
+          </td>
+          <td>
+            <a class="btn btn-secondary btn-sm" href="{{ url_for('articles.article_detail', article_id=art.article_id) }}">Detail</a>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% else %}
+  <div class="empty-state">
+    <div class="empty-icon">{{ icon('articles', 24) }}</div>
+    <p>Belum ada artikel hasil crawling yang tersimpan.</p>
+  </div>
+  {% endif %}
+</section>
+
+{% if activity %}
+<section class="card">
+  <div class="card-header">
+    <div>
+      <p class="card-kicker">Riwayat</p>
+      <h2 class="card-title">Log Aktivitas Crawling</h2>
+    </div>
+  </div>
+  <div class="table-wrap">
+    <table class="table-compact">
+      <thead>
+        <tr><th>Waktu</th><th>Aksi</th><th>Status</th><th>Detail</th></tr>
+      </thead>
+      <tbody>
+        {% for run in activity %}
+        <tr>
+          <td class="nowrap">{{ run.timestamp | format_tanggal }}</td>
+          <td>{{ run.action }}</td>
+          <td><span class="badge badge-neutral">{{ run.status }}</span></td>
+          <td>{{ run.detail }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endif %}
+{% endblock %}

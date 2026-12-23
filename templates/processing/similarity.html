@@ -1,0 +1,171 @@
+{% extends "base.html" %}
+{% from "_macros.html" import icon, article_picker %}
+
+{% block content %}
+{% if error %}
+<div class="alert alert-error" role="alert">{{ icon('info', 18) }}<span>{{ error }}</span></div>
+{% endif %}
+
+<section class="page-intro">
+  <div>
+    <p class="page-kicker">Tahap 3 Pipeline</p>
+    <h2 class="page-title">Perhitungan Cosine Similarity</h2>
+    <p class="page-desc">Ukur kemiripan antar kalimat dalam satu artikel menggunakan sudut antara dua vektor TF-IDF, lengkap dengan heatmap dan pasangan dengan skor tertinggi.</p>
+  </div>
+  {% if statistics %}
+  <div class="page-intro-actions">
+    <span class="count-pill">{{ icon('similarity', 16) }} {{ statistics.total_pairs | format_angka }} Pasangan</span>
+    <span class="count-pill">{{ icon('spark', 16) }} {{ statistics.non_zero_similarity_pairs | format_angka }} Non-Zero</span>
+  </div>
+  {% endif %}
+</section>
+
+<section class="card article-picker-card">
+  {{ article_picker(articles, 'processing.similarity_view', selected_article, 'Pilih artikel untuk melihat matriks Cosine Similarity') }}
+</section>
+
+{% if selected_article %}
+<section class="stats-grid stats-grid--four">
+  <article class="stat-card">
+    <div class="stat-card-top">
+      <span class="stat-label">Jumlah Kalimat (N)</span>
+      <span class="stat-icon">{{ icon('layers', 18) }}</span>
+    </div>
+    <div class="stat-value">{{ selected_article.sentence_count }}</div>
+    <div class="stat-note">Node kalimat pada artikel ini</div>
+  </article>
+  <article class="stat-card">
+    <div class="stat-card-top">
+      <span class="stat-label">Pasangan Unik N(N-1)/2</span>
+      <span class="stat-icon">{{ icon('similarity', 18) }}</span>
+    </div>
+    <div class="stat-value">{{ selected_article.pair_count | format_angka }}</div>
+    <div class="stat-note">{{ selected_article.non_zero_similarity_count }} pasangan non-zero</div>
+  </article>
+  <article class="stat-card">
+    <div class="stat-card-top">
+      <span class="stat-label">Similarity Maksimum</span>
+      <span class="stat-icon">{{ icon('trending', 18) }}</span>
+    </div>
+    <div class="stat-value">{{ "%.4f"|format(selected_article.max_similarity) }}</div>
+    <div class="stat-note">Rata-rata {{ "%.4f"|format(selected_article.mean_similarity) }}</div>
+  </article>
+  <article class="stat-card stat-card--accent">
+    <div class="stat-card-top">
+      <span class="stat-label">Threshold Penelitian</span>
+      <span class="stat-icon">{{ icon('graph', 18) }}</span>
+    </div>
+    <div class="stat-value">{{ "%.2f"|format(similarity_threshold) }}</div>
+    <div class="stat-note">Dipakai untuk filtering edge Graph TextRank</div>
+  </article>
+</section>
+
+<div class="alert alert-info">
+  {{ icon('info', 18) }}
+  <div>
+    <strong>Informasi threshold {{ "%.2f"|format(similarity_threshold) }}:</strong>
+    seluruh pasangan kalimat tetap dihitung dan ditampilkan pada halaman ini tanpa difilter. Nilai threshold {{ "%.2f"|format(similarity_threshold) }} digunakan pada tahap Graph TextRank untuk menentukan edge yang lolos ke graf penelitian.
+  </div>
+</div>
+
+<div class="grid-2 similarity-visual-grid">
+  <section class="card">
+    <div class="card-header">
+      <div>
+        <p class="card-kicker">Visualisasi</p>
+        <h2 class="card-title">Heatmap Matriks Cosine Similarity</h2>
+      </div>
+      <span class="badge badge-primary">{{ selected_article.sentence_count }} × {{ selected_article.sentence_count }}</span>
+    </div>
+    <div class="figure-frame">
+      <img class="figure-img" src="{{ url_for('processing.similarity_figure', article_id=selected_article.article_id) }}" alt="Heatmap Cosine Similarity Artikel {{ selected_article.article_id }}" loading="lazy" />
+    </div>
+    <p class="card-caption">Warna semakin gelap menunjukkan nilai Cosine Similarity yang semakin tinggi antara dua kalimat.</p>
+  </section>
+
+  <section class="card">
+    <div class="card-header">
+      <div>
+        <p class="card-kicker">Cuplikan Matriks</p>
+        <h2 class="card-title">12 × 12 Kalimat Pertama</h2>
+      </div>
+      <span class="badge badge-neutral">Nilai 0.00 – 1.00</span>
+    </div>
+    {% if matrix_preview %}
+    <div class="table-wrap matrix-wrap">
+      <table class="matrix-table">
+        <thead>
+          <tr>
+            <th>S<i>i</i> \ S<i>j</i></th>
+            {% for j in range(matrix_preview | length) %}<th class="num">S{{ j }}</th>{% endfor %}
+          </tr>
+        </thead>
+        <tbody>
+          {% for row in matrix_preview %}
+          {% set i = loop.index0 %}
+          <tr>
+            <th>S{{ i }}</th>
+            {% for value in row %}
+            <td class="num matrix-cell" style="background-color: rgba(11, 31, 58, {{ '%.3f'|format(0.04 + value * 0.62) }}); color: {{ '#ffffff' if value >= 0.55 else '#0b1f3a' }};">
+              {{ "%.2f"|format(value) }}
+            </td>
+            {% endfor %}
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="card-caption">Cuplikan 12 kalimat pertama untuk keterbacaan tabel. Matriks penuh ditampilkan pada heatmap di samping.</p>
+    {% else %}
+    <div class="empty-state empty-state--compact"><p>Matriks similarity belum tersedia.</p></div>
+    {% endif %}
+  </section>
+</div>
+
+<section class="card">
+  <div class="card-header">
+    <div>
+      <p class="card-kicker">Pasangan Teratas</p>
+      <h2 class="card-title">30 Pasangan Kalimat dengan Cosine Similarity Tertinggi</h2>
+    </div>
+    <span class="badge badge-accent">Diurutkan menurun</span>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th class="num">#</th>
+          <th>Pasangan Kalimat</th>
+          <th class="num">Skor Cosine</th>
+          <th>Kalimat 1</th>
+          <th>Kalimat 2</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for pair in top_pairs %}
+        <tr>
+          <td class="num">{{ loop.index }}</td>
+          <td class="nowrap">
+            <span class="index-pill">S{{ pair.sentence_index_1 }}</span>
+            <span class="pair-arrow">↔</span>
+            <span class="index-pill">S{{ pair.sentence_index_2 }}</span>
+          </td>
+          <td class="num"><strong>{{ "%.4f"|format(pair.similarity_score) }}</strong></td>
+          <td>{{ pair.sentence_1 }}</td>
+          <td>{{ pair.sentence_2 }}</td>
+        </tr>
+        {% else %}
+        <tr><td colspan="5">Belum ada pasangan kalimat yang dapat ditampilkan.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% elif not error %}
+<section class="card empty-state">
+  <div class="empty-icon">{{ icon('similarity', 26) }}</div>
+  <h3>Belum ada data Cosine Similarity</h3>
+  <p>Artefak skor Cosine Similarity belum tersedia untuk ditampilkan.</p>
+</section>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="card">
+  <div class="card-header">
+    <h2 class="card-title">Filter Kategori Visualisasi ({{ figures | length }} Gambar)</h2>
+  </div>
+  <div class="filter-tabs">
+    <a class="tab-link {% if not selected_category %}active{% endif %}" href="{{ url_for('visualizations.gallery_view') }}">Semua Kategori</a>
+    {% for cat in categories %}
+      <a class="tab-link {% if selected_category == cat %}active{% endif %}"
+         href="{{ url_for('visualizations.gallery_view', category=cat) }}">{{ cat }}</a>
+    {% endfor %}
+  </div>
+</section>
+
+<div class="gallery-grid">
+  {% for fig in figures %}
+  <section class="card">
+    <div class="card-header">
+      <h2 class="card-title">{{ fig.title }}</h2>
+      <span class="badge badge-primary">{{ fig.category }}</span>
+    </div>
+    <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 0;">{{ fig.description }}</p>
+    {% if fig.exists %}
+      <img class="figure-img" src="{{ url_for('visualizations.serve_figure', filename=fig.filename) }}" alt="{{ fig.title }}" />
+      <p style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0;">Berkas: <code>{{ fig.filename }}</code> ({{ fig.size_kb }} KB)</p>
+    {% else %}
+      <div class="alert alert-warning">Berkas gambar <code>{{ fig.filename }}</code> tidak ditemukan di <code>reports/figures/</code>.</div>
+    {% endif %}
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

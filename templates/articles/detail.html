@@ -1,0 +1,162 @@
+{% extends "base.html" %}
+{% from "_macros.html" import icon %}
+
+{% block content %}
+{% if error %}
+<div class="alert alert-error" role="alert">{{ icon('info', 18) }}<span>{{ error }}</span></div>
+{% endif %}
+
+{% if article %}
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="{{ url_for('articles.list_articles') }}">Data Artikel</a>
+  <span>/</span>
+  <span>Artikel {{ article.article_id }}</span>
+</nav>
+
+<header class="card article-hero">
+  <div class="article-hero-top">
+    <div class="article-tags">
+      <span class="news-category">{{ article.category }}</span>
+      <span class="news-id">ARTIKEL {{ article.article_id }}</span>
+    </div>
+    {% if article.pipeline_completed %}
+    <span class="badge badge-success">{{ icon('check', 13) }} Pipeline Selesai</span>
+    {% else %}
+    <span class="badge badge-warning">Belum Diproses</span>
+    {% endif %}
+  </div>
+
+  <h2 class="article-title">{{ article.title }}</h2>
+
+  <div class="article-meta-row">
+    <span>{{ icon('calendar', 15) }} {{ article.published_date | format_tanggal }}</span>
+    {% if article.author and article.author != '-' %}
+    <span>{{ icon('user', 15) }} {{ article.author }}</span>
+    {% endif %}
+    <span>{{ icon('tag', 15) }} {{ article.category }}</span>
+    <span>{{ icon('layers', 15) }} {{ article.paragraph_count }} paragraf</span>
+    <span>{{ icon('summary', 15) }} {{ article.word_count | format_angka }} kata</span>
+  </div>
+
+  <div class="article-hero-actions">
+    <a class="btn btn-primary" href="{{ article.url }}" target="_blank" rel="noopener">
+      Buka Artikel Asli {{ icon('external', 15) }}
+    </a>
+    <a class="btn btn-secondary" href="{{ url_for('articles.list_articles') }}">Kembali ke Data Artikel</a>
+  </div>
+</header>
+
+<div class="article-layout">
+  <div class="article-main">
+    <section class="card">
+      <div class="card-header">
+        <div>
+          <p class="card-kicker">Isi Berita</p>
+          <h2 class="card-title">Teks Artikel Hasil Ekstraksi</h2>
+        </div>
+        <span class="badge badge-neutral">{{ article.paragraph_count }} Paragraf</span>
+      </div>
+      <div class="text-box article-body">
+        {% for paragraph in article.content | paragraphs %}
+        <p>{{ paragraph }}</p>
+        {% else %}
+        <p>Isi artikel tidak tersedia.</p>
+        {% endfor %}
+      </div>
+    </section>
+
+    {% if article.sentences %}
+    <section class="card">
+      <details class="disclosure">
+        <summary>
+          <span>{{ icon('layers', 17) }} Lihat {{ article.sentences | length }} Kalimat Hasil Segmentasi</span>
+          <span class="disclosure-hint">Index, kalimat asli, dan jumlah kata</span>
+        </summary>
+        <div class="table-wrap disclosure-body">
+          <table class="table-compact">
+            <thead>
+              <tr>
+                <th class="num">Index</th>
+                <th>Kalimat Asli</th>
+                <th class="num">Kata</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for sentence in article.sentences %}
+              <tr>
+                <td class="num"><span class="index-pill">S{{ sentence.sentence_index }}</span></td>
+                <td>{{ sentence.original_sentence }}</td>
+                <td class="num">{{ sentence.word_count }}</td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+    {% endif %}
+  </div>
+
+  <aside class="article-aside">
+    {% if article.summary %}
+    <section class="card summary-highlight">
+      <div class="card-header">
+        <div>
+          <p class="card-kicker">Hasil TextRank</p>
+          <h2 class="card-title">Ringkasan Otomatis</h2>
+        </div>
+        <span class="badge badge-accent">{{ article.summary.summary_sentence_count }} Kalimat</span>
+      </div>
+      <div class="summary-facts">
+        <span><strong>{{ article.summary.summary_sentence_count }}</strong> dari {{ article.summary.total_sentences }} kalimat</span>
+        <span>Rasio <strong>{{ "%.2f"|format(article.summary.summary_ratio * 100) }}%</strong></span>
+      </div>
+      <div class="text-box text-box--quote text-box--compact">{{ article.summary.summary_text }}</div>
+      <a class="btn btn-primary btn-block" href="{{ url_for('summarization.summarization_view', article_id=article.article_id) }}">
+        Buka Halaman Ringkasan {{ icon('arrow-right', 15) }}
+      </a>
+    </section>
+    {% else %}
+    <section class="card">
+      <div class="card-header"><h2 class="card-title">Ringkasan Otomatis</h2></div>
+      <p class="card-caption">Belum ada ringkasan untuk artikel ini.</p>
+    </section>
+    {% endif %}
+
+    <section class="card">
+      <div class="card-header">
+        <h2 class="card-title">Lanjutkan Analisis</h2>
+      </div>
+      <div class="quick-link-list">
+        <a href="{{ url_for('processing.preprocessing_view', article_id=article.article_id) }}">{{ icon('preprocess', 16) }} Preprocessing <span>{{ icon('arrow-right', 14) }}</span></a>
+        <a href="{{ url_for('processing.tfidf_view', article_id=article.article_id) }}">{{ icon('tfidf', 16) }} TF-IDF <span>{{ icon('arrow-right', 14) }}</span></a>
+        <a href="{{ url_for('processing.similarity_view', article_id=article.article_id) }}">{{ icon('similarity', 16) }} Cosine Similarity <span>{{ icon('arrow-right', 14) }}</span></a>
+        <a href="{{ url_for('processing.graph_view', article_id=article.article_id) }}">{{ icon('graph', 16) }} Graph TextRank <span>{{ icon('arrow-right', 14) }}</span></a>
+        <a href="{{ url_for('processing.pagerank_view', article_id=article.article_id) }}">{{ icon('pagerank', 16) }} PageRank <span>{{ icon('arrow-right', 14) }}</span></a>
+        <a href="{{ url_for('summarization.summarization_view', article_id=article.article_id) }}">{{ icon('summary', 16) }} Hasil Ringkasan <span>{{ icon('arrow-right', 14) }}</span></a>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-header"><h2 class="card-title">Metadata Artikel</h2></div>
+      <dl class="status-list">
+        <div class="status-row"><dt>ID Artikel</dt><dd>{{ article.article_id }}</dd></div>
+        <div class="status-row"><dt>Kategori</dt><dd>{{ article.category }}</dd></div>
+        <div class="status-row"><dt>Penulis</dt><dd>{{ article.author or '-' }}</dd></div>
+        <div class="status-row"><dt>Tanggal Publikasi</dt><dd>{{ article.published_date | format_tanggal }}</dd></div>
+        <div class="status-row"><dt>Jumlah Kalimat</dt><dd>{{ article.sentence_count }}</dd></div>
+        <div class="status-row"><dt>Jumlah Kata</dt><dd>{{ article.word_count | format_angka }}</dd></div>
+        <div class="status-row"><dt>Status Pipeline</dt><dd>{% if article.pipeline_completed %}Selesai{% else %}{{ article.pipeline_status }}{% endif %}</dd></div>
+      </dl>
+    </section>
+  </aside>
+</div>
+{% elif not error %}
+<section class="card empty-state">
+  <div class="empty-icon">{{ icon('articles', 26) }}</div>
+  <h3>Artikel tidak ditemukan</h3>
+  <p>ID artikel yang diminta tidak tersedia pada dataset DetikSport.</p>
+  <a class="btn btn-primary" href="{{ url_for('articles.list_articles') }}">Kembali ke Data Artikel</a>
+</section>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,202 @@
+{% extends "base.html" %}
+{% from "_macros.html" import icon, article_picker %}
+
+{% block content %}
+{% if error %}
+<div class="alert alert-error" role="alert">{{ icon('info', 18) }}<span>{{ error }}</span></div>
+{% endif %}
+
+{% if filter_warning %}
+<div class="alert alert-warning" role="alert">{{ icon('info', 18) }}<span>{{ filter_warning }}</span></div>
+{% endif %}
+
+<section class="page-intro">
+  <div>
+    <p class="page-kicker">Tahap 4 Pipeline</p>
+    <h2 class="page-title">Graph TextRank</h2>
+    <p class="page-desc">Telusuri graf kemiripan kalimat berbobot Cosine Similarity untuk setiap artikel, lengkap dengan node terisolasi dan filter visualisasi tanpa mengubah data penelitian.</p>
+  </div>
+  {% if overall_stats %}
+  <div class="page-intro-actions">
+    <span class="count-pill">{{ icon('graph', 16) }} {{ overall_stats.total_edges_after_filtering or 0 }} Edge Lolos</span>
+    <span class="count-pill">{{ icon('layers', 16) }} {{ overall_stats.total_nodes or 0 }} Node</span>
+  </div>
+  {% endif %}
+</section>
+
+<section class="card article-picker-card">
+  {{ article_picker(articles, 'processing.graph_view', selected_article, 'Pilih artikel untuk melihat graf kalimat') }}
+</section>
+
+{% if selected_article %}
+{% set threshold_text = "%.2f"|format(active_threshold) %}
+{% set research_threshold_text = "%.2f"|format(display_stats.research_threshold) %}
+
+<section class="card graph-filter-card">
+  <div class="card-header">
+    <div>
+      <p class="card-kicker">Filter Tampilan</p>
+      <h2 class="card-title">Minimum Cosine Similarity</h2>
+    </div>
+    <span class="badge badge-primary">Threshold Aktif: <span id="min-similarity-live">{{ threshold_text }}</span></span>
+  </div>
+
+  <form class="graph-filter-form" method="get" action="{{ url_for('processing.graph_view') }}">
+    <input type="hidden" name="article_id" value="{{ selected_article.article_id }}" />
+    <label class="filter-label" for="min-similarity-input">Atur nilai minimum Cosine Similarity untuk edge yang ditampilkan (rentang 0.00 – 1.00, default 0.20)</label>
+    <div class="filter-controls-row">
+      <div class="slider-wrap">
+        <span>0.00</span>
+        <input id="min-similarity-range" type="range" min="0.00" max="1.00" step="0.01" value="{{ threshold_text }}" aria-label="Slider Minimum Cosine Similarity" />
+        <span>1.00</span>
+      </div>
+      <div class="threshold-number-wrap">
+        <input id="min-similarity-input" name="min_similarity" type="number" min="0.00" max="1.00" step="0.01" value="{{ threshold_text }}" aria-label="Nilai Minimum Cosine Similarity" />
+      </div>
+      <div class="filter-actions">
+        <button type="submit" class="btn btn-primary">Terapkan Filter</button>
+        <a class="btn btn-secondary" href="{{ url_for('processing.graph_view', article_id=selected_article.article_id, min_similarity='0.20') }}">Reset</a>
+      </div>
+    </div>
+    <p class="card-caption">
+      Filter hanya mengatur edge yang ditampilkan pada halaman ini (<code>weight ≥ {{ threshold_text }}</code>).
+      Nilai Cosine Similarity, <code>graph_data.json</code> (threshold penelitian {{ research_threshold_text }}), PageRank, dan ringkasan tidak diubah.
+      {% if active_threshold < display_stats.research_threshold %}
+      Catatan: <code>graph_data.json</code> hanya menyimpan edge yang lolos threshold penelitian <strong>{{ research_threshold_text }}</strong>.
+      {% endif %}
+    </p>
+  </form>
+</section>
+
+<section class="stats-grid">
+  <article class="stat-card">
+    <div class="stat-card-top"><span class="stat-label">Total Node</span><span class="stat-icon">{{ icon('layers', 18) }}</span></div>
+    <div class="stat-value">{{ display_stats.total_nodes }}</div>
+    <div class="stat-note">Seluruh kalimat tetap dipertahankan</div>
+  </article>
+  <article class="stat-card">
+    <div class="stat-card-top"><span class="stat-label">Edge Asli</span><span class="stat-icon">{{ icon('graph', 18) }}</span></div>
+    <div class="stat-value">{{ display_stats.original_edge_count }}</div>
+    <div class="stat-note">Graf penelitian (threshold ≥ {{ research_threshold_text }})</div>
+  </article>
+  <article class="stat-card stat-card--accent">
+    <div class="stat-card-top"><span class="stat-label">Edge Ditampilkan</span><span class="stat-icon">{{ icon('check', 18) }}</span></div>
+    <div class="stat-value">{{ display_stats.filtered_edge_count }}</div>
+    <div class="stat-note">Lolos filter (weight ≥ {{ threshold_text }})</div>
+  </article>
+  <article class="stat-card">
+    <div class="stat-card-top"><span class="stat-label">Edge Disembunyikan</span><span class="stat-icon">{{ icon('info', 18) }}</span></div>
+    <div class="stat-value">{{ display_stats.hidden_edge_count }}</div>
+    <div class="stat-note">Di bawah threshold (weight &lt; {{ threshold_text }})</div>
+  </article>
+  <article class="stat-card">
+    <div class="stat-card-top"><span class="stat-label">Isolated Nodes</span><span class="stat-icon">{{ icon('spark', 18) }}</span></div>
+    <div class="stat-value">{{ display_stats.filtered_isolated_node_count }}</div>
+    <div class="stat-note">Setelah filter (asli: {{ display_stats.original_isolated_node_count }} node)</div>
+  </article>
+  <article class="stat-card">
+    <div class="stat-card-top"><span class="stat-label">Threshold Aktif</span><span class="stat-icon">{{ icon('similarity', 18) }}</span></div>
+    <div class="stat-value">{{ threshold_text }}</div>
+    <div class="stat-note">Threshold penelitian asli: {{ research_threshold_text }}</div>
+  </article>
+</section>
+
+<div class="alert alert-info">
+  {{ icon('info', 18) }}
+  <div>
+    <strong>Perbedaan Statistik Asli vs Hasil Filter:</strong>
+    pada graf penelitian asli (<code>graph_data.json</code>, threshold <strong>{{ research_threshold_text }}</strong>), artikel ini memiliki
+    <strong>{{ display_stats.original_edge_count }}</strong> edge dan <strong>{{ display_stats.original_isolated_node_count }}</strong> isolated node.
+    Dengan filter tampilan <strong>Minimum Cosine Similarity = {{ threshold_text }}</strong>, ditampilkan
+    <strong>{{ display_stats.filtered_edge_count }}</strong> edge, disembunyikan <strong>{{ display_stats.hidden_edge_count }}</strong> edge,
+    dan terdapat <strong>{{ display_stats.filtered_isolated_node_count }}</strong> isolated node tampilan.
+    Label pada setiap garis menunjukkan nilai <strong>Cosine Similarity</strong> (<code>weight</code>), ketebalan garis mencerminkan bobot kemiripan,
+    warna/ukuran node mencerminkan skor PageRank, dan seluruh node tetap dipertahankan.
+  </div>
+</div>
+
+<div class="grid-2 graph-visual-grid">
+  <section class="card">
+    <div class="card-header">
+      <div>
+        <p class="card-kicker">Visualisasi Graf</p>
+        <h2 class="card-title">Graph Kalimat Berbobot</h2>
+      </div>
+      <span class="badge badge-neutral">Label Edge: Cosine Similarity ≥ {{ threshold_text }}</span>
+    </div>
+    <div class="figure-frame figure-frame--graph">
+      <img class="figure-img"
+           src="{{ url_for('processing.graph_figure', article_id=selected_article.article_id, min_similarity=threshold_text) }}"
+           alt="Graph Similarity Artikel {{ selected_article.article_id }}" />
+    </div>
+    <p class="card-caption">Graf ini dihasilkan langsung dari artefak <code>graph_data.json</code> dan skor PageRank aktual artikel {{ selected_article.article_id }}.</p>
+  </section>
+
+  <section class="card">
+    <div class="card-header">
+      <div>
+        <p class="card-kicker">Daftar Edge</p>
+        <h2 class="card-title">Edge Ditampilkan ({{ filtered_edges | length }} dari {{ display_stats.original_edge_count }})</h2>
+      </div>
+      <span class="badge badge-primary">Bobot Cosine Similarity</span>
+    </div>
+    <div class="table-wrap table-scroll">
+      <table class="table-compact">
+        <thead>
+          <tr><th>Source Node</th><th>Target Node</th><th class="num">Bobot Cosine Similarity</th></tr>
+        </thead>
+        <tbody>
+          {% for edge in filtered_edges %}
+          <tr>
+            <td><span class="node-tag">S{{ edge.source_index }}</span> <code>{{ edge.source }}</code></td>
+            <td><span class="node-tag">S{{ edge.target_index }}</span> <code>{{ edge.target }}</code></td>
+            <td class="num"><strong>{{ "%.3f"|format(edge.weight) }}</strong></td>
+          </tr>
+          {% else %}
+          <tr>
+            <td colspan="3">Tidak ada edge dengan bobot Cosine Similarity ≥ {{ threshold_text }} pada artikel ini.</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+</div>
+
+<section class="card">
+  <div class="card-header">
+    <div>
+      <p class="card-kicker">Node Terisolasi</p>
+      <h2 class="card-title">Node Terisolasi yang Tetap Dipertahankan ({{ isolated_nodes | length }} Node)</h2>
+    </div>
+    <span class="badge badge-warning">Degree 0 pada Filter Aktif</span>
+  </div>
+  {% if isolated_nodes %}
+  <div class="table-wrap">
+    <table class="table-compact">
+      <thead>
+        <tr><th class="num">Index</th><th>Sentence ID</th><th>Kalimat Asli</th></tr>
+      </thead>
+      <tbody>
+        {% for node in isolated_nodes %}
+        <tr>
+          <td class="num"><span class="index-pill">S{{ node.sentence_index }}</span></td>
+          <td><code>{{ node.sentence_id }}</code></td>
+          <td>{{ node.original_sentence }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% else %}
+  <div class="empty-state empty-state--compact"><p>Tidak ada node terisolasi untuk threshold aktif ini.</p></div>
+  {% endif %}
+</section>
+{% elif not error %}
+<section class="card empty-state">
+  <div class="empty-icon">{{ icon('graph', 26) }}</div>
+  <h3>Belum ada data Graph TextRank</h3>
+  <p>Artefak graf kalimat belum tersedia untuk ditampilkan.</p>
+</section>
+{% endif %}
+{% endblock %}

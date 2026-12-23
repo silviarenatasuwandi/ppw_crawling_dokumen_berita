@@ -1,0 +1,120 @@
+{% extends "base.html" %}
+
+{% block content %}
+{% if error %}
+  <div class="alert alert-error">{{ error }}</div>
+{% endif %}
+
+<section class="stats-grid stats-grid--four">
+  <div class="stat-card"><div class="stat-label">Total Artikel</div><div class="stat-value">{{ status_counts.get('total', references | length) }}</div></div>
+  <div class="stat-card"><div class="stat-label">Status Pending</div><div class="stat-value">{{ status_counts.get('pending', 0) }}</div></div>
+  <div class="stat-card"><div class="stat-label">Status Reviewed</div><div class="stat-value">{{ status_counts.get('reviewed', 0) }}</div></div>
+  <div class="stat-card"><div class="stat-label">Status Approved</div><div class="stat-value">{{ status_counts.get('approved', 0) }}</div></div>
+</section>
+
+<section class="card">
+  <div class="card-header">
+    <h2 class="card-title">Daftar Human Reference Summary ({{ references | length }} Artikel)</h2>
+    <span class="badge badge-warning">Persetujuan Bersifat Eksplisit</span>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>ID Artikel</th>
+          <th>Judul</th>
+          <th class="num">Kalimat</th>
+          <th>Anotator</th>
+          <th>Status</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for ref in references %}
+        <tr>
+          <td><code>{{ ref.article_id }}</code></td>
+          <td>{{ ref.title }}</td>
+          <td class="num">{{ ref.reference_sentence_count }}</td>
+          <td>{{ ref.annotator or '-' }}</td>
+          <td>
+            <span class="badge {% if ref.annotation_status == 'approved' %}badge-success{% elif ref.annotation_status == 'reviewed' %}badge-primary{% else %}badge-warning{% endif %}">
+              {{ ref.annotation_status }}
+            </span>
+          </td>
+          <td>
+            <a class="btn btn-secondary" href="{{ url_for('references.references_view', article_id=ref.article_id) }}">Kelola</a>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+{% if selected_ref %}
+<div class="grid-2">
+  <section class="card">
+    <div class="card-header"><h2 class="card-title">Teks Artikel Asli ({{ selected_ref.article_id }})</h2></div>
+    <div class="text-box" style="max-height: 460px;">{{ original_content }}</div>
+  </section>
+
+  <section class="card">
+    <div class="card-header">
+      <h2 class="card-title">Tinjau &amp; Perbarui Anotasi — {{ selected_ref.article_id }}</h2>
+      <span class="badge {% if selected_ref.annotation_status == 'approved' %}badge-success{% elif selected_ref.annotation_status == 'reviewed' %}badge-primary{% else %}badge-warning{% endif %}">
+        {{ selected_ref.annotation_status }}
+      </span>
+    </div>
+
+    <form method="post" action="{{ url_for('references.references_view') }}">
+      <input type="hidden" name="action" value="update" />
+      <input type="hidden" name="article_id" value="{{ selected_ref.article_id }}" />
+
+      <div class="form-group">
+        <label for="reference_summary">Human Reference Summary ({{ selected_ref.reference_sentence_count }} kalimat)</label>
+        <textarea id="reference_summary" name="reference_summary" required>{{ selected_ref.reference_summary }}</textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="annotator">Nama Anotator</label>
+        <input type="text" id="annotator" name="annotator" value="{{ selected_ref.annotator }}" placeholder="Isi nama anotator saat meninjau" />
+      </div>
+
+      <div class="form-group">
+        <label for="annotation_status">Status Peninjauan (Simpan Perubahan)</label>
+        <select id="annotation_status" name="annotation_status">
+          {% for st in editable_statuses %}
+            <option value="{{ st }}" {% if selected_ref.annotation_status == st %}selected{% endif %}>{{ st }}</option>
+          {% endfor %}
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="notes">Catatan Anotasi</label>
+        <input type="text" id="notes" name="notes" value="{{ selected_ref.notes }}" />
+      </div>
+
+      <button type="submit" class="btn btn-primary">Simpan Perubahan</button>
+    </form>
+
+    <hr style="margin: 20px 0; border: 0; border-top: 1px solid var(--border);" />
+
+    <form method="post" action="{{ url_for('references.references_view') }}" data-confirm="Apakah Anda yakin menyetujui (approve) reference summary artikel {{ selected_ref.article_id }}?">
+      <input type="hidden" name="action" value="approve" />
+      <input type="hidden" name="article_id" value="{{ selected_ref.article_id }}" />
+      <div class="form-group">
+        <label for="approve_annotator">Nama Penyetuju / Anotator (Wajib untuk Approval)</label>
+        <input type="text" id="approve_annotator" name="annotator" value="{{ selected_ref.annotator }}" placeholder="Nama lengkap peninjau" required />
+      </div>
+      <div class="form-group">
+        <label style="display: flex; align-items: center; gap: 8px; font-weight: 500;">
+          <input type="checkbox" name="confirm_approve" value="yes" style="width: auto;" />
+          Saya telah memeriksa kesesuaian reference summary terhadap isi artikel asli dan menyetujui status menjadi APPROVED.
+        </label>
+      </div>
+      <button type="submit" class="btn btn-success">Setujui Reference Summary (Approve)</button>
+    </form>
+  </section>
+</div>
+{% endif %}
+{% endblock %}

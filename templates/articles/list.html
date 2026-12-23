@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% from "_macros.html" import icon %}
+
+{% block content %}
+{% if error %}
+<div class="alert alert-error" role="alert">{{ icon('info', 18) }}<span>{{ error }}</span></div>
+{% endif %}
+
+<section class="page-intro">
+  <div>
+    <p class="page-kicker">Koleksi Berita</p>
+    <h2 class="page-title">Data Artikel DetikSport</h2>
+    <p class="page-desc">Telusuri {{ articles | length }} artikel berita olahraga yang menjadi sumber penelitian TextRank beserta metadata dan status pipeline-nya.</p>
+  </div>
+  <div class="page-intro-actions">
+    <span class="count-pill">{{ icon('articles', 16) }} {{ articles | length }} Artikel</span>
+    <a class="btn btn-primary" href="{{ url_for('articles.crawling_page') }}">{{ icon('crawl', 16) }} Halaman Crawling</a>
+  </div>
+</section>
+
+{% if articles %}
+<div class="news-grid news-grid--catalog">
+  {% for art in articles %}
+  <article class="news-card">
+    <div class="news-card-top">
+      <span class="news-category">{{ art.category }}</span>
+      <span class="news-id">#{{ art.article_id }}</span>
+    </div>
+
+    <h3 class="news-title">
+      <a href="{{ url_for('articles.article_detail', article_id=art.article_id) }}">{{ art.title }}</a>
+    </h3>
+
+    <div class="news-meta">
+      <span>{{ icon('calendar', 14) }} {{ art.published_date | format_tanggal(false) }}</span>
+      {% if art.author and art.author != '-' %}
+      <span>{{ icon('user', 14) }} {{ art.author }}</span>
+      {% endif %}
+      {% if art.pipeline_completed %}
+      <span class="meta-success">{{ icon('check', 14) }} Pipeline selesai</span>
+      {% else %}
+      <span class="meta-warning">{{ icon('clock', 14) }} Belum diproses</span>
+      {% endif %}
+    </div>
+
+    <p class="news-excerpt">{{ art.content | truncate(210, true, '…') }}</p>
+
+    <div class="news-card-stats">
+      <span><strong>{{ art.sentence_count }}</strong> kalimat</span>
+      <span><strong>{{ art.summary_sentence_count }}</strong> kalimat ringkasan</span>
+      <span><strong>{{ "%.2f"|format(art.summary_ratio * 100) }}%</strong> rasio</span>
+    </div>
+
+    <div class="news-footer">
+      <a class="btn btn-primary btn-sm" href="{{ url_for('articles.article_detail', article_id=art.article_id) }}">
+        Baca Detail {{ icon('arrow-right', 14) }}
+      </a>
+      <a class="external-link" href="{{ art.url }}" target="_blank" rel="noopener">
+        {{ icon('external', 14) }} Artikel Asli
+      </a>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+{% else %}
+<section class="card empty-state">
+  <div class="empty-icon">{{ icon('articles', 26) }}</div>
+  <h3>Belum ada artikel</h3>
+  <p>Data artikel DetikSport belum tersedia. Pastikan artefak hasil ekstraksi Tahap 3 sudah tersimpan.</p>
+</section>
+{% endif %}
+{% endblock %}

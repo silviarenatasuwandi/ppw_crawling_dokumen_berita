@@ -1,0 +1,626 @@
+{
+  "generated_at": "2026-12-18T12:42:47.910061",
+  "summarization_config": {
+    "method": "Extractive TextRank Summarization",
+    "summary_ratio": 0.2,
+    "min_summary_sentences": 3,
+    "rounding": "ceil",
+    "selection_order": "pagerank_score DESC, sentence_index ASC",
+    "output_order": "sentence_index ASC"
+  },
+  "statistics": {
+    "articles_summarized": 6,
+    "total_source_sentences": 246,
+    "total_summary_sentences": 50,
+    "overall_summary_ratio": 0.2032520325203252,
+    "all_articles_validated": true
+  },
+  "summaries": [
+    {
+      "article_id": "8355494",
+      "title": "Tantangan Obesitas dan Diabetes Membutuhkan Perubahan Berkelanjutan",
+      "source_url": "https://kesehatan.liputan6.com/info-sehat/read/8355494/tantangan-obesitas-dan-diabetes-membutuhkan-perubahan-berkelanjutan",
+      "total_sentences": 29,
+      "summary_sentence_count": 6,
+      "configured_summary_ratio": 0.2,
+      "min_summary_sentences": 3,
+      "summary_ratio": 0.20689655172413793,
+      "selected_sentence_indices": [
+        1,
+        6,
+        13,
+        19,
+        25,
+        27
+      ],
+      "summary_text": "Sekitar satu dari empat orang dewasa mengalami obesitas. Dari jumlah tersebut, 73,2 persen belum mengetahui bahwa mereka mengidap diabetes. Lebih lanjut, dia, menambahkan,\"Kami percaya, untuk dapat berkontribusi dalam menjawab kebutuhan pasien diabetes dan obesitas, kami perlu membangun organisasi yang memahami kebutuhan pasien serta memiliki kapabilitas yang relevan.\" Sebanyak 70 persen pembelajaran berasal dari pengalaman kerja langsung, 20 persen dari interaksi dengan rekan kerja dan pemimpin, serta 10 persen melalui pelatihan formal. Upaya membangun lingkungan kerja tersebut turut mendapat pengakuan melalui penghargaan Best Place to Work selama lima tahun berturut-turut pada 2021–2025. Adhika mengatakan, pengembangan karyawan menjadi bagian penting dalam mendukung tujuan perusahaan.",
+      "selected_sentences": [
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_1",
+          "sentence_index": 1,
+          "original_sentence": "Sekitar satu dari empat orang dewasa mengalami obesitas.",
+          "pagerank_score": 0.05089058524173029,
+          "rank": 6
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_6",
+          "sentence_index": 6,
+          "original_sentence": "Dari jumlah tersebut, 73,2 persen belum mengetahui bahwa mereka mengidap diabetes.",
+          "pagerank_score": 0.06864713307881493,
+          "rank": 3
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_13",
+          "sentence_index": 13,
+          "original_sentence": "Lebih lanjut, dia, menambahkan,\"Kami percaya, untuk dapat berkontribusi dalam menjawab kebutuhan pasien diabetes dan obesitas, kami perlu membangun organisasi yang memahami kebutuhan pasien serta memiliki kapabilitas yang relevan.\"",
+          "pagerank_score": 0.08486691354585642,
+          "rank": 2
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_19",
+          "sentence_index": 19,
+          "original_sentence": "Sebanyak 70 persen pembelajaran berasal dari pengalaman kerja langsung, 20 persen dari interaksi dengan rekan kerja dan pemimpin, serta 10 persen melalui pelatihan formal.",
+          "pagerank_score": 0.05953092726655243,
+          "rank": 5
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_25",
+          "sentence_index": 25,
+          "original_sentence": "Upaya membangun lingkungan kerja tersebut turut mendapat pengakuan melalui penghargaan Best Place to Work selama lima tahun berturut-turut pada 2021–2025.",
+          "pagerank_score": 0.060607310635279285,
+          "rank": 4
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_27",
+          "sentence_index": 27,
+          "original_sentence": "Adhika mengatakan, pengembangan karyawan menjadi bagian penting dalam mendukung tujuan perusahaan.",
+          "pagerank_score": 0.1007322042855951,
+          "rank": 1
+        }
+      ],
+      "validation": {
+        "all_from_source": true,
+        "valid_sentence_ids": true,
+        "no_duplicates": true,
+        "no_empty_sentences": true,
+        "original_order_preserved": true,
+        "scores_match_source": true,
+        "count_matches_ratio": true,
+        "no_cross_article_leak": true,
+        "summary_text_exact_join": true
+      }
+    },
+    {
+      "article_id": "8355219",
+      "title": "7 Selebritas yang Terbuka soal Pengalaman Hidup dengan Gangguan Bipolar",
+      "source_url": "https://kesehatan.liputan6.com/psikologi/read/8355219/7-selebritas-yang-terbuka-soal-pengalaman-hidup-dengan-gangguan-bipolar",
+      "total_sentences": 55,
+      "summary_sentence_count": 11,
+      "configured_summary_ratio": 0.2,
+      "min_summary_sentences": 3,
+      "summary_ratio": 0.2,
+      "selected_sentence_indices": [
+        3,
+        7,
+        20,
+        28,
+        32,
+        34,
+        36,
+        40,
+        42,
+        53,
+        54
+      ],
+      "summary_text": "Melalui wawancara, dokumenter, hingga media sosial, mereka menceritakan perjalanan mendapatkan diagnosis, menjalani pengobatan, serta menghadapi tantangan dalam kehidupan sehari-hari. Aktris yang kini 34 tahun itu, mengatakan bahwa setelah bertahun-tahun mengalami berbagai hal, ia akhirnya memahami kondisi kesehatan mental yang dialaminya. Pengalamannya menjadi pengingat bahwa proses memahami dan menangani gangguan kesehatan mental dapat membutuhkan waktu serta dukungan yang berkelanjutan. Penyanyi legendaris asal Amerika Serikat Mariah Carey, mengungkapkan kepada publik pada 2018 bahwa dirinya telah didiagnosis mengalami gangguan bipolar tipe 2 hampir dua dekade sebelumnya. Carey berharap pengalamannya dapat membantu mengurangi stigma terhadap orang-orang yang hidup dengan gangguan kesehatan mental. Penyanyi dan penulis lagu Chappell Roan juga pernah membagikan pengalamannya mendapatkan diagnosis gangguan bipolar tipe 2. Ia menceritakan bahwa dirinya menjalani pengobatan dan terapi secara intensif. Roan mengatakan bahwa gangguan bipolar memengaruhi kehidupannya sehari-hari dan menjadi bagian penting dari perjalanan musiknya. Aktris sekaligus penulis Carrie Fisher, yang dikenal melalui perannya sebagai Princess Leia dalam Star Wars, mengetahui bahwa dirinya mengalami gangguan bipolar ketika berusia 24 tahun. Keterbukaan para selebritas tersebut menunjukkan bahwa gangguan bipolar dapat dialami oleh siapa saja, termasuk mereka yang memiliki karier dan kehidupan publik yang terlihat sukses. Mendapatkan diagnosis, menjalani penanganan, serta memperoleh dukungan dari lingkungan menjadi bagian penting dalam menghadapi kondisi kesehatan mental ini.",
+      "selected_sentences": [
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_3",
+          "sentence_index": 3,
+          "original_sentence": "Melalui wawancara, dokumenter, hingga media sosial, mereka menceritakan perjalanan mendapatkan diagnosis, menjalani pengobatan, serta menghadapi tantangan dalam kehidupan sehari-hari.",
+          "pagerank_score": 0.04009758594446203,
+          "rank": 2
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_7",
+          "sentence_index": 7,
+          "original_sentence": "Aktris yang kini 34 tahun itu, mengatakan bahwa setelah bertahun-tahun mengalami berbagai hal, ia akhirnya memahami kondisi kesehatan mental yang dialaminya.",
+          "pagerank_score": 0.0375150390840866,
+          "rank": 4
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_20",
+          "sentence_index": 20,
+          "original_sentence": "Pengalamannya menjadi pengingat bahwa proses memahami dan menangani gangguan kesehatan mental dapat membutuhkan waktu serta dukungan yang berkelanjutan.",
+          "pagerank_score": 0.02948550554789359,
+          "rank": 10
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_28",
+          "sentence_index": 28,
+          "original_sentence": "Penyanyi legendaris asal Amerika Serikat Mariah Carey, mengungkapkan kepada publik pada 2018 bahwa dirinya telah didiagnosis mengalami gangguan bipolar tipe 2 hampir dua dekade sebelumnya.",
+          "pagerank_score": 0.036568838865913986,
+          "rank": 5
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_32",
+          "sentence_index": 32,
+          "original_sentence": "Carey berharap pengalamannya dapat membantu mengurangi stigma terhadap orang-orang yang hidup dengan gangguan kesehatan mental.",
+          "pagerank_score": 0.03345784013231366,
+          "rank": 6
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_34",
+          "sentence_index": 34,
+          "original_sentence": "Penyanyi dan penulis lagu Chappell Roan juga pernah membagikan pengalamannya mendapatkan diagnosis gangguan bipolar tipe 2.",
+          "pagerank_score": 0.037527529624165654,
+          "rank": 3
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_36",
+          "sentence_index": 36,
+          "original_sentence": "Ia menceritakan bahwa dirinya menjalani pengobatan dan terapi secara intensif.",
+          "pagerank_score": 0.03111773723859904,
+          "rank": 8
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_40",
+          "sentence_index": 40,
+          "original_sentence": "Roan mengatakan bahwa gangguan bipolar memengaruhi kehidupannya sehari-hari dan menjadi bagian penting dari perjalanan musiknya.",
+          "pagerank_score": 0.05207171757559552,
+          "rank": 1
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_42",
+          "sentence_index": 42,
+          "original_sentence": "Aktris sekaligus penulis Carrie Fisher, yang dikenal melalui perannya sebagai Princess Leia dalam Star Wars, mengetahui bahwa dirinya mengalami gangguan bipolar ketika berusia 24 tahun.",
+          "pagerank_score": 0.030812012352386814,
+          "rank": 9
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_53",
+          "sentence_index": 53,
+          "original_sentence": "Keterbukaan para selebritas tersebut menunjukkan bahwa gangguan bipolar dapat dialami oleh siapa saja, termasuk mereka yang memiliki karier dan kehidupan publik yang terlihat sukses.",
+          "pagerank_score": 0.028158522916103365,
+          "rank": 11
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_54",
+          "sentence_index": 54,
+          "original_sentence": "Mendapatkan diagnosis, menjalani penanganan, serta memperoleh dukungan dari lingkungan menjadi bagian penting dalam menghadapi kondisi kesehatan mental ini.",
+          "pagerank_score": 0.03294958142130885,
+          "rank": 7
+        }
+      ],
+      "validation": {
+        "all_from_source": true,
+        "valid_sentence_ids": true,
+        "no_duplicates": true,
+        "no_empty_sentences": true,
+        "original_order_preserved": true,
+        "scores_match_source": true,
+        "count_matches_ratio": true,
+        "no_cross_article_leak": true,
+        "summary_text_exact_join": true
+      }
+    },
+    {
+      "article_id": "8355375",
+      "title": "6 Manfaat Menonton Ulang Serial Favorit untuk Kesehatan Mental",
+      "source_url": "https://kesehatan.liputan6.com/psikologi/read/8355375/6-manfaat-menonton-ulang-serial-favorit-untuk-kesehatan-mental",
+      "total_sentences": 45,
+      "summary_sentence_count": 9,
+      "configured_summary_ratio": 0.2,
+      "min_summary_sentences": 3,
+      "summary_ratio": 0.2,
+      "selected_sentence_indices": [
+        2,
+        5,
+        11,
+        13,
+        15,
+        23,
+        24,
+        26,
+        34
+      ],
+      "summary_text": "Di balik cerita dan karakter yang sudah familier, aktivitas ini dapat memberikan sejumlah manfaat bagi kesehatan mental , mulai dari membantu meredakan stres hingga memperbaiki suasana hati. Sebaliknya, serial yang sudah pernah ditonton menawarkan pengalaman yang lebih mudah dipahami karena penonton telah mengenal karakter, konflik, dan jalan ceritanya. Menonton serial baru membutuhkan konsentrasi untuk memahami alur cerita, mengenali karakter, dan mengikuti konflik yang berkembang. Penonton tidak perlu mengerahkan banyak energi untuk memahami jalan cerita. Menurut Clarissa Silva, kondisi ini dapat memberikan jeda bagi otak setelah seharian menerima berbagai rangsangan. Menonton ulang serial favorit juga dapat menjadi salah satu cara untuk mengelola emosi. Pengalaman mengikuti karakter dan perjalanan ceritanya membuat penonton memiliki keterikatan dengan situasi yang ditampilkan. Pengalaman emosional yang familier ini bisa membantu menghadirkan suasana lebih positif ketika sedang menghadapi situasi sulit. Mengikuti perjalanan karakter selama beberapa episode dapat membuat penonton merasa dekat dengan mereka.",
+      "selected_sentences": [
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_2",
+          "sentence_index": 2,
+          "original_sentence": "Di balik cerita dan karakter yang sudah familier, aktivitas ini dapat memberikan sejumlah manfaat bagi kesehatan mental , mulai dari membantu meredakan stres hingga memperbaiki suasana hati.",
+          "pagerank_score": 0.03790620235400844,
+          "rank": 4
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_5",
+          "sentence_index": 5,
+          "original_sentence": "Sebaliknya, serial yang sudah pernah ditonton menawarkan pengalaman yang lebih mudah dipahami karena penonton telah mengenal karakter, konflik, dan jalan ceritanya.",
+          "pagerank_score": 0.04494495174913941,
+          "rank": 1
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_11",
+          "sentence_index": 11,
+          "original_sentence": "Menonton serial baru membutuhkan konsentrasi untuk memahami alur cerita, mengenali karakter, dan mengikuti konflik yang berkembang.",
+          "pagerank_score": 0.036930217886655285,
+          "rank": 6
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_13",
+          "sentence_index": 13,
+          "original_sentence": "Penonton tidak perlu mengerahkan banyak energi untuk memahami jalan cerita.",
+          "pagerank_score": 0.035523491736053854,
+          "rank": 9
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_15",
+          "sentence_index": 15,
+          "original_sentence": "Menurut Clarissa Silva, kondisi ini dapat memberikan jeda bagi otak setelah seharian menerima berbagai rangsangan.",
+          "pagerank_score": 0.03656670794852876,
+          "rank": 8
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_23",
+          "sentence_index": 23,
+          "original_sentence": "Menonton ulang serial favorit juga dapat menjadi salah satu cara untuk mengelola emosi.",
+          "pagerank_score": 0.044135296774001374,
+          "rank": 2
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_24",
+          "sentence_index": 24,
+          "original_sentence": "Pengalaman mengikuti karakter dan perjalanan ceritanya membuat penonton memiliki keterikatan dengan situasi yang ditampilkan.",
+          "pagerank_score": 0.036845694417854465,
+          "rank": 7
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_26",
+          "sentence_index": 26,
+          "original_sentence": "Pengalaman emosional yang familier ini bisa membantu menghadirkan suasana lebih positif ketika sedang menghadapi situasi sulit.",
+          "pagerank_score": 0.03890677122027315,
+          "rank": 3
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_34",
+          "sentence_index": 34,
+          "original_sentence": "Mengikuti perjalanan karakter selama beberapa episode dapat membuat penonton merasa dekat dengan mereka.",
+          "pagerank_score": 0.03780484919208846,
+          "rank": 5
+        }
+      ],
+      "validation": {
+        "all_from_source": true,
+        "valid_sentence_ids": true,
+        "no_duplicates": true,
+        "no_empty_sentences": true,
+        "original_order_preserved": true,
+        "scores_match_source": true,
+        "count_matches_ratio": true,
+        "no_cross_article_leak": true,
+        "summary_text_exact_join": true
+      }
+    },
+    {
+      "article_id": "8355321",
+      "title": "Black Mold Adalah Jamur di Dinding Rumah, Kenali Gejala dan Bahayanya",
+      "source_url": "https://kesehatan.liputan6.com/info-sehat/read/8355321/black-mold-adalah-jamur-di-dinding-rumah-kenali-gejala-dan-bahayanya",
+      "total_sentences": 54,
+      "summary_sentence_count": 11,
+      "configured_summary_ratio": 0.2,
+      "min_summary_sentences": 3,
+      "summary_ratio": 0.2037037037037037,
+      "selected_sentence_indices": [
+        2,
+        12,
+        13,
+        14,
+        18,
+        22,
+        27,
+        31,
+        32,
+        37,
+        50
+      ],
+      "summary_text": "Selain membuat rumah terlihat kotor, black mold dapat memicu reaksi alergi hingga memperburuk gejala asma pada orang yang sensitif terhadap spora jamur. Gejala Paparan Black Mold yang Perlu Diwaspadai Paparan black mold dapat memicu reaksi alergi, khususnya pada orang yang memiliki sensitivitas terhadap spora jamur. Keluhan yang muncul umumnya berkaitan dengan saluran pernapasan dan iritasi pada mata maupun tenggorokan. Hidung berair. Kesulitan bernapas. Namun, orang yang sensitif dapat mengalami gejala seperti batuk, bersin, hidung tersumbat, dan iritasi mata. Cara Mencegah Black Mold Tumbuh di Rumah Mencegah pertumbuhan black mold dapat dimulai dengan menjaga rumah tetap kering dan memiliki sirkulasi udara yang baik. 2. Memperbaiki kebocoran air Perbaiki terlebih dahulu sumber air atau kelembapan yang memicu pertumbuhannya.",
+      "selected_sentences": [
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_2",
+          "sentence_index": 2,
+          "original_sentence": "Selain membuat rumah terlihat kotor, black mold dapat memicu reaksi alergi hingga memperburuk gejala asma pada orang yang sensitif terhadap spora jamur.",
+          "pagerank_score": 0.03367394690683516,
+          "rank": 9
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_12",
+          "sentence_index": 12,
+          "original_sentence": "Gejala Paparan Black Mold yang Perlu Diwaspadai",
+          "pagerank_score": 0.03121564501893029,
+          "rank": 11
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_13",
+          "sentence_index": 13,
+          "original_sentence": "Paparan black mold dapat memicu reaksi alergi, khususnya pada orang yang memiliki sensitivitas terhadap spora jamur.",
+          "pagerank_score": 0.03672616236788021,
+          "rank": 5
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_14",
+          "sentence_index": 14,
+          "original_sentence": "Keluhan yang muncul umumnya berkaitan dengan saluran pernapasan dan iritasi pada mata maupun tenggorokan.",
+          "pagerank_score": 0.033729804547487134,
+          "rank": 8
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_18",
+          "sentence_index": 18,
+          "original_sentence": "Hidung berair.",
+          "pagerank_score": 0.03533502909958725,
+          "rank": 6
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_22",
+          "sentence_index": 22,
+          "original_sentence": "Kesulitan bernapas.",
+          "pagerank_score": 0.03191767197956406,
+          "rank": 10
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_27",
+          "sentence_index": 27,
+          "original_sentence": "Namun, orang yang sensitif dapat mengalami gejala seperti batuk, bersin, hidung tersumbat, dan iritasi mata.",
+          "pagerank_score": 0.04832736793786758,
+          "rank": 1
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_31",
+          "sentence_index": 31,
+          "original_sentence": "Cara Mencegah Black Mold Tumbuh di Rumah",
+          "pagerank_score": 0.043541476207187214,
+          "rank": 3
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_32",
+          "sentence_index": 32,
+          "original_sentence": "Mencegah pertumbuhan black mold dapat dimulai dengan menjaga rumah tetap kering dan memiliki sirkulasi udara yang baik.",
+          "pagerank_score": 0.04557433575533404,
+          "rank": 2
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_37",
+          "sentence_index": 37,
+          "original_sentence": "2. Memperbaiki kebocoran air",
+          "pagerank_score": 0.034680652448016436,
+          "rank": 7
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_50",
+          "sentence_index": 50,
+          "original_sentence": "Perbaiki terlebih dahulu sumber air atau kelembapan yang memicu pertumbuhannya.",
+          "pagerank_score": 0.043151459011225995,
+          "rank": 4
+        }
+      ],
+      "validation": {
+        "all_from_source": true,
+        "valid_sentence_ids": true,
+        "no_duplicates": true,
+        "no_empty_sentences": true,
+        "original_order_preserved": true,
+        "scores_match_source": true,
+        "count_matches_ratio": true,
+        "no_cross_article_leak": true,
+        "summary_text_exact_join": true
+      }
+    },
+    {
+      "article_id": "8355297",
+      "title": "Mantan Sudah Punya Pacar Baru? Ini 4 Cara agar Cepat Move On",
+      "source_url": "https://kesehatan.liputan6.com/relationship/read/8355297/mantan-sudah-punya-pacar-baru-ini-4-cara-agar-cepat-move-on",
+      "total_sentences": 44,
+      "summary_sentence_count": 9,
+      "configured_summary_ratio": 0.2,
+      "min_summary_sentences": 3,
+      "summary_ratio": 0.20454545454545456,
+      "selected_sentence_indices": [
+        4,
+        6,
+        8,
+        10,
+        11,
+        14,
+        18,
+        33,
+        37
+      ],
+      "summary_text": "Namun, perlu diingat bahwa setiap orang memiliki waktu pemulihan yang berbeda. Merasa sedih ketika mantan sudah punya pacar baru bukan berarti seseorang gagal move on . Meski demikian, penting untuk mengelolanya agar tidak terus mengganggu kesehatan mental dan aktivitas sehari-hari. 1. Terima Perasaan yang Muncul Langkah pertama untuk mulai move on adalah menerima emosi yang muncul. Apakah sedih karena merasa ditinggalkan, kecewa karena hubungan tidak berjalan sesuai harapan, atau justru marah ketika mengetahui mantan sudah bersama orang lain? Ini merupakan bagian dari proses memahami bahwa hubungan telah berakhir dan kehidupan tetap berjalan. Selain itu, seseorang mungkin masih sering membicarakan keburukan mantan saat berkencan atau terus menganggap hubungan sebelumnya sebagai hubungan yang sempurna. Mulailah dengan aktivitas sederhana yang dapat membantu menjaga kesehatan fisik dan mental.",
+      "selected_sentences": [
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_4",
+          "sentence_index": 4,
+          "original_sentence": "Namun, perlu diingat bahwa setiap orang memiliki waktu pemulihan yang berbeda.",
+          "pagerank_score": 0.03834658049473821,
+          "rank": 5
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_6",
+          "sentence_index": 6,
+          "original_sentence": "Merasa sedih ketika mantan sudah punya pacar baru bukan berarti seseorang gagal move on .",
+          "pagerank_score": 0.03677308896452791,
+          "rank": 7
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_8",
+          "sentence_index": 8,
+          "original_sentence": "Meski demikian, penting untuk mengelolanya agar tidak terus mengganggu kesehatan mental dan aktivitas sehari-hari.",
+          "pagerank_score": 0.036527773897351096,
+          "rank": 8
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_10",
+          "sentence_index": 10,
+          "original_sentence": "1. Terima Perasaan yang Muncul",
+          "pagerank_score": 0.0395090119336705,
+          "rank": 4
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_11",
+          "sentence_index": 11,
+          "original_sentence": "Langkah pertama untuk mulai move on adalah menerima emosi yang muncul.",
+          "pagerank_score": 0.04473108687616667,
+          "rank": 1
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_14",
+          "sentence_index": 14,
+          "original_sentence": "Apakah sedih karena merasa ditinggalkan, kecewa karena hubungan tidak berjalan sesuai harapan, atau justru marah ketika mengetahui mantan sudah bersama orang lain?",
+          "pagerank_score": 0.04424551240604757,
+          "rank": 2
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_18",
+          "sentence_index": 18,
+          "original_sentence": "Ini merupakan bagian dari proses memahami bahwa hubungan telah berakhir dan kehidupan tetap berjalan.",
+          "pagerank_score": 0.04078187999063775,
+          "rank": 3
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_33",
+          "sentence_index": 33,
+          "original_sentence": "Selain itu, seseorang mungkin masih sering membicarakan keburukan mantan saat berkencan atau terus menganggap hubungan sebelumnya sebagai hubungan yang sempurna.",
+          "pagerank_score": 0.032942568052059466,
+          "rank": 9
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_37",
+          "sentence_index": 37,
+          "original_sentence": "Mulailah dengan aktivitas sederhana yang dapat membantu menjaga kesehatan fisik dan mental.",
+          "pagerank_score": 0.03692346333092498,
+          "rank": 6
+        }
+      ],
+      "validation": {
+        "all_from_source": true,
+        "valid_sentence_ids": true,
+        "no_duplicates": true,
+        "no_empty_sentences": true,
+        "original_order_preserved": true,
+        "scores_match_source": true,
+        "count_matches_ratio": true,
+        "no_cross_article_leak": true,
+        "summary_text_exact_join": true
+      }
+    },
+    {
+      "article_id": "8354116",
+      "title": "Dokter Ungkap Tantangan Utama Penanganan Kanker",
+      "source_url": "https://kesehatan.liputan6.com/info-sehat/read/8354116/dokter-ungkap-tantangan-utama-penanganan-kanker",
+      "total_sentences": 19,
+      "summary_sentence_count": 4,
+      "configured_summary_ratio": 0.2,
+      "min_summary_sentences": 3,
+      "summary_ratio": 0.21052631578947367,
+      "selected_sentence_indices": [
+        4,
+        8,
+        14,
+        15
+      ],
+      "summary_text": "Saat pasien kanker sudah stadium lanjut, pengobatan lebih terbatas dan biaya lebih besar. Namun, ketika kanker diketahui stadium lanjut maka penanganan yang dibutuhkan bisa menjadi lebih kompleks. Jika pasien datang berobat sebelum penyakit berkembang ke stadium lanjut, pilihan penanganan diharapkan bisa lebih sederhana dan biaya pengobatan berpotensi lebih rendah. \"Kalau kita bisa geser pasien kanker menjadi lebih dini, paling tidak indikasi untuk pengobatan radiasi termasuk proton juga mungkin akan berkurang.",
+      "selected_sentences": [
+        {
+          "article_id": "8354116",
+          "sentence_id": "8354116_4",
+          "sentence_index": 4,
+          "original_sentence": "Saat pasien kanker sudah stadium lanjut, pengobatan lebih terbatas dan biaya lebih besar.",
+          "pagerank_score": 0.11174630017437559,
+          "rank": 1
+        },
+        {
+          "article_id": "8354116",
+          "sentence_id": "8354116_8",
+          "sentence_index": 8,
+          "original_sentence": "Namun, ketika kanker diketahui stadium lanjut maka penanganan yang dibutuhkan bisa menjadi lebih kompleks.",
+          "pagerank_score": 0.09807073706511153,
+          "rank": 3
+        },
+        {
+          "article_id": "8354116",
+          "sentence_id": "8354116_14",
+          "sentence_index": 14,
+          "original_sentence": "Jika pasien datang berobat sebelum penyakit berkembang ke stadium lanjut, pilihan penanganan diharapkan bisa lebih sederhana dan biaya pengobatan berpotensi lebih rendah.",
+          "pagerank_score": 0.09834791331074624,
+          "rank": 2
+        },
+        {
+          "article_id": "8354116",
+          "sentence_id": "8354116_15",
+          "sentence_index": 15,
+          "original_sentence": "\"Kalau kita bisa geser pasien kanker menjadi lebih dini, paling tidak indikasi untuk pengobatan radiasi termasuk proton juga mungkin akan berkurang.",
+          "pagerank_score": 0.08462245513113159,
+          "rank": 4
+        }
+      ],
+      "validation": {
+        "all_from_source": true,
+        "valid_sentence_ids": true,
+        "no_duplicates": true,
+        "no_empty_sentences": true,
+        "original_order_preserved": true,
+        "scores_match_source": true,
+        "count_matches_ratio": true,
+        "no_cross_article_leak": true,
+        "summary_text_exact_join": true
+      }
+    }
+  ]
+}

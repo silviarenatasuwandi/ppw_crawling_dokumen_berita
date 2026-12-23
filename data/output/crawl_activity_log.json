@@ -1,0 +1,64 @@
+{
+  "runs": [
+    {
+      "timestamp": "2026-12-18T13:53:30.617002",
+      "action": "run_article_pipeline",
+      "status": "completed",
+      "detail": "Pipeline artikel 10 selesai hingga Summarization (5/25 kalimat), ROUGE=provisional"
+    },
+    {
+      "timestamp": "2026-12-18T13:53:26.565291",
+      "action": "run_article_pipeline",
+      "status": "completed",
+      "detail": "Pipeline artikel 9 selesai hingga Summarization (7/32 kalimat), ROUGE=provisional"
+    },
+    {
+      "timestamp": "2026-12-18T13:53:22.437064",
+      "action": "run_article_pipeline",
+      "status": "completed",
+      "detail": "Pipeline artikel 8 selesai hingga Summarization (4/17 kalimat), ROUGE=provisional"
+    },
+    {
+      "timestamp": "2026-12-18T13:53:19.759645",
+      "action": "run_article_pipeline",
+      "status": "completed",
+      "detail": "Pipeline artikel 7 selesai hingga Summarization (6/30 kalimat), ROUGE=provisional"
+    },
+    {
+      "timestamp": "2026-12-18T13:53:15.659929",
+      "action": "run_article_pipeline",
+      "status": "completed",
+      "detail": "Pipeline artikel 6 selesai hingga Summarization (4/20 kalimat), ROUGE=provisional"
+    },
+    {
+      "timestamp": "2026-12-18T13:53:13.946329",
+      "action": "run_article_pipeline",
+      "status": "completed",
+      "detail": "Pipeline artikel 5 selesai hingga Summarization (5/25 kalimat), ROUGE=provisional"
+    },
+    {
+      "timestamp": "2026-12-18T13:53:07.615238",
+      "action": "run_article_pipeline",
+      "status": "completed",
+      "detail": "Pipeline artikel 4 selesai hingga Summarization (4/16 kalimat), ROUGE=provisional"
+    },
+    {
+      "timestamp": "2026-12-18T13:53:03.664694",
+      "action": "run_article_pipeline",
+      "status": "completed",
+      "detail": "Pipeline artikel 3 selesai hingga Summarization (8/40 kalimat), ROUGE=provisional"
+    },
+    {
+      "timestamp": "2026-12-18T13:52:59.013816",
+      "action": "run_article_pipeline",
+      "status": "completed",
+      "detail": "Pipeline artikel 2 selesai hingga Summarization (5/25 kalimat), ROUGE=provisional"
+    },
+    {
+      "timestamp": "2026-12-18T13:52:53.856619",
+      "action": "run_article_pipeline",
+      "status": "completed",
+      "detail": "Pipeline artikel 1 selesai hingga Summarization (7/31 kalimat), ROUGE=provisional"
+    }
+  ]
+}

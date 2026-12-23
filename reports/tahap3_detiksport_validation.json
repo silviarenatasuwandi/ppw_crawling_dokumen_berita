@@ -1,0 +1,259 @@
+﻿{
+  "errors_count": 0,
+  "errors": [],
+  "totals": {
+    "articles": 10,
+    "sentences": 261,
+    "summary_sentences": 55,
+    "overall_summary_pct": 21.07,
+    "similarity_pairs": 3522,
+    "edges_before": 3522,
+    "nonzero_sim_pairs": 1236,
+    "edges_after": 209,
+    "isolated_nodes": 75,
+    "graph_nodes": 261
+  },
+  "rouge": {
+    "status": "provisional",
+    "is_final": false,
+    "paired_articles": 0,
+    "unannotated": 10,
+    "csv_per_article_lines": 1,
+    "csv_summary_lines": 4,
+    "macro": {
+      "rouge1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "rouge2": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "rougeL": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    }
+  },
+  "backup": "D:\\document kuliah\\semester 7\\pencarian & penambangan web A\\textrank-summarization\\backup\\liputan6_sebelum_detiksport_20261218_135249",
+  "rows": [
+    {
+      "id": "1",
+      "title": "Asa PBSI Genjot Ubed Demi Tembus ke Olimpiade 2028",
+      "n": 31,
+      "k": 7,
+      "ratio": 22.58,
+      "selected": [
+        2,
+        3,
+        8,
+        11,
+        13,
+        19,
+        20
+      ],
+      "edges": 18,
+      "isolated": 8,
+      "max_sim": 1.0,
+      "min_pr": 0.006198,
+      "max_pr": 0.074772,
+      "word_before": 328,
+      "word_after": 170
+    },
+    {
+      "id": "2",
+      "title": "Pimpin Perbakin, Ini Komitmen Titiek Soeharto",
+      "n": 25,
+      "k": 5,
+      "ratio": 20.0,
+      "selected": [
+        0,
+        2,
+        16,
+        17,
+        24
+      ],
+      "edges": 19,
+      "isolated": 9,
+      "max_sim": 0.9747,
+      "min_pr": 0.008646,
+      "max_pr": 0.112492,
+      "word_before": 516,
+      "word_after": 317
+    },
+    {
+      "id": "3",
+      "title": "Anders Antonsen Jadi Nomor 1 Dunia, Lepas dari Bayang-bayang Axelsen!",
+      "n": 40,
+      "k": 8,
+      "ratio": 20.0,
+      "selected": [
+        1,
+        9,
+        11,
+        14,
+        22,
+        27,
+        32,
+        38
+      ],
+      "edges": 39,
+      "isolated": 9,
+      "max_sim": 0.5853,
+      "min_pr": 0.004637,
+      "max_pr": 0.069346,
+      "word_before": 569,
+      "word_after": 322
+    },
+    {
+      "id": "4",
+      "title": "CEO Ducati Akui Sudah Dekat Rekrut Raul Fernandez",
+      "n": 16,
+      "k": 4,
+      "ratio": 25.0,
+      "selected": [
+        0,
+        1,
+        5,
+        9
+      ],
+      "edges": 8,
+      "isolated": 7,
+      "max_sim": 0.2842,
+      "min_pr": 0.014925,
+      "max_pr": 0.190934,
+      "word_before": 222,
+      "word_after": 120
+    },
+    {
+      "id": "5",
+      "title": "Ranking BWF Usai Turnamen Penutup, Alwi Jadi Tunggal Nomor 1 Indonesia",
+      "n": 25,
+      "k": 5,
+      "ratio": 20.0,
+      "selected": [
+        0,
+        3,
+        5,
+        10,
+        24
+      ],
+      "edges": 16,
+      "isolated": 5,
+      "max_sim": 0.5313,
+      "min_pr": 0.007229,
+      "max_pr": 0.072941,
+      "word_before": 306,
+      "word_after": 201
+    },
+    {
+      "id": "6",
+      "title": "Dear Arsenal, Saka Jangan Diburu-buru",
+      "n": 20,
+      "k": 4,
+      "ratio": 20.0,
+      "selected": [
+        0,
+        11,
+        13,
+        17
+      ],
+      "edges": 16,
+      "isolated": 8,
+      "max_sim": 0.4937,
+      "min_pr": 0.011364,
+      "max_pr": 0.143146,
+      "word_before": 246,
+      "word_after": 133
+    },
+    {
+      "id": "7",
+      "title": "Jadwal dan Klasemen Liga Italia: Lazio Belum Kalah, Ada Roma Vs Juventus!",
+      "n": 30,
+      "k": 6,
+      "ratio": 20.0,
+      "selected": [
+        1,
+        2,
+        11,
+        19,
+        22,
+        23
+      ],
+      "edges": 31,
+      "isolated": 2,
+      "max_sim": 0.7119,
+      "min_pr": 0.0053,
+      "max_pr": 0.074564,
+      "word_before": 267,
+      "word_after": 207
+    },
+    {
+      "id": "8",
+      "title": "Pujian Mourinho untuk Endrick yang Mau Cabut",
+      "n": 17,
+      "k": 4,
+      "ratio": 23.53,
+      "selected": [
+        5,
+        7,
+        10,
+        15
+      ],
+      "edges": 4,
+      "isolated": 10,
+      "max_sim": 0.3368,
+      "min_pr": 0.017647,
+      "max_pr": 0.171697,
+      "word_before": 197,
+      "word_after": 109
+    },
+    {
+      "id": "9",
+      "title": "Jadwal dan Klasemen Liga Inggris: Arsenal Vs MU Big Match Pekan Ini",
+      "n": 32,
+      "k": 7,
+      "ratio": 21.88,
+      "selected": [
+        0,
+        10,
+        15,
+        19,
+        21,
+        22,
+        27
+      ],
+      "edges": 39,
+      "isolated": 5,
+      "max_sim": 0.6456,
+      "min_pr": 0.005405,
+      "max_pr": 0.079131,
+      "word_before": 294,
+      "word_after": 222
+    },
+    {
+      "id": "10",
+      "title": "In this Economy, Piala Dunia di Netflix Bikin Masyarakat AS Ngamuk",
+      "n": 25,
+      "k": 5,
+      "ratio": 20.0,
+      "selected": [
+        0,
+        2,
+        9,
+        22,
+        24
+      ],
+      "edges": 19,
+      "isolated": 12,
+      "max_sim": 0.3942,
+      "min_pr": 0.010135,
+      "max_pr": 0.120959,
+      "word_before": 419,
+      "word_after": 263
+    }
+  ]
+}

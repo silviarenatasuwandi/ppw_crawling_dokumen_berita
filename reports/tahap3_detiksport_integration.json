@@ -1,0 +1,156 @@
+{
+  "stage": "Tahap 3 - Integrasi Pipeline TextRank pada Dataset DetikSport",
+  "generated_at": "2026-12-18T13:53:30",
+  "dataset": {
+    "path": "D:\\document kuliah\\semester 7\\pencarian & penambangan web A\\TextRank_DetikSport_10\\dataset\\berita.csv",
+    "sha256": "5393E2FCFE843612693292CF747E82EC8B826EAD4EE4BDE0FEBB57D851146072",
+    "article_count": 10,
+    "unchanged": true
+  },
+  "configuration": {
+    "similarity_threshold": 0.2,
+    "damping_factor": 0.85,
+    "max_iterations": 100,
+    "tolerance": 1e-06,
+    "summary_ratio": 0.2,
+    "min_summary_sentences": 3
+  },
+  "data_migration": {
+    "reset_requested": true,
+    "backup_dir": "D:\\document kuliah\\semester 7\\pencarian & penambangan web A\\textrank-summarization\\backup\\liputan6_sebelum_detiksport_20261218_135249"
+  },
+  "totals": {
+    "articles_submitted": 10,
+    "articles_completed": 10,
+    "articles_failed": 0,
+    "elapsed_seconds": 41.44
+  },
+  "artifacts": [
+    "data/extracted/extracted_articles.json",
+    "data/processed/processed_articles.json",
+    "data/processed/article_sentences.json",
+    "data/processed/sentence_vectors.json",
+    "data/processed/similarity_scores.json",
+    "data/processed/graph_data.json",
+    "data/processed/graph_statistics.json",
+    "data/processed/pagerank_scores.json",
+    "data/output/summaries.json",
+    "data/output/rouge_evaluation.json",
+    "data/output/rouge_evaluation_per_article.csv",
+    "data/output/rouge_evaluation_summary.csv",
+    "data/output/crawl_activity_log.json",
+    "data/reference/reference_summaries_template.json"
+  ],
+  "articles": [
+    {
+      "article_id": "1",
+      "title": "Asa PBSI Genjot Ubed Demi Tembus ke Olimpiade 2028",
+      "pipeline_completed": true,
+      "elapsed_seconds": 4.667,
+      "summary_sentence_count": 7,
+      "total_sentences": 31,
+      "rouge_status": "provisional",
+      "failed_stage": null,
+      "message": "Seluruh tahapan TextRank untuk artikel 1 selesai (7 kalimat ringkasan; Human Reference berstatus 'pending'; Evaluasi ROUGE berstatus 'provisional')."
+    },
+    {
+      "article_id": "2",
+      "title": "Pimpin Perbakin, Ini Komitmen Titiek Soeharto",
+      "pipeline_completed": true,
+      "elapsed_seconds": 5.171,
+      "summary_sentence_count": 5,
+      "total_sentences": 25,
+      "rouge_status": "provisional",
+      "failed_stage": null,
+      "message": "Seluruh tahapan TextRank untuk artikel 2 selesai (5 kalimat ringkasan; Human Reference berstatus 'pending'; Evaluasi ROUGE berstatus 'provisional')."
+    },
+    {
+      "article_id": "3",
+      "title": "Anders Antonsen Jadi Nomor 1 Dunia, Lepas dari Bayang-bayang Axelsen!",
+      "pipeline_completed": true,
+      "elapsed_seconds": 4.654,
+      "summary_sentence_count": 8,
+      "total_sentences": 40,
+      "rouge_status": "provisional",
+      "failed_stage": null,
+      "message": "Seluruh tahapan TextRank untuk artikel 3 selesai (8 kalimat ringkasan; Human Reference berstatus 'pending'; Evaluasi ROUGE berstatus 'provisional')."
+    },
+    {
+      "article_id": "4",
+      "title": "CEO Ducati Akui Sudah Dekat Rekrut Raul Fernandez",
+      "pipeline_completed": true,
+      "elapsed_seconds": 3.956,
+      "summary_sentence_count": 4,
+      "total_sentences": 16,
+      "rouge_status": "provisional",
+      "failed_stage": null,
+      "message": "Seluruh tahapan TextRank untuk artikel 4 selesai (4 kalimat ringkasan; Human Reference berstatus 'pending'; Evaluasi ROUGE berstatus 'provisional')."
+    },
+    {
+      "article_id": "5",
+      "title": "Ranking BWF Usai Turnamen Penutup, Alwi Jadi Tunggal Nomor 1 Indonesia",
+      "pipeline_completed": true,
+      "elapsed_seconds": 6.321,
+      "summary_sentence_count": 5,
+      "total_sentences": 25,
+      "rouge_status": "provisional",
+      "failed_stage": null,
+      "message": "Seluruh tahapan TextRank untuk artikel 5 selesai (5 kalimat ringkasan; Human Reference berstatus 'pending'; Evaluasi ROUGE berstatus 'provisional')."
+    },
+    {
+      "article_id": "6",
+      "title": "Dear Arsenal, Saka Jangan Diburu-buru",
+      "pipeline_completed": true,
+      "elapsed_seconds": 1.713,
+      "summary_sentence_count": 4,
+      "total_sentences": 20,
+      "rouge_status": "provisional",
+      "failed_stage": null,
+      "message": "Seluruh tahapan TextRank untuk artikel 6 selesai (4 kalimat ringkasan; Human Reference berstatus 'pending'; Evaluasi ROUGE berstatus 'provisional')."
+    },
+    {
+      "article_id": "7",
+      "title": "Jadwal dan Klasemen Liga Italia: Lazio Belum Kalah, Ada Roma Vs Juventus!",
+      "pipeline_completed": true,
+      "elapsed_seconds": 4.1,
+      "summary_sentence_count": 6,
+      "total_sentences": 30,
+      "rouge_status": "provisional",
+      "failed_stage": null,
+      "message": "Seluruh tahapan TextRank untuk artikel 7 selesai (6 kalimat ringkasan; Human Reference berstatus 'pending'; Evaluasi ROUGE berstatus 'provisional')."
+    },
+    {
+      "article_id": "8",
+      "title": "Pujian Mourinho untuk Endrick yang Mau Cabut",
+      "pipeline_completed": true,
+      "elapsed_seconds": 2.681,
+      "summary_sentence_count": 4,
+      "total_sentences": 17,
+      "rouge_status": "provisional",
+      "failed_stage": null,
+      "message": "Seluruh tahapan TextRank untuk artikel 8 selesai (4 kalimat ringkasan; Human Reference berstatus 'pending'; Evaluasi ROUGE berstatus 'provisional')."
+    },
+    {
+      "article_id": "9",
+      "title": "Jadwal dan Klasemen Liga Inggris: Arsenal Vs MU Big Match Pekan Ini",
+      "pipeline_completed": true,
+      "elapsed_seconds": 4.126,
+      "summary_sentence_count": 7,
+      "total_sentences": 32,
+      "rouge_status": "provisional",
+      "failed_stage": null,
+      "message": "Seluruh tahapan TextRank untuk artikel 9 selesai (7 kalimat ringkasan; Human Reference berstatus 'pending'; Evaluasi ROUGE berstatus 'provisional')."
+    },
+    {
+      "article_id": "10",
+      "title": "In this Economy, Piala Dunia di Netflix Bikin Masyarakat AS Ngamuk",
+      "pipeline_completed": true,
+      "elapsed_seconds": 4.05,
+      "summary_sentence_count": 5,
+      "total_sentences": 25,
+      "rouge_status": "provisional",
+      "failed_stage": null,
+      "message": "Seluruh tahapan TextRank untuk artikel 10 selesai (5 kalimat ringkasan; Human Reference berstatus 'pending'; Evaluasi ROUGE berstatus 'provisional')."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "generated_at": "2026-12-18T11:32:33.451421",
+  "source_file": "data\\extracted\\extracted_articles.json",
+  "annotation_guidelines": [
+    "Baca artikel asli secara keseluruhan sebelum menulis ringkasan.",
+    "Identifikasi topik utama, fakta inti, informasi pendukung relevan, dan kesimpulan artikel.",
+    "Susun kembali ringkasan dengan bahasa sendiri tanpa menyalin hasil TextRank.",
+    "Jangan menambahkan fakta atau opini di luar isi artikel asli.",
+    "Pastikan ringkasan dapat dipahami secara mandiri tanpa membaca artikel penuh."
+  ],
+  "status_counts": {
+    "total": 6,
+    "pending": 5,
+    "reviewed": 0,
+    "approved": 1
+  },
+  "references": [
+    {
+      "article_id": "8355494",
+      "title": "Tantangan Obesitas dan Diabetes Membutuhkan Perubahan Berkelanjutan",
+      "source_url": "https://kesehatan.liputan6.com/info-sehat/read/8355494/tantangan-obesitas-dan-diabetes-membutuhkan-perubahan-berkelanjutan",
+      "reference_summary": "Obesitas dan diabetes masih menjadi persoalan kesehatan serius di Indonesia, dengan prevalensi obesitas orang dewasa mencapai 23,4 persen pada 2023 dan sekitar 20,4 juta orang dewasa diperkirakan hidup dengan diabetes pada 2024. Sebanyak 73,2 persen penyandang diabetes diperkirakan belum mengetahui kondisi kesehatannya sehingga kesadaran masyarakat, pemeriksaan berkala, dan deteksi dini perlu ditingkatkan. Dalam menghadapi tantangan tersebut, Novo Indonesia mengusung tujuan Driving Change for Lasting Health dengan membangun organisasi yang memahami kebutuhan pasien melalui budaya kerja The Novo Way. Perusahaan juga menerapkan program pengembangan karyawan, pembelajaran 70:20:10, kebijakan cuti, serta dukungan terhadap lingkungan kerja yang inklusif. Pengembangan organisasi dan karyawan tersebut menjadi bagian dari komitmen perusahaan untuk mendukung kebutuhan pasien serta mewujudkan kesehatan yang berkelanjutan.",
+      "reference_sentence_count": 5,
+      "annotator": "herly",
+      "annotation_status": "approved",
+      "notes": "Draft Human Reference Summary telah diisi; menunggu peninjauan dan persetujuan manusia."
+    },
+    {
+      "article_id": "8355219",
+      "title": "7 Selebritas yang Terbuka soal Pengalaman Hidup dengan Gangguan Bipolar",
+      "source_url": "https://kesehatan.liputan6.com/psikologi/read/8355219/7-selebritas-yang-terbuka-soal-pengalaman-hidup-dengan-gangguan-bipolar",
+      "reference_summary": "Gangguan bipolar merupakan kondisi kesehatan mental yang ditandai perubahan suasana hati ekstrem, mulai dari episode hipomania atau mania hingga depresi, yang dapat memengaruhi kehidupan sehari-hari. Sejumlah selebritas dunia, seperti Selena Gomez, Linda Hamilton, Ye, Mariah Carey, Chappell Roan, Carrie Fisher, dan Catherine Zeta-Jones, telah membagikan pengalaman mereka hidup dengan kondisi tersebut. Pengalaman mereka mencakup proses mendapatkan diagnosis, menghadapi gejala, menjalani terapi dan pengobatan, hingga menerima kondisi kesehatan mentalnya. Beberapa di antaranya juga menggunakan pengalaman pribadi untuk meningkatkan kesadaran masyarakat dan mengurangi stigma terhadap gangguan kesehatan mental. Keterbukaan tersebut menunjukkan bahwa gangguan bipolar dapat dialami siapa saja dan penanganan, dukungan lingkungan, serta penerimaan diri merupakan bagian penting dalam menjalani kehidupan dengannya.",
+      "reference_sentence_count": 5,
+      "annotator": "",
+      "annotation_status": "pending",
+      "notes": "Draft Human Reference Summary telah diisi; menunggu peninjauan dan persetujuan manusia."
+    },
+    {
+      "article_id": "8355375",
+      "title": "6 Manfaat Menonton Ulang Serial Favorit untuk Kesehatan Mental",
+      "source_url": "https://kesehatan.liputan6.com/psikologi/read/8355375/6-manfaat-menonton-ulang-serial-favorit-untuk-kesehatan-mental",
+      "reference_summary": "Menonton ulang serial favorit dapat memberikan manfaat bagi kesehatan mental karena tayangan yang sudah dikenal tidak membutuhkan banyak energi untuk memahami karakter dan jalan ceritanya. Kebiasaan ini dapat membantu mengurangi beban pikiran, meredakan stres dan kecemasan, serta memberikan rasa nyaman melalui pengalaman yang dapat diprediksi. Selain itu, cerita dan karakter yang familier dapat membantu mengatur emosi, meningkatkan suasana hati, serta menciptakan keterikatan emosional dengan tokoh dalam serial. Tayangan favorit juga dapat menghadirkan nostalgia, mengurangi rasa bosan dan kesepian, serta menjadi sarana membangun kebersamaan melalui percakapan dengan orang lain. Meskipun demikian, kebiasaan menonton ulang perlu dilakukan secara seimbang agar tidak mengganggu waktu tidur, pekerjaan, maupun interaksi sosial.",
+      "reference_sentence_count": 5,
+      "annotator": "",
+      "annotation_status": "pending",
+      "notes": "Draft Human Reference Summary telah diisi; menunggu peninjauan dan persetujuan manusia."
+    },
+    {
+      "article_id": "8355321",
+      "title": "Black Mold Adalah Jamur di Dinding Rumah, Kenali Gejala dan Bahayanya",
+      "source_url": "https://kesehatan.liputan6.com/info-sehat/read/8355321/black-mold-adalah-jamur-di-dinding-rumah-kenali-gejala-dan-bahayanya",
+      "reference_summary": "Black mold merupakan jamur berwarna hijau tua hingga hitam yang umumnya tumbuh di lingkungan lembap, seperti dinding yang mengalami kebocoran air dan memiliki sirkulasi udara buruk. Salah satu spesies yang sering dikaitkan dengan jamur ini adalah Stachybotrys chartarum, tetapi warna hitam tidak cukup untuk memastikan jenis jamur tanpa pemeriksaan khusus. Paparannya dapat memicu reaksi alergi berupa batuk, bersin, hidung tersumbat, dan iritasi mata, serta memperburuk gejala asma pada orang yang sensitif. Pencegahan dapat dilakukan dengan menjaga kelembapan rumah pada kisaran 30–50 persen, memperbaiki kebocoran, memastikan ventilasi berfungsi, mengeringkan benda basah, dan menggunakan penyaring udara HEPA. Jika jamur tumbuh di rumah, sumber kelembapan perlu ditangani, sedangkan area terkontaminasi luas sebaiknya ditangani secara profesional dan keluhan kesehatan perlu dikonsultasikan kepada tenaga medis.",
+      "reference_sentence_count": 5,
+      "annotator": "",
+      "annotation_status": "pending",
+      "notes": "Draft Human Reference Summary telah diisi; menunggu peninjauan dan persetujuan manusia."
+    },
+    {
+      "article_id": "8355297",
+      "title": "Mantan Sudah Punya Pacar Baru? Ini 4 Cara agar Cepat Move On",
+      "source_url": "https://kesehatan.liputan6.com/relationship/read/8355297/mantan-sudah-punya-pacar-baru-ini-4-cara-agar-cepat-move-on",
+      "reference_summary": "Mengetahui mantan kekasih telah memiliki pasangan baru dapat memunculkan kesedihan, kekecewaan, kemarahan, dan perasaan tertinggal, terutama ketika seseorang belum sepenuhnya pulih dari perpisahan. Menghadapi situasi tersebut dapat dimulai dengan menerima emosi yang muncul dan menyayangi diri sendiri tanpa membandingkan nilai diri dengan pasangan baru mantan. Seseorang juga disarankan untuk tidak terburu-buru mencari pasangan baru hanya demi mengalihkan perhatian atau membuktikan bahwa dirinya telah bahagia. Mengalihkan fokus pada kesehatan fisik dan mental melalui hobi, aktivitas positif, serta dukungan teman dan keluarga dapat membantu proses pemulihan. Jika kesedihan terus mengganggu kehidupan sehari-hari, bantuan psikolog atau terapis dapat dipertimbangkan karena move on merupakan proses pemulihan pribadi, bukan perlombaan untuk mendapatkan pasangan baru.",
+      "reference_sentence_count": 5,
+      "annotator": "",
+      "annotation_status": "pending",
+      "notes": "Draft Human Reference Summary telah diisi; menunggu peninjauan dan persetujuan manusia."
+    },
+    {
+      "article_id": "8354116",
+      "title": "Dokter Ungkap Tantangan Utama Penanganan Kanker",
+      "source_url": "https://kesehatan.liputan6.com/info-sehat/read/8354116/dokter-ungkap-tantangan-utama-penanganan-kanker",
+      "reference_summary": "",
+      "reference_sentence_count": 0,
+      "annotator": "",
+      "annotation_status": "pending",
+      "notes": "Template otomatis untuk artikel baru; menunggu penulisan ringkasan acuan oleh manusia."
+    }
+  ],
+  "updated_at": "2026-12-18T12:42:47.910061"
+}

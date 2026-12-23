@@ -1,0 +1,2656 @@
+{
+  "generated_at": "2026-12-18T12:42:47.894108",
+  "pagerank_config": {
+    "algorithm": "NetworkX PageRank (TextRank)",
+    "damping_factor": 0.85,
+    "max_iterations": 100,
+    "tolerance": 1e-06,
+    "weight_attribute": "weight",
+    "graph_type": "undirected_weighted_graph",
+    "dangling_node_handling": "uniform redistribution over all nodes in the same article",
+    "per_article_isolation": true
+  },
+  "overall_statistics": {
+    "articles_processed": 6,
+    "total_nodes_scored": 246,
+    "total_valid_scores": 246,
+    "total_edges": 239,
+    "total_isolated_nodes": 43,
+    "min_score_overall": 0.00312174817898023,
+    "max_score_overall": 0.11174630017437559,
+    "mean_score_overall": 0.024390243902439022
+  },
+  "articles": [
+    {
+      "article_id": "8355494",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8355494/tantangan-obesitas-dan-diabetes-membutuhkan-perubahan-berkelanjutan",
+      "title": "Tantangan Obesitas dan Diabetes Membutuhkan Perubahan Berkelanjutan",
+      "node_count": 29,
+      "edge_count": 14,
+      "isolated_node_count": 11,
+      "total_score": 1.0000000000000004,
+      "min_score": 0.007633587786259545,
+      "max_score": 0.1007322042855951,
+      "mean_score": 0.03448275862068967,
+      "valid_score_count": 29,
+      "validation": {
+        "node_count": 29,
+        "score_sum": 1.0000000000000004,
+        "all_finite": true,
+        "all_non_negative": true,
+        "sum_close_to_one": true,
+        "ranks_unique": true,
+        "sorted_correctly": true,
+        "isolated_nodes_scored": true
+      },
+      "ranked_sentences": [
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_27",
+          "sentence_index": 27,
+          "original_sentence": "Adhika mengatakan, pengembangan karyawan menjadi bagian penting dalam mendukung tujuan perusahaan.",
+          "degree": 4,
+          "is_isolated": false,
+          "pagerank_score": 0.1007322042855951,
+          "rank": 1
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_13",
+          "sentence_index": 13,
+          "original_sentence": "Lebih lanjut, dia, menambahkan,\"Kami percaya, untuk dapat berkontribusi dalam menjawab kebutuhan pasien diabetes dan obesitas, kami perlu membangun organisasi yang memahami kebutuhan pasien serta memiliki kapabilitas yang relevan.\"",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.08486691354585642,
+          "rank": 2
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_6",
+          "sentence_index": 6,
+          "original_sentence": "Dari jumlah tersebut, 73,2 persen belum mengetahui bahwa mereka mengidap diabetes.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.06864713307881493,
+          "rank": 3
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_25",
+          "sentence_index": 25,
+          "original_sentence": "Upaya membangun lingkungan kerja tersebut turut mendapat pengakuan melalui penghargaan Best Place to Work selama lima tahun berturut-turut pada 2021–2025.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.060607310635279285,
+          "rank": 4
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_19",
+          "sentence_index": 19,
+          "original_sentence": "Sebanyak 70 persen pembelajaran berasal dari pengalaman kerja langsung, 20 persen dari interaksi dengan rekan kerja dan pemimpin, serta 10 persen melalui pelatihan formal.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.05953092726655243,
+          "rank": 5
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_1",
+          "sentence_index": 1,
+          "original_sentence": "Sekitar satu dari empat orang dewasa mengalami obesitas.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.05089058524173029,
+          "rank": 6
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_4",
+          "sentence_index": 4,
+          "original_sentence": "Survei Kesehatan Indonesia (SKI) 2023 mencatat prevalensi obesitas pada orang dewasa mencapai 23,4 persen.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.05089058524173029,
+          "rank": 7
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_10",
+          "sentence_index": 10,
+          "original_sentence": "Salah satunya perusahaan kesehatan global Novo, yang telah berkiprah di Indonesia selama lebih dari 20 tahun dengan tujuan Driving Change for Lasting Health .",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.05089058524173029,
+          "rank": 8
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_12",
+          "sentence_index": 12,
+          "original_sentence": "\" Driving Change for Lasting Health adalah purpose kami sebagai organisasi, yang menuntun cara kami bekerja setiap hari,\" Kata Adhika, Senin, 14 Desember 2026.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.05089058524173029,
+          "rank": 9
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_11",
+          "sentence_index": 11,
+          "original_sentence": "Associate Director, People & Organisation Novo Indonesia, Adhika Widya Sena, mengatakan, tujuan tersebut menjadi landasan perusahaan dalam menjalankan aktivitas sehari-hari, termasuk membangun organisasi yang memahami kebutuhan pasien.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.048802686496876226,
+          "rank": 10
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_17",
+          "sentence_index": 17,
+          "original_sentence": "Pengembangan karyawan juga menjadi bagian dari upaya membangun organisasi yang berkelanjutan.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.04504738072502847,
+          "rank": 11
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_26",
+          "sentence_index": 26,
+          "original_sentence": "Pada 2025, perusahaan juga memperoleh penghargaan Best Place to Work for Women.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.04390870877586717,
+          "rank": 12
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_2",
+          "sentence_index": 2,
+          "original_sentence": "Di sisi lain, sebagian besar penyandang diabetes belum mengetahui kondisi kesehatannya.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.0422502432169082,
+          "rank": 13
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_28",
+          "sentence_index": 28,
+          "original_sentence": "\"Dalam mencapai purpose perusahaan, elemen terpenting adalah bagaimana setiap karyawan dapat terus berkembang, merasa didukung, dan memiliki kesempatan untuk berkontribusi,\" pungkasnya.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.0355750981988804,
+          "rank": 14
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_24",
+          "sentence_index": 24,
+          "original_sentence": "Per September 2026, perempuan menempati 56 persen posisi dalam Management Team dan 57 persen jalur karier tingkat manajer.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.03313403740464569,
+          "rank": 15
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_9",
+          "sentence_index": 9,
+          "original_sentence": "Upaya menghadapi obesitas dan diabetes juga membutuhkan dukungan dari berbagai pihak.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.03223057361643614,
+          "rank": 16
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_16",
+          "sentence_index": 16,
+          "original_sentence": "Keempat prinsip tersebut menekankan pentingnya memahami kebutuhan pasien dan konsumen, meningkatkan kinerja, menetapkan prioritas yang jelas, serta menjaga kepedulian, rasa hormat, keselamatan pasien, dan integritas.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.0320953400627437,
+          "rank": 17
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_21",
+          "sentence_index": 21,
+          "original_sentence": "Dukungan terhadap karyawan juga diwujudkan melalui kebijakan cuti dan lingkungan kerja yang inklusif.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.025039636074740038,
+          "rank": 18
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_0",
+          "sentence_index": 0,
+          "original_sentence": "Liputan6.com, Jakarta - Obesitas dan diabetes masih menjadi persoalan kesehatan yang perlu mendapat perhatian serius di Indonesia.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.007633587786259545,
+          "rank": 19
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_3",
+          "sentence_index": 3,
+          "original_sentence": "Situasi ini menunjukkan bahwa penanganan kedua penyakit tersebut masih menghadapi tantangan besar.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.007633587786259545,
+          "rank": 20
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_5",
+          "sentence_index": 5,
+          "original_sentence": "Sementara itu, International Diabetes Federation (IDF) melalui Diabetes Atlas edisi ke-11 memperkirakan ada 20,4 juta orang dewasa di Indonesia yang hidup dengan diabetes pada 2024.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.007633587786259545,
+          "rank": 21
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_7",
+          "sentence_index": 7,
+          "original_sentence": "Angka tersebut memperlihatkan pentingnya meningkatkan kesadaran masyarakat terhadap kesehatan, termasuk mengenali faktor risiko dan melakukan pemeriksaan secara berkala.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.007633587786259545,
+          "rank": 22
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_8",
+          "sentence_index": 8,
+          "original_sentence": "Deteksi dini dapat membantu seseorang memahami kondisi tubuh dan mengambil langkah penanganan yang tepat.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.007633587786259545,
+          "rank": 23
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_14",
+          "sentence_index": 14,
+          "original_sentence": "Komitmen tersebut diterapkan melalui budaya kerja yang disebut The Novo Way.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.007633587786259545,
+          "rank": 24
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_15",
+          "sentence_index": 15,
+          "original_sentence": "Budaya ini dibangun berdasarkan empat prinsip, yakni Customer Obsession, Competitiveness, Clarity, serta Care & Integrity.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.007633587786259545,
+          "rank": 25
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_18",
+          "sentence_index": 18,
+          "original_sentence": "Salah satu pendekatan yang diterapkan adalah model pembelajaran 70:20:10.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.007633587786259545,
+          "rank": 26
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_20",
+          "sentence_index": 20,
+          "original_sentence": "Selain itu, tersedia sejumlah program pengembangan, seperti Novo Indonesia Academy, kompetisi ide proyek bisnis STEP, proyek lintas fungsi, hingga kesempatan memperoleh pengalaman internasional.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.007633587786259545,
+          "rank": 27
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_22",
+          "sentence_index": 22,
+          "original_sentence": "Perusahaan menyediakan caregiver leave selama dua minggu, cuti melahirkan hingga enam bulan, serta cuti ayah selama 3,5 bulan.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.007633587786259545,
+          "rank": 28
+        },
+        {
+          "article_id": "8355494",
+          "sentence_id": "8355494_23",
+          "sentence_index": 23,
+          "original_sentence": "Perwakilan karyawan melalui program All-In Ambassador turut menjadi wadah untuk menyampaikan perspektif dan pengalaman mereka.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.007633587786259545,
+          "rank": 29
+        }
+      ]
+    },
+    {
+      "article_id": "8355219",
+      "url": "https://kesehatan.liputan6.com/psikologi/read/8355219/7-selebritas-yang-terbuka-soal-pengalaman-hidup-dengan-gangguan-bipolar",
+      "title": "7 Selebritas yang Terbuka soal Pengalaman Hidup dengan Gangguan Bipolar",
+      "node_count": 55,
+      "edge_count": 55,
+      "isolated_node_count": 9,
+      "total_score": 1.0000000000000004,
+      "min_score": 0.0031678986272439284,
+      "max_score": 0.05207171757559552,
+      "mean_score": 0.01818181818181819,
+      "valid_score_count": 55,
+      "validation": {
+        "node_count": 55,
+        "score_sum": 1.0000000000000004,
+        "all_finite": true,
+        "all_non_negative": true,
+        "sum_close_to_one": true,
+        "ranks_unique": true,
+        "sorted_correctly": true,
+        "isolated_nodes_scored": true
+      },
+      "ranked_sentences": [
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_40",
+          "sentence_index": 40,
+          "original_sentence": "Roan mengatakan bahwa gangguan bipolar memengaruhi kehidupannya sehari-hari dan menjadi bagian penting dari perjalanan musiknya.",
+          "degree": 7,
+          "is_isolated": false,
+          "pagerank_score": 0.05207171757559552,
+          "rank": 1
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_3",
+          "sentence_index": 3,
+          "original_sentence": "Melalui wawancara, dokumenter, hingga media sosial, mereka menceritakan perjalanan mendapatkan diagnosis, menjalani pengobatan, serta menghadapi tantangan dalam kehidupan sehari-hari.",
+          "degree": 6,
+          "is_isolated": false,
+          "pagerank_score": 0.04009758594446203,
+          "rank": 2
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_34",
+          "sentence_index": 34,
+          "original_sentence": "Penyanyi dan penulis lagu Chappell Roan juga pernah membagikan pengalamannya mendapatkan diagnosis gangguan bipolar tipe 2.",
+          "degree": 5,
+          "is_isolated": false,
+          "pagerank_score": 0.037527529624165654,
+          "rank": 3
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_7",
+          "sentence_index": 7,
+          "original_sentence": "Aktris yang kini 34 tahun itu, mengatakan bahwa setelah bertahun-tahun mengalami berbagai hal, ia akhirnya memahami kondisi kesehatan mental yang dialaminya.",
+          "degree": 6,
+          "is_isolated": false,
+          "pagerank_score": 0.0375150390840866,
+          "rank": 4
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_28",
+          "sentence_index": 28,
+          "original_sentence": "Penyanyi legendaris asal Amerika Serikat Mariah Carey, mengungkapkan kepada publik pada 2018 bahwa dirinya telah didiagnosis mengalami gangguan bipolar tipe 2 hampir dua dekade sebelumnya.",
+          "degree": 5,
+          "is_isolated": false,
+          "pagerank_score": 0.036568838865913986,
+          "rank": 5
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_32",
+          "sentence_index": 32,
+          "original_sentence": "Carey berharap pengalamannya dapat membantu mengurangi stigma terhadap orang-orang yang hidup dengan gangguan kesehatan mental.",
+          "degree": 5,
+          "is_isolated": false,
+          "pagerank_score": 0.03345784013231366,
+          "rank": 6
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_54",
+          "sentence_index": 54,
+          "original_sentence": "Mendapatkan diagnosis, menjalani penanganan, serta memperoleh dukungan dari lingkungan menjadi bagian penting dalam menghadapi kondisi kesehatan mental ini.",
+          "degree": 5,
+          "is_isolated": false,
+          "pagerank_score": 0.03294958142130885,
+          "rank": 7
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_36",
+          "sentence_index": 36,
+          "original_sentence": "Ia menceritakan bahwa dirinya menjalani pengobatan dan terapi secara intensif.",
+          "degree": 4,
+          "is_isolated": false,
+          "pagerank_score": 0.03111773723859904,
+          "rank": 8
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_42",
+          "sentence_index": 42,
+          "original_sentence": "Aktris sekaligus penulis Carrie Fisher, yang dikenal melalui perannya sebagai Princess Leia dalam Star Wars, mengetahui bahwa dirinya mengalami gangguan bipolar ketika berusia 24 tahun.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.030812012352386814,
+          "rank": 9
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_20",
+          "sentence_index": 20,
+          "original_sentence": "Pengalamannya menjadi pengingat bahwa proses memahami dan menangani gangguan kesehatan mental dapat membutuhkan waktu serta dukungan yang berkelanjutan.",
+          "degree": 4,
+          "is_isolated": false,
+          "pagerank_score": 0.02948550554789359,
+          "rank": 10
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_53",
+          "sentence_index": 53,
+          "original_sentence": "Keterbukaan para selebritas tersebut menunjukkan bahwa gangguan bipolar dapat dialami oleh siapa saja, termasuk mereka yang memiliki karier dan kehidupan publik yang terlihat sukses.",
+          "degree": 4,
+          "is_isolated": false,
+          "pagerank_score": 0.028158522916103365,
+          "rank": 11
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_30",
+          "sentence_index": 30,
+          "original_sentence": "Dalam wawancara dengan People , Wanita kelahiran 1969 itu mengaku sempat menyangkal diagnosis tersebut karena takut kehilangan berbagai hal dalam kehidupannya.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.02766908517680817,
+          "rank": 12
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_13",
+          "sentence_index": 13,
+          "original_sentence": "Aktris senior Linda Hamilton, juga pernah mengungkapkan dirinya terkena bipolar.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.02674145611097302,
+          "rank": 13
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_15",
+          "sentence_index": 15,
+          "original_sentence": "Ia bahkan menyebut periode tersebut sebagai tahun-tahun yang hilang dalam kehidupannya.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.02635522063746402,
+          "rank": 14
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_49",
+          "sentence_index": 49,
+          "original_sentence": "Pemeran Morticia Addams dalam series Wednesday , Catherine Zeta-Jones mengungkapkan pada 2011 bahwa dirinya mengalami gangguan bipolar tipe 2.",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.02331923986711031,
+          "rank": 15
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_5",
+          "sentence_index": 5,
+          "original_sentence": "Penyanyi sekaligus aktris cilik itu mengungkapkan bahwa dirinya didiagnosis gangguan bipolar pada 2020.",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.021379060636533918,
+          "rank": 16
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_21",
+          "sentence_index": 21,
+          "original_sentence": "3. Ye (Kanye West)",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.021119324181626185,
+          "rank": 17
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_22",
+          "sentence_index": 22,
+          "original_sentence": "Musisi sekaligus rapper yang sebelumnya dikenal sebagai Kanye West, pernah membicarakan gangguan bipolar melalui album musiknya yang berjudul \"Ye\" pada 2018.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.021119324181626185,
+          "rank": 18
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_4",
+          "sentence_index": 4,
+          "original_sentence": "1. Selena Gomez",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.021119324181626167,
+          "rank": 19
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_9",
+          "sentence_index": 9,
+          "original_sentence": "Pengalaman Selena juga diangkat dalam dokumenter Selena Gomez: My Mind & Me yang dirilis pada 2022.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.021119324181626167,
+          "rank": 20
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_29",
+          "sentence_index": 29,
+          "original_sentence": "Carey mengatakan bahwa diagnosis tersebut diperoleh setelah dirinya mengalami masalah kesehatan mental yang membuatnya harus mendapatkan perawatan di rumah sakit.",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.020235792604454888,
+          "rank": 21
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_47",
+          "sentence_index": 47,
+          "original_sentence": "Ia juga berpendapat bahwa orang-orang yang mampu menjalani kehidupan sehari-hari sambil menghadapi kondisi tersebut seharusnya tidak merasa malu.",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.020117087663640235,
+          "rank": 22
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_39",
+          "sentence_index": 39,
+          "original_sentence": "Ia mengaku proses tersebut tidak mudah karena sempat kesulitan memahami perubahan kondisi yang dialaminya.",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.0196396228403992,
+          "rank": 23
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_43",
+          "sentence_index": 43,
+          "original_sentence": "Namun, aktris senior tersebut sempat menolak diagnosisnya.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.019604308717986484,
+          "rank": 24
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_41",
+          "sentence_index": 41,
+          "original_sentence": "6. Carrie Fisher",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.017437023496199952,
+          "rank": 25
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_31",
+          "sentence_index": 31,
+          "original_sentence": "Namun, setelah bertahun-tahun menyimpan kondisi tersebut, ia akhirnya memutuskan untuk berbicara secara terbuka.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.016546862419678378,
+          "rank": 26
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_1",
+          "sentence_index": 1,
+          "original_sentence": "Kondisi ini ditandai dengan perubahan suasana hati yang ekstrem, mulai dari hipomania atau episode mania hingga depresi yang dapat memengaruhi kehidupan sehari-hari penderitanya.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.016127009105999172,
+          "rank": 27
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_18",
+          "sentence_index": 18,
+          "original_sentence": "Dalam wawancara dengan People pada 2025, Hamilton mengatakan bahwa kini dirinya telah menemukan keseimbangan dalam kehidupan sehari-hari.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.015883427725788355,
+          "rank": 28
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_12",
+          "sentence_index": 12,
+          "original_sentence": "2. Linda Hamilton",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.015715470577828447,
+          "rank": 29
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_16",
+          "sentence_index": 16,
+          "original_sentence": "Pada masa itu, Hamilton belum memahami penyebab perubahan suasana hatinya yang begitu intens.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.015162383199750707,
+          "rank": 30
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_19",
+          "sentence_index": 19,
+          "original_sentence": "Ia juga memanfaatkan berbagai strategi yang dipelajarinya selama menjalani terapi selama bertahun-tahun.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.015160094420955944,
+          "rank": 31
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_14",
+          "sentence_index": 14,
+          "original_sentence": "Aktris yang dikenal melalui perannya sebagai Sarah Connor dalam serial film Terminator itu, mengaku bahwa dirinya mengalami gejala selama kurang lebih 20 tahun, sejak usia 20 hingga 40 tahun.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.015108936696291821,
+          "rank": 32
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_35",
+          "sentence_index": 35,
+          "original_sentence": "Melalui Instagram pada 2022, Roan mengungkapkan bahwa kondisi tersebut cukup memengaruhi kehidupannya, termasuk ketika harus menjalani aktivitas promosi musik.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.015025098664038622,
+          "rank": 33
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_37",
+          "sentence_index": 37,
+          "original_sentence": "Bahkan, selama beberapa minggu menjelang perilisan salah satu lagunya, Roan mengikuti terapi rawat jalan dan terapi individu sebanyak empat hari dalam seminggu.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.014975330616027054,
+          "rank": 34
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_23",
+          "sentence_index": 23,
+          "original_sentence": "Dalam album tersebut, ia menyebut kondisi bipolar sebagai kekuatan super.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.014569563186444213,
+          "rank": 35
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_10",
+          "sentence_index": 10,
+          "original_sentence": "Film tersebut mengikuti perjalanan hidup dan kariernya, termasuk pengalamannya menghadapi gangguan bipolar dan penyakit autoimun lupus.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.014238652565946693,
+          "rank": 36
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_38",
+          "sentence_index": 38,
+          "original_sentence": "Dalam wawancara dengan Vanity Fair pada 2023, Penyanyi pop itu juga menceritakan bahwa dirinya membutuhkan waktu sekitar dua tahun untuk menemukan pengobatan yang sesuai.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.0133038907482834,
+          "rank": 37
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_24",
+          "sentence_index": 24,
+          "original_sentence": "Namun, dalam wawancara bersama David Letterman pada 2019, Ye juga menjelaskan bahwa hidup dengan gangguan tersebut memiliki tantangan tersendiri.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.013058637825863936,
+          "rank": 38
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_48",
+          "sentence_index": 48,
+          "original_sentence": "7. Catherine Zeta-Jones",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.01137468146949862,
+          "rank": 39
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_33",
+          "sentence_index": 33,
+          "original_sentence": "5. Chappell Roan",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.011192473014117653,
+          "rank": 40
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_52",
+          "sentence_index": 52,
+          "original_sentence": "Namun, setelah kabar diagnosisnya tersebar, ia memilih untuk terbuka mengenai kondisi tersebut.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.01035176146637686,
+          "rank": 41
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_27",
+          "sentence_index": 27,
+          "original_sentence": "4. Mariah Carey",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.010262072535881647,
+          "rank": 42
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_8",
+          "sentence_index": 8,
+          "original_sentence": "Menurutnya, mendapatkan informasi mengenai diagnosis tersebut justru membantunya memahami diri sendiri dan mengurangi rasa takut yang dideritanya selama ini.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.009280717512831787,
+          "rank": 43
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_26",
+          "sentence_index": 26,
+          "original_sentence": "Namun, dalam surat terbuka yang diterbitkan di The Wall Street Journal, ia kembali menyatakan bahwa dirinya mengalami gangguan bipolar.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.009261314579723592,
+          "rank": 44
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_45",
+          "sentence_index": 45,
+          "original_sentence": "Dalam memoarnya berjudul Wishful Drinking yang diterbitkan pada 2008, Fisher pernah menyoroti stigma terhadap gangguan kesehatan mental, khususnya bipolar.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.009110378095150768,
+          "rank": 45
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_46",
+          "sentence_index": 46,
+          "original_sentence": "Menurutnya, menjalani kehidupan dengan gangguan bipolar membutuhkan ketahanan dan keberanian.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.009043050747422995,
+          "rank": 46
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_0",
+          "sentence_index": 0,
+          "original_sentence": "Liputan6.com, Jakarta - Gangguan bipolar merupakan salah satu kondisi kesehatan mental yang masih kerap disalahpahami masyarakat.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.0031678986272439284,
+          "rank": 47
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_2",
+          "sentence_index": 2,
+          "original_sentence": "Melansir Everyday Health , Kamis (17/12/2026), sejumlah selebritas dunia pernah membagikan pengalaman mereka hidup dengan gangguan bipolar.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.0031678986272439284,
+          "rank": 48
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_6",
+          "sentence_index": 6,
+          "original_sentence": "Pengakuan tersebut disampaikannya saat berbincang dengan Miley Cyrus melalui Instagram Live.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.0031678986272439284,
+          "rank": 49
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_11",
+          "sentence_index": 11,
+          "original_sentence": "Pada 2021, Selena turut mendirikan platform Wondermind untuk meningkatkan kesadaran mengenai kesehatan mental dan membagikan berbagai cara sederhana dalam menjaga kesejahteraan psikologis.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.0031678986272439284,
+          "rank": 50
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_17",
+          "sentence_index": 17,
+          "original_sentence": "Ia juga pernah menggunakan alkohol dan obat-obatan sebagai upaya mengatasi kondisi yang dialaminya.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.0031678986272439284,
+          "rank": 51
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_25",
+          "sentence_index": 25,
+          "original_sentence": "Pada 2025, Ye sempat menyatakan bahwa dirinya salah didiagnosis mengalami bipolar dan sebenarnya mengidap autisme.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.0031678986272439284,
+          "rank": 52
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_44",
+          "sentence_index": 44,
+          "original_sentence": "Seiring waktu, ia mulai menerima kondisi bipolar dan menyadari pentingnya mendapatkan penanganan yang sesuai.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.0031678986272439284,
+          "rank": 53
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_50",
+          "sentence_index": 50,
+          "original_sentence": "Ia menjalani perawatan setelah didiagnosis, dan mengaku kondisi suaminya yang menderita kanker menjadi salah satu pemicu tekanan emosionalnya.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.0031678986272439284,
+          "rank": 54
+        },
+        {
+          "article_id": "8355219",
+          "sentence_id": "8355219_51",
+          "sentence_index": 51,
+          "original_sentence": "Dalam wawancara bersama Good Morning America pada 2012, Zeta-Jones menjelaskan bahwa dirinya sebenarnya tidak pernah berniat menjadi sosok yang mewakili atau menjadi wajah kampanye gangguan bipolar.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.0031678986272439284,
+          "rank": 55
+        }
+      ]
+    },
+    {
+      "article_id": "8355375",
+      "url": "https://kesehatan.liputan6.com/psikologi/read/8355375/6-manfaat-menonton-ulang-serial-favorit-untuk-kesehatan-mental",
+      "title": "6 Manfaat Menonton Ulang Serial Favorit untuk Kesehatan Mental",
+      "node_count": 45,
+      "edge_count": 54,
+      "isolated_node_count": 5,
+      "total_score": 0.9999999999999997,
+      "min_score": 0.003680981595092025,
+      "max_score": 0.04494495174913941,
+      "mean_score": 0.022222222222222216,
+      "valid_score_count": 45,
+      "validation": {
+        "node_count": 45,
+        "score_sum": 0.9999999999999997,
+        "all_finite": true,
+        "all_non_negative": true,
+        "sum_close_to_one": true,
+        "ranks_unique": true,
+        "sorted_correctly": true,
+        "isolated_nodes_scored": true
+      },
+      "ranked_sentences": [
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_5",
+          "sentence_index": 5,
+          "original_sentence": "Sebaliknya, serial yang sudah pernah ditonton menawarkan pengalaman yang lebih mudah dipahami karena penonton telah mengenal karakter, konflik, dan jalan ceritanya.",
+          "degree": 6,
+          "is_isolated": false,
+          "pagerank_score": 0.04494495174913941,
+          "rank": 1
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_23",
+          "sentence_index": 23,
+          "original_sentence": "Menonton ulang serial favorit juga dapat menjadi salah satu cara untuk mengelola emosi.",
+          "degree": 6,
+          "is_isolated": false,
+          "pagerank_score": 0.044135296774001374,
+          "rank": 2
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_26",
+          "sentence_index": 26,
+          "original_sentence": "Pengalaman emosional yang familier ini bisa membantu menghadirkan suasana lebih positif ketika sedang menghadapi situasi sulit.",
+          "degree": 4,
+          "is_isolated": false,
+          "pagerank_score": 0.03890677122027315,
+          "rank": 3
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_2",
+          "sentence_index": 2,
+          "original_sentence": "Di balik cerita dan karakter yang sudah familier, aktivitas ini dapat memberikan sejumlah manfaat bagi kesehatan mental , mulai dari membantu meredakan stres hingga memperbaiki suasana hati.",
+          "degree": 4,
+          "is_isolated": false,
+          "pagerank_score": 0.03790620235400844,
+          "rank": 4
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_34",
+          "sentence_index": 34,
+          "original_sentence": "Mengikuti perjalanan karakter selama beberapa episode dapat membuat penonton merasa dekat dengan mereka.",
+          "degree": 5,
+          "is_isolated": false,
+          "pagerank_score": 0.03780484919208846,
+          "rank": 5
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_11",
+          "sentence_index": 11,
+          "original_sentence": "Menonton serial baru membutuhkan konsentrasi untuk memahami alur cerita, mengenali karakter, dan mengikuti konflik yang berkembang.",
+          "degree": 6,
+          "is_isolated": false,
+          "pagerank_score": 0.036930217886655285,
+          "rank": 6
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_24",
+          "sentence_index": 24,
+          "original_sentence": "Pengalaman mengikuti karakter dan perjalanan ceritanya membuat penonton memiliki keterikatan dengan situasi yang ditampilkan.",
+          "degree": 5,
+          "is_isolated": false,
+          "pagerank_score": 0.036845694417854465,
+          "rank": 7
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_15",
+          "sentence_index": 15,
+          "original_sentence": "Menurut Clarissa Silva, kondisi ini dapat memberikan jeda bagi otak setelah seharian menerima berbagai rangsangan.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.03656670794852876,
+          "rank": 8
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_13",
+          "sentence_index": 13,
+          "original_sentence": "Penonton tidak perlu mengerahkan banyak energi untuk memahami jalan cerita.",
+          "degree": 6,
+          "is_isolated": false,
+          "pagerank_score": 0.035523491736053854,
+          "rank": 9
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_1",
+          "sentence_index": 1,
+          "original_sentence": "Kebiasaan menonton ulang serial favorit ternyata bukan sekadar cara menghabiskan waktu luang.",
+          "degree": 4,
+          "is_isolated": false,
+          "pagerank_score": 0.03406330677545706,
+          "rank": 10
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_39",
+          "sentence_index": 39,
+          "original_sentence": "Kenangan tersebut dapat menghadirkan nostalgia dan membantu seseorang terhubung kembali dengan pengalaman masa lalu.",
+          "degree": 4,
+          "is_isolated": false,
+          "pagerank_score": 0.033604391605495935,
+          "rank": 11
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_3",
+          "sentence_index": 3,
+          "original_sentence": "Setelah menjalani aktivitas seharian, otak bisa merasa lelah akibat berbagai informasi dan rangsangan yang diterima.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.03299317167008898,
+          "rank": 12
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_18",
+          "sentence_index": 18,
+          "original_sentence": "Hal ini juga berlaku saat seseorang menonton serial favorit.",
+          "degree": 4,
+          "is_isolated": false,
+          "pagerank_score": 0.03220609890237537,
+          "rank": 13
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_41",
+          "sentence_index": 41,
+          "original_sentence": "Menonton ulang serial favorit memang bisa menjadi hiburan sederhana untuk melepas penat.",
+          "degree": 4,
+          "is_isolated": false,
+          "pagerank_score": 0.03197824146992066,
+          "rank": 14
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_19",
+          "sentence_index": 19,
+          "original_sentence": "Penonton sudah mengetahui bagaimana cerita berakhir, kapan adegan lucu muncul, hingga bagaimana konflik diselesaikan.",
+          "degree": 4,
+          "is_isolated": false,
+          "pagerank_score": 0.031287851153515,
+          "rank": 15
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_17",
+          "sentence_index": 17,
+          "original_sentence": "Ketika menghadapi situasi yang tidak pasti, sesuatu yang familier dapat menghadirkan rasa nyaman.",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.028829069117701885,
+          "rank": 16
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_21",
+          "sentence_index": 21,
+          "original_sentence": "Silva menjelaskan bahwa tayangan yang sudah dikenal dapat membantu menghadirkan rasa kendali saat seseorang mengalami stres dan kelebihan beban pikiran.",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.027852150018717575,
+          "rank": 17
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_7",
+          "sentence_index": 7,
+          "original_sentence": "Karena itu, tayangan yang sudah familier bisa memberikan kenyamanan tanpa menuntut terlalu banyak usaha untuk memahami cerita.",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.025140168914895705,
+          "rank": 18
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_0",
+          "sentence_index": 0,
+          "original_sentence": "Liputan6.com, Jakarta - Pernah merasa lebih nyaman menonton serial yang sama berkali-kali daripada mencoba tayangan baru?",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.024539877300613498,
+          "rank": 19
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_25",
+          "sentence_index": 25,
+          "original_sentence": "Ketika serial tersebut memiliki akhir yang menyenangkan, penonton dapat merasakan kenyamanan dan harapan.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.024539877300613498,
+          "rank": 20
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_10",
+          "sentence_index": 10,
+          "original_sentence": "1. Mengurangi Beban Pikiran",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.02434957084089051,
+          "rank": 21
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_28",
+          "sentence_index": 28,
+          "original_sentence": "Adegan lucu, dialog favorit, atau momen menghangatkan hati dapat menjadi hiburan sederhana setelah hari yang melelahkan.",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.020426581451917954,
+          "rank": 22
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_40",
+          "sentence_index": 40,
+          "original_sentence": "Selain itu, berbagi serial favorit dengan orang lain dapat menciptakan rasa kebersamaan melalui obrolan tentang episode, karakter, maupun dialog yang disukai.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.02029716219494785,
+          "rank": 23
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_44",
+          "sentence_index": 44,
+          "original_sentence": "Dengan begitu, kenyamanan dari tayangan familier dapat dinikmati tanpa mengabaikan kebutuhan sehari-hari.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.020078204800257637,
+          "rank": 24
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_14",
+          "sentence_index": 14,
+          "original_sentence": "Mereka bahkan sudah mengetahui adegan penting yang akan muncul.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.01987577951878162,
+          "rank": 25
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_30",
+          "sentence_index": 30,
+          "original_sentence": "Silva menjelaskan bahwa pengalaman menonton sesuatu yang disukai dapat memberikan dorongan dopamin sehingga seseorang merasa lebih senang.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.018040476825287886,
+          "rank": 26
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_35",
+          "sentence_index": 35,
+          "original_sentence": "Saat menonton ulang, pengalaman tersebut bahkan bisa terasa seperti menghabiskan waktu bersama teman lama.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.017499747664161108,
+          "rank": 27
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_37",
+          "sentence_index": 37,
+          "original_sentence": "Serial favorit juga sering menyimpan kenangan tertentu.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.016280448474756,
+          "rank": 28
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_9",
+          "sentence_index": 9,
+          "original_sentence": "Melansir Verywell Mind , Rabu (16/12/2026), berikut enam manfaat menonton ulang serial favorit bagi kesehatan mental.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.016118695587617794,
+          "rank": 29
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_6",
+          "sentence_index": 6,
+          "original_sentence": "Seorang behavioral scientist , Clarissa Silva, menjelaskan bahwa rutinitas sehari-hari dapat menguras energi mental.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.016086582931138026,
+          "rank": 30
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_4",
+          "sentence_index": 4,
+          "original_sentence": "Dalam kondisi tersebut, mengikuti cerita baru terkadang membutuhkan energi tambahan.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.01374047330575359,
+          "rank": 31
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_31",
+          "sentence_index": 31,
+          "original_sentence": "5. Menciptakan Rasa Keterikatan dan Kebersamaan",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.012904074824135641,
+          "rank": 32
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_16",
+          "sentence_index": 16,
+          "original_sentence": "2. Meredakan Stres dan Kecemasan",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.012678336298259546,
+          "rank": 33
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_42",
+          "sentence_index": 42,
+          "original_sentence": "Namun, aktivitas ini sebaiknya tetap dilakukan secara seimbang.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.01251304665269823,
+          "rank": 34
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_36",
+          "sentence_index": 36,
+          "original_sentence": "6. Mengurangi Kebosanan dan Kesepian",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.012169855323625413,
+          "rank": 35
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_27",
+          "sentence_index": 27,
+          "original_sentence": "4. Meningkatkan Suasana Hati",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.01210390929865362,
+          "rank": 36
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_29",
+          "sentence_index": 29,
+          "original_sentence": "Menonton tayangan yang disukai juga berkaitan dengan pelepasan dopamin, zat kimia di otak yang berperan dalam sistem penghargaan dan motivasi.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.011569595487050896,
+          "rank": 37
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_33",
+          "sentence_index": 33,
+          "original_sentence": "Dalam psikologi, hubungan emosional satu arah antara seseorang dan tokoh yang tidak mengenalnya secara pribadi disebut hubungan parasosial.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.011142093446839158,
+          "rank": 38
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_22",
+          "sentence_index": 22,
+          "original_sentence": "3. Membantu Mengatur Emosi",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.008801285673760498,
+          "rank": 39
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_32",
+          "sentence_index": 32,
+          "original_sentence": "Meski karakter dalam serial televisi merupakan tokoh fiksi, penonton tetap dapat membangun ikatan emosional dengan mereka.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.008320783916008434,
+          "rank": 40
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_8",
+          "sentence_index": 8,
+          "original_sentence": "Psikolog klinis Aimee Daramus, PsyD, dari Clarity Clinic di Chicago, juga menjelaskan bahwa terkadang seseorang membutuhkan sesuatu yang terasa sama dan dapat diprediksi agar bisa merasa lebih aman dan stabil.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.003680981595092025,
+          "rank": 41
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_12",
+          "sentence_index": 12,
+          "original_sentence": "Berbeda halnya ketika menyaksikan tayangan yang sudah dikenal.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.003680981595092025,
+          "rank": 42
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_20",
+          "sentence_index": 20,
+          "original_sentence": "Kepastian tersebut dapat memberikan perasaan lebih terkendali ketika kehidupan sehari-hari terasa penuh tekanan.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.003680981595092025,
+          "rank": 43
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_38",
+          "sentence_index": 38,
+          "original_sentence": "Sebuah tayangan mungkin mengingatkan seseorang pada masa sekolah, waktu bersama keluarga, atau periode menyenangkan dalam hidupnya.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.003680981595092025,
+          "rank": 44
+        },
+        {
+          "article_id": "8355375",
+          "sentence_id": "8355375_43",
+          "sentence_index": 43,
+          "original_sentence": "Jangan sampai kebiasaan menonton mengganggu waktu tidur, pekerjaan, atau interaksi sosial.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.003680981595092025,
+          "rank": 45
+        }
+      ]
+    },
+    {
+      "article_id": "8355321",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8355321/black-mold-adalah-jamur-di-dinding-rumah-kenali-gejala-dan-bahayanya",
+      "title": "Black Mold Adalah Jamur di Dinding Rumah, Kenali Gejala dan Bahayanya",
+      "node_count": 54,
+      "edge_count": 66,
+      "isolated_node_count": 7,
+      "total_score": 1.0000000000000004,
+      "min_score": 0.00312174817898023,
+      "max_score": 0.04832736793786758,
+      "mean_score": 0.018518518518518528,
+      "valid_score_count": 54,
+      "validation": {
+        "node_count": 54,
+        "score_sum": 1.0000000000000004,
+        "all_finite": true,
+        "all_non_negative": true,
+        "sum_close_to_one": true,
+        "ranks_unique": true,
+        "sorted_correctly": true,
+        "isolated_nodes_scored": true
+      },
+      "ranked_sentences": [
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_27",
+          "sentence_index": 27,
+          "original_sentence": "Namun, orang yang sensitif dapat mengalami gejala seperti batuk, bersin, hidung tersumbat, dan iritasi mata.",
+          "degree": 7,
+          "is_isolated": false,
+          "pagerank_score": 0.04832736793786758,
+          "rank": 1
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_32",
+          "sentence_index": 32,
+          "original_sentence": "Mencegah pertumbuhan black mold dapat dimulai dengan menjaga rumah tetap kering dan memiliki sirkulasi udara yang baik.",
+          "degree": 7,
+          "is_isolated": false,
+          "pagerank_score": 0.04557433575533404,
+          "rank": 2
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_31",
+          "sentence_index": 31,
+          "original_sentence": "Cara Mencegah Black Mold Tumbuh di Rumah",
+          "degree": 7,
+          "is_isolated": false,
+          "pagerank_score": 0.043541476207187214,
+          "rank": 3
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_50",
+          "sentence_index": 50,
+          "original_sentence": "Perbaiki terlebih dahulu sumber air atau kelembapan yang memicu pertumbuhannya.",
+          "degree": 6,
+          "is_isolated": false,
+          "pagerank_score": 0.043151459011225995,
+          "rank": 4
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_13",
+          "sentence_index": 13,
+          "original_sentence": "Paparan black mold dapat memicu reaksi alergi, khususnya pada orang yang memiliki sensitivitas terhadap spora jamur.",
+          "degree": 6,
+          "is_isolated": false,
+          "pagerank_score": 0.03672616236788021,
+          "rank": 5
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_18",
+          "sentence_index": 18,
+          "original_sentence": "Hidung berair.",
+          "degree": 5,
+          "is_isolated": false,
+          "pagerank_score": 0.03533502909958725,
+          "rank": 6
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_37",
+          "sentence_index": 37,
+          "original_sentence": "2. Memperbaiki kebocoran air",
+          "degree": 4,
+          "is_isolated": false,
+          "pagerank_score": 0.034680652448016436,
+          "rank": 7
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_14",
+          "sentence_index": 14,
+          "original_sentence": "Keluhan yang muncul umumnya berkaitan dengan saluran pernapasan dan iritasi pada mata maupun tenggorokan.",
+          "degree": 4,
+          "is_isolated": false,
+          "pagerank_score": 0.033729804547487134,
+          "rank": 8
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_2",
+          "sentence_index": 2,
+          "original_sentence": "Selain membuat rumah terlihat kotor, black mold dapat memicu reaksi alergi hingga memperburuk gejala asma pada orang yang sensitif terhadap spora jamur.",
+          "degree": 5,
+          "is_isolated": false,
+          "pagerank_score": 0.03367394690683516,
+          "rank": 9
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_22",
+          "sentence_index": 22,
+          "original_sentence": "Kesulitan bernapas.",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.03191767197956406,
+          "rank": 10
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_12",
+          "sentence_index": 12,
+          "original_sentence": "Gejala Paparan Black Mold yang Perlu Diwaspadai",
+          "degree": 6,
+          "is_isolated": false,
+          "pagerank_score": 0.03121564501893029,
+          "rank": 11
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_26",
+          "sentence_index": 26,
+          "original_sentence": "Cleveland Clinic mengingatkan bahwa sebagian besar orang tidak mengalami masalah kesehatan serius akibat paparan jamur hitam.",
+          "degree": 5,
+          "is_isolated": false,
+          "pagerank_score": 0.031192010790575146,
+          "rank": 12
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_30",
+          "sentence_index": 30,
+          "original_sentence": "Meski begitu, pertumbuhan jamur di dalam rumah tetap perlu ditangani karena menandakan adanya masalah kelembapan.",
+          "degree": 5,
+          "is_isolated": false,
+          "pagerank_score": 0.030855180458977765,
+          "rank": 13
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_24",
+          "sentence_index": 24,
+          "original_sentence": "Pada orang yang memiliki asma, paparan jamur juga berpotensi memperburuk gejala yang sudah ada.",
+          "degree": 5,
+          "is_isolated": false,
+          "pagerank_score": 0.027794042490773208,
+          "rank": 14
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_47",
+          "sentence_index": 47,
+          "original_sentence": "Filter udara HEPA dapat membantu mengurangi jumlah spora jamur yang beredar di udara.",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.02679352042160357,
+          "rank": 15
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_10",
+          "sentence_index": 10,
+          "original_sentence": "Cleveland Clinic menjelaskan bahwa jamur hitam tidak terbukti lebih berbahaya dibandingkan jenis jamur lainnya.",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.024036974346776988,
+          "rank": 16
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_17",
+          "sentence_index": 17,
+          "original_sentence": "Hidung tersumbat.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.02312065553660429,
+          "rank": 17
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_49",
+          "sentence_index": 49,
+          "original_sentence": "Jika menemukan pertumbuhan jamur hitam di rumah, jangan hanya membersihkan bagian yang terlihat.",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.022285293409401094,
+          "rank": 18
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_28",
+          "sentence_index": 28,
+          "original_sentence": "Perlu diketahui, warna hitam pada jamur tidak otomatis menunjukkan bahwa jamur tersebut merupakan Stachybotrys chartarum .",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.02171298123360639,
+          "rank": 19
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_42",
+          "sentence_index": 42,
+          "original_sentence": "Pastikan udara di dalam rumah dapat bersirkulasi dengan baik.",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.02146542894010208,
+          "rank": 20
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_4",
+          "sentence_index": 4,
+          "original_sentence": "Kondisi hangat dan lembap menjadi lingkungan yang mendukung pertumbuhannya.",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.0200912813973287,
+          "rank": 21
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_44",
+          "sentence_index": 44,
+          "original_sentence": "Karpet, tekstil, dan material rumah lainnya yang terkena air perlu segera dikeringkan.",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.019612177081529975,
+          "rank": 22
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_15",
+          "sentence_index": 15,
+          "original_sentence": "Beberapa gejala yang mungkin dialami meliputi:",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.01908880589376218,
+          "rank": 23
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_1",
+          "sentence_index": 1,
+          "original_sentence": "Namun, keberadaannya tidak boleh diabaikan, terutama jika tumbuh di area lembap dan memiliki sirkulasi udara buruk.",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.018476360566559637,
+          "rank": 24
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_53",
+          "sentence_index": 53,
+          "original_sentence": "Jika mengalami kesulitan bernapas, segera cari pertolongan medis darurat.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.01682420357093118,
+          "rank": 25
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_36",
+          "sentence_index": 36,
+          "original_sentence": "Gunakan alat pengukur kelembapan untuk memantau kondisi udara di dalam ruangan.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.016150612225523466,
+          "rank": 26
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_5",
+          "sentence_index": 5,
+          "original_sentence": "Mengutip Cleveland Clinic , Rabu (16/12/2026), black mold merupakan jenis jamur yang memiliki tampilan hijau tua hingga hitam.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.014263588349598058,
+          "rank": 27
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_34",
+          "sentence_index": 34,
+          "original_sentence": "1. Menjaga kelembapan ruangan",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.013713948830736216,
+          "rank": 28
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_41",
+          "sentence_index": 41,
+          "original_sentence": "Gunakan kipas pembuangan udara di kamar mandi dan dapur untuk membantu mengurangi kelembapan.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.013424851429991717,
+          "rank": 29
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_39",
+          "sentence_index": 39,
+          "original_sentence": "Rembesan air yang dibiarkan dapat menciptakan lingkungan ideal bagi pertumbuhan jamur.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.013400359052772958,
+          "rank": 30
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_16",
+          "sentence_index": 16,
+          "original_sentence": "Mata atau tenggorokan terasa gatal.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.013172969131853545,
+          "rank": 31
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_9",
+          "sentence_index": 9,
+          "original_sentence": "Meski sering disebut berbahaya, black mold tidak selalu menyebabkan gangguan kesehatan serius.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.012515897454279092,
+          "rank": 32
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_38",
+          "sentence_index": 38,
+          "original_sentence": "Segera perbaiki kebocoran pada atap, dinding, maupun saluran pipa.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.01201072088961354,
+          "rank": 33
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_0",
+          "sentence_index": 0,
+          "original_sentence": "Liputan6.com, Jakarta - Jamur hitam yang muncul di sudut dinding rumah mungkin terlihat seperti masalah kebersihan biasa.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.010746878063794877,
+          "rank": 34
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_23",
+          "sentence_index": 23,
+          "original_sentence": "Mengi atau suara napas berbunyi.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.010679472148691336,
+          "rank": 35
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_45",
+          "sentence_index": 45,
+          "original_sentence": "Jika material tidak dapat dikeringkan secara menyeluruh, pertimbangkan untuk menggantinya.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.0105345001377831,
+          "rank": 36
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_25",
+          "sentence_index": 25,
+          "original_sentence": "Karena itu, keluhan yang muncul setelah seseorang berada di lingkungan berjamur sebaiknya tidak dianggap sepele.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.010331737079880872,
+          "rank": 37
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_20",
+          "sentence_index": 20,
+          "original_sentence": "Batuk.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.010072345816419475,
+          "rank": 38
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_6",
+          "sentence_index": 6,
+          "original_sentence": "Salah satu spesies yang paling sering dikaitkan dengan istilah tersebut adalah Stachybotrys chartarum .",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.009921666916742643,
+          "rank": 39
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_46",
+          "sentence_index": 46,
+          "original_sentence": "5. Menggunakan penyaring udara",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.009416663682568249,
+          "rank": 40
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_48",
+          "sentence_index": 48,
+          "original_sentence": "Namun, penggunaannya tetap perlu disertai upaya mengatasi sumber kelembapan.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.009213860253698474,
+          "rank": 41
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_7",
+          "sentence_index": 7,
+          "original_sentence": "Untuk tumbuh dan berkembang biak, jamur hitam membutuhkan kelembapan, oksigen, suhu yang sesuai, serta sumber makanan yang mengandung selulosa.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.008688036689701684,
+          "rank": 42
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_52",
+          "sentence_index": 52,
+          "original_sentence": "Apabila mengalami gejala alergi yang diduga berkaitan dengan paparan jamur, konsultasikan kepada dokter untuk memastikan penyebab dan menentukan penanganan yang sesuai.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.00842880083653649,
+          "rank": 43
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_3",
+          "sentence_index": 3,
+          "original_sentence": "Jamur ini kerap ditemukan di area yang pernah mengalami kebocoran air, seperti kamar mandi, ruang bawah tanah, sekitar jendela, maupun bagian dinding yang sering terkena rembesan.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.008039472367437885,
+          "rank": 44
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_19",
+          "sentence_index": 19,
+          "original_sentence": "Bersin berulang.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.007788547250822569,
+          "rank": 45
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_51",
+          "sentence_index": 51,
+          "original_sentence": "Untuk area yang terkontaminasi cukup luas, pertimbangkan menggunakan jasa profesional penanganan jamur.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.007697881689450018,
+          "rank": 46
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_11",
+          "sentence_index": 11,
+          "original_sentence": "Dampak paparannya sangat bergantung pada sensitivitas tubuh seseorang.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.006712485030794819,
+          "rank": 47
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_8",
+          "sentence_index": 8,
+          "original_sentence": "Material seperti kayu, kertas, dan papan gipsum dapat menjadi tempat tumbuhnya jamur ini.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.00312174817898023,
+          "rank": 48
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_21",
+          "sentence_index": 21,
+          "original_sentence": "Dada terasa sesak.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.00312174817898023,
+          "rank": 49
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_29",
+          "sentence_index": 29,
+          "original_sentence": "Identifikasi spesies jamur memerlukan pemeriksaan khusus.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.00312174817898023,
+          "rank": 50
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_33",
+          "sentence_index": 33,
+          "original_sentence": "Beberapa langkah berikut dapat dilakukan:",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.00312174817898023,
+          "rank": 51
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_35",
+          "sentence_index": 35,
+          "original_sentence": "Usahakan kelembapan rumah berada di kisaran 30 hingga 50 persen.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.00312174817898023,
+          "rank": 52
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_40",
+          "sentence_index": 40,
+          "original_sentence": "3. Memastikan ventilasi berfungsi",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.00312174817898023,
+          "rank": 53
+        },
+        {
+          "article_id": "8355321",
+          "sentence_id": "8355321_43",
+          "sentence_index": 43,
+          "original_sentence": "4. Mengeringkan benda yang basah",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.00312174817898023,
+          "rank": 54
+        }
+      ]
+    },
+    {
+      "article_id": "8355297",
+      "url": "https://kesehatan.liputan6.com/relationship/read/8355297/mantan-sudah-punya-pacar-baru-ini-4-cara-agar-cepat-move-on",
+      "title": "Mantan Sudah Punya Pacar Baru? Ini 4 Cara agar Cepat Move On",
+      "node_count": 44,
+      "edge_count": 33,
+      "isolated_node_count": 7,
+      "total_score": 0.9999999999999998,
+      "min_score": 0.003942181340341656,
+      "max_score": 0.04473108687616667,
+      "mean_score": 0.02272727272727272,
+      "valid_score_count": 44,
+      "validation": {
+        "node_count": 44,
+        "score_sum": 0.9999999999999998,
+        "all_finite": true,
+        "all_non_negative": true,
+        "sum_close_to_one": true,
+        "ranks_unique": true,
+        "sorted_correctly": true,
+        "isolated_nodes_scored": true
+      },
+      "ranked_sentences": [
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_11",
+          "sentence_index": 11,
+          "original_sentence": "Langkah pertama untuk mulai move on adalah menerima emosi yang muncul.",
+          "degree": 4,
+          "is_isolated": false,
+          "pagerank_score": 0.04473108687616667,
+          "rank": 1
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_14",
+          "sentence_index": 14,
+          "original_sentence": "Apakah sedih karena merasa ditinggalkan, kecewa karena hubungan tidak berjalan sesuai harapan, atau justru marah ketika mengetahui mantan sudah bersama orang lain?",
+          "degree": 4,
+          "is_isolated": false,
+          "pagerank_score": 0.04424551240604757,
+          "rank": 2
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_18",
+          "sentence_index": 18,
+          "original_sentence": "Ini merupakan bagian dari proses memahami bahwa hubungan telah berakhir dan kehidupan tetap berjalan.",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.04078187999063775,
+          "rank": 3
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_10",
+          "sentence_index": 10,
+          "original_sentence": "1. Terima Perasaan yang Muncul",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.0395090119336705,
+          "rank": 4
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_4",
+          "sentence_index": 4,
+          "original_sentence": "Namun, perlu diingat bahwa setiap orang memiliki waktu pemulihan yang berbeda.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.03834658049473821,
+          "rank": 5
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_37",
+          "sentence_index": 37,
+          "original_sentence": "Mulailah dengan aktivitas sederhana yang dapat membantu menjaga kesehatan fisik dan mental.",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.03692346333092498,
+          "rank": 6
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_6",
+          "sentence_index": 6,
+          "original_sentence": "Merasa sedih ketika mantan sudah punya pacar baru bukan berarti seseorang gagal move on .",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.03677308896452791,
+          "rank": 7
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_8",
+          "sentence_index": 8,
+          "original_sentence": "Meski demikian, penting untuk mengelolanya agar tidak terus mengganggu kesehatan mental dan aktivitas sehari-hari.",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.036527773897351096,
+          "rank": 8
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_33",
+          "sentence_index": 33,
+          "original_sentence": "Selain itu, seseorang mungkin masih sering membicarakan keburukan mantan saat berkencan atau terus menganggap hubungan sebelumnya sebagai hubungan yang sempurna.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.032942568052059466,
+          "rank": 9
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_32",
+          "sentence_index": 32,
+          "original_sentence": "Beberapa tanda seseorang mungkin belum siap berkencan kembali antara lain ingin mencari pasangan karena kesepian, masih sering memeriksa media sosial mantan, atau berharap hubungan baru bisa membuat mantan cemburu.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.03184535683036685,
+          "rank": 10
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_23",
+          "sentence_index": 23,
+          "original_sentence": "Hubungan yang berakhir juga bukan bukti bahwa seseorang tidak cukup baik untuk dicintai.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.030992952399039295,
+          "rank": 11
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_29",
+          "sentence_index": 29,
+          "original_sentence": "Ada keinginan membuktikan bahwa diri sendiri juga bisa bahagia atau bahkan membuat mantan merasa cemburu.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.030596240265321536,
+          "rank": 12
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_43",
+          "sentence_index": 43,
+          "original_sentence": "Proses ini tentang memberi kesempatan kepada diri sendiri untuk pulih, menerima masa lalu, dan kembali menjalani kehidupan tanpa terus membandingkan perjalanan dengan mantan.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.030440071655809427,
+          "rank": 13
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_28",
+          "sentence_index": 28,
+          "original_sentence": "Melihat mantan sudah punya pacar baru terkadang memunculkan dorongan untuk segera melakukan hal serupa.",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.03028572151097341,
+          "rank": 14
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_15",
+          "sentence_index": 15,
+          "original_sentence": "Memahami sumber emosi dapat membantu seseorang merespons keadaan dengan lebih sehat.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.02653251067945125,
+          "rank": 15
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_42",
+          "sentence_index": 42,
+          "original_sentence": "Pada akhirnya, move on bukan perlombaan untuk mengetahui siapa yang lebih dahulu menemukan pasangan baru.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.02640714695586589,
+          "rank": 16
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_9",
+          "sentence_index": 9,
+          "original_sentence": "Melansir Verywell Mind pada Rabu (16/12/2026), ada sejumlah cara yang dapat dilakukan untuk menghadapi situasi tersebut sekaligus mengembalikan perhatian pada kehidupan sendiri.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.02628120893561104,
+          "rank": 17
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_19",
+          "sentence_index": 19,
+          "original_sentence": "2. Belajar Menyayangi Diri Sendiri",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.02628120893561104,
+          "rank": 18
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_24",
+          "sentence_index": 24,
+          "original_sentence": "Dalam situasi ini, penting menerapkan sikap menyayangi diri sendiri atau self-compassion .",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.02628120893561104,
+          "rank": 19
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_25",
+          "sentence_index": 25,
+          "original_sentence": "Cobalah memperlakukan diri dengan lebih lembut, sebagaimana ketika memberikan dukungan kepada teman yang sedang menghadapi perpisahan.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.02628120893561104,
+          "rank": 20
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_36",
+          "sentence_index": 36,
+          "original_sentence": "Daripada terus mengikuti kehidupan mantan, cobalah mengembalikan perhatian pada diri sendiri.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.02628120893561104,
+          "rank": 21
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_39",
+          "sentence_index": 39,
+          "original_sentence": "Menjaga hubungan dengan teman dan keluarga juga penting agar seseorang tetap mendapatkan dukungan emosional.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.02628120893561104,
+          "rank": 22
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_35",
+          "sentence_index": 35,
+          "original_sentence": "4. Alihkan Fokus pada Kesehatan Fisik dan Mental",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.02443373350325732,
+          "rank": 23
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_20",
+          "sentence_index": 20,
+          "original_sentence": "Ketika mantan sudah memiliki pasangan baru, membandingkan diri dengan orang tersebut bisa menjadi godaan yang sulit dihindari.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.023318535519500163,
+          "rank": 24
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_30",
+          "sentence_index": 30,
+          "original_sentence": "Namun, memulai hubungan baru hanya untuk mengalihkan perhatian dari luka lama bukanlah langkah yang tepat.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.022079484472128118,
+          "rank": 25
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_3",
+          "sentence_index": 3,
+          "original_sentence": "Muncul pula perasaan tertinggal, seolah-olah mantan sudah melanjutkan hidup lebih dahulu.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.021825542762799934,
+          "rank": 26
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_41",
+          "sentence_index": 41,
+          "original_sentence": "Bantuan profesional dapat membantu memahami emosi dan mengembangkan strategi menghadapi situasi sulit.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.017898497592967428,
+          "rank": 27
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_1",
+          "sentence_index": 1,
+          "original_sentence": "Kabar tersebut mungkin memunculkan kesedihan, kekecewaan, kemarahan, bahkan membuat seseorang mempertanyakan nilai dirinya sendiri.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.017829735379925136,
+          "rank": 28
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_0",
+          "sentence_index": 0,
+          "original_sentence": "Liputan6.com, Jakarta - Mengetahui mantan kekasih sudah memiliki pasangan baru ketika perasaan sendiri belum sepenuhnya pulih bisa menjadi pengalaman yang tidak mudah.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.017178510792594734,
+          "rank": 29
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_21",
+          "sentence_index": 21,
+          "original_sentence": "Seseorang mungkin mulai mempertanyakan penampilan, kepribadian, hingga berbagai kekurangan yang dianggap menjadi penyebab hubungan sebelumnya berakhir.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.016005317577426903,
+          "rank": 30
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_17",
+          "sentence_index": 17,
+          "original_sentence": "Menerima perasaan bukan berarti harus terus larut di dalamnya.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.015821282075558572,
+          "rank": 31
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_40",
+          "sentence_index": 40,
+          "original_sentence": "Jika kesedihan terus berlarut-larut hingga mengganggu aktivitas sehari-hari, pertimbangkan untuk berkonsultasi dengan psikolog atau terapis.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.015371274609714214,
+          "rank": 32
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_31",
+          "sentence_index": 31,
+          "original_sentence": "Hubungan baru membutuhkan kesiapan emosional, bukan sekadar keinginan untuk mengisi kekosongan.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.01530481848945207,
+          "rank": 33
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_26",
+          "sentence_index": 26,
+          "original_sentence": "Alih-alih menyalahkan diri sendiri, gunakan pengalaman tersebut sebagai kesempatan untuk mengenali kebutuhan dan batasan dalam sebuah hubungan.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.013252623809744634,
+          "rank": 34
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_7",
+          "sentence_index": 7,
+          "original_sentence": "Perasaan tersebut merupakan bagian dari proses menghadapi kehilangan.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.012485837276619104,
+          "rank": 35
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_2",
+          "sentence_index": 2,
+          "original_sentence": "Situasi ini terkadang terasa semakin berat ketika melihat mantan mulai membangun hubungan baru, sementara diri sendiri masih berusaha berdamai dengan perpisahan.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.012127099994674713,
+          "rank": 36
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_5",
+          "sentence_index": 5,
+          "original_sentence": "Berakhirnya hubungan tidak serta-merta menghapus keterikatan emosional maupun harapan yang pernah dibangun bersama.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.011904216904627228,
+          "rank": 37
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_12",
+          "sentence_index": 12,
+          "original_sentence": "Jangan merasa harus selalu terlihat baik-baik saja atau memaksakan diri untuk segera melupakan mantan.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.003942181340341656,
+          "rank": 38
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_13",
+          "sentence_index": 13,
+          "original_sentence": "Berikan ruang untuk mengenali perasaan yang sedang dialami.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.003942181340341656,
+          "rank": 39
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_16",
+          "sentence_index": 16,
+          "original_sentence": "Sebaliknya, terus-menerus memendam kesedihan atau menghindari semua hal yang mengingatkan pada hubungan sebelumnya berpotensi menambah tekanan emosional.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.003942181340341656,
+          "rank": 40
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_22",
+          "sentence_index": 22,
+          "original_sentence": "Padahal, kehadiran pasangan baru dalam kehidupan mantan tidak menentukan nilai diri seseorang.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.003942181340341656,
+          "rank": 41
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_27",
+          "sentence_index": 27,
+          "original_sentence": "3. Jangan Terburu-buru Mencari Pasangan Baru",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.003942181340341656,
+          "rank": 42
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_34",
+          "sentence_index": 34,
+          "original_sentence": "Jika tanda-tanda tersebut masih terasa, tidak ada salahnya memberi waktu lebih banyak untuk memulihkan diri.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.003942181340341656,
+          "rank": 43
+        },
+        {
+          "article_id": "8355297",
+          "sentence_id": "8355297_38",
+          "sentence_index": 38,
+          "original_sentence": "Melakukan hobi, mencoba yoga, merawat diri, atau menghabiskan waktu di alam terbuka bisa menjadi pilihan untuk mengisi hari.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.003942181340341656,
+          "rank": 44
+        }
+      ]
+    },
+    {
+      "article_id": "8354116",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8354116/dokter-ungkap-tantangan-utama-penanganan-kanker",
+      "title": "Dokter Ungkap Tantangan Utama Penanganan Kanker",
+      "node_count": 19,
+      "edge_count": 17,
+      "isolated_node_count": 4,
+      "total_score": 0.9999999999999997,
+      "min_score": 0.00961538461538462,
+      "max_score": 0.11174630017437559,
+      "mean_score": 0.052631578947368404,
+      "valid_score_count": 19,
+      "validation": {
+        "node_count": 19,
+        "score_sum": 0.9999999999999997,
+        "all_finite": true,
+        "all_non_negative": true,
+        "sum_close_to_one": true,
+        "ranks_unique": true,
+        "sorted_correctly": true,
+        "isolated_nodes_scored": true
+      },
+      "scores": {
+        "8354116_4": 0.11174630017437559,
+        "8354116_14": 0.09834791331074624,
+        "8354116_8": 0.09807073706511153,
+        "8354116_15": 0.08462245513113159,
+        "8354116_2": 0.07360906275800394,
+        "8354116_18": 0.0710141958533861,
+        "8354116_12": 0.06410256410256408,
+        "8354116_13": 0.06410256410256408,
+        "8354116_0": 0.06015902733746778,
+        "8354116_7": 0.05762222738079049,
+        "8354116_6": 0.04505971989958502,
+        "8354116_9": 0.04111301278640456,
+        "8354116_1": 0.04006232669151921,
+        "8354116_16": 0.026264474001649718,
+        "8354116_10": 0.02564188094316148,
+        "8354116_3": 0.00961538461538462,
+        "8354116_5": 0.00961538461538462,
+        "8354116_11": 0.00961538461538462,
+        "8354116_17": 0.00961538461538462
+      },
+      "ranked_sentences": [
+        {
+          "article_id": "8354116",
+          "sentence_id": "8354116_4",
+          "sentence_index": 4,
+          "original_sentence": "Saat pasien kanker sudah stadium lanjut, pengobatan lebih terbatas dan biaya lebih besar.",
+          "degree": 4,
+          "is_isolated": false,
+          "pagerank_score": 0.11174630017437559,
+          "rank": 1
+        },
+        {
+          "article_id": "8354116",
+          "sentence_id": "8354116_14",
+          "sentence_index": 14,
+          "original_sentence": "Jika pasien datang berobat sebelum penyakit berkembang ke stadium lanjut, pilihan penanganan diharapkan bisa lebih sederhana dan biaya pengobatan berpotensi lebih rendah.",
+          "degree": 4,
+          "is_isolated": false,
+          "pagerank_score": 0.09834791331074624,
+          "rank": 2
+        },
+        {
+          "article_id": "8354116",
+          "sentence_id": "8354116_8",
+          "sentence_index": 8,
+          "original_sentence": "Namun, ketika kanker diketahui stadium lanjut maka penanganan yang dibutuhkan bisa menjadi lebih kompleks.",
+          "degree": 5,
+          "is_isolated": false,
+          "pagerank_score": 0.09807073706511153,
+          "rank": 3
+        },
+        {
+          "article_id": "8354116",
+          "sentence_id": "8354116_15",
+          "sentence_index": 15,
+          "original_sentence": "\"Kalau kita bisa geser pasien kanker menjadi lebih dini, paling tidak indikasi untuk pengobatan radiasi termasuk proton juga mungkin akan berkurang.",
+          "degree": 4,
+          "is_isolated": false,
+          "pagerank_score": 0.08462245513113159,
+          "rank": 4
+        },
+        {
+          "article_id": "8354116",
+          "sentence_id": "8354116_2",
+          "sentence_index": 2,
+          "original_sentence": "\"Tantangan yang paling utama di Indonesia sampai detik ini itu adalah datang dalam keadaan yang sudah lanjut.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.07360906275800394,
+          "rank": 5
+        },
+        {
+          "article_id": "8354116",
+          "sentence_id": "8354116_18",
+          "sentence_index": 18,
+          "original_sentence": "\"Dari media sosial untuk mengampanyekan agar pengobatan pada stadium dini di Indonesia, sehingga pengobatannya lebih sederhana dan lebih murah,\" tutup Sonar.",
+          "degree": 3,
+          "is_isolated": false,
+          "pagerank_score": 0.0710141958533861,
+          "rank": 6
+        },
+        {
+          "article_id": "8354116",
+          "sentence_id": "8354116_12",
+          "sentence_index": 12,
+          "original_sentence": "Deteksi Dini Kanker Penting",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.06410256410256408,
+          "rank": 7
+        },
+        {
+          "article_id": "8354116",
+          "sentence_id": "8354116_13",
+          "sentence_index": 13,
+          "original_sentence": "Sonar mengatakan fakta ini menunjukkan pentingnya mendeteksi kanker sejak dini.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.06410256410256408,
+          "rank": 8
+        },
+        {
+          "article_id": "8354116",
+          "sentence_id": "8354116_0",
+          "sentence_index": 0,
+          "original_sentence": "Liputan6.com, Tangerang Selatan - Kanker menjadi salah satu penyakit yang menjadi tantangan di Indonesia.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.06015902733746778,
+          "rank": 9
+        },
+        {
+          "article_id": "8354116",
+          "sentence_id": "8354116_7",
+          "sentence_index": 7,
+          "original_sentence": "Setelah operasi, pasien mungkin masih membutuhkan radioterapi, kemoterapi, atau terapi lainnya.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.05762222738079049,
+          "rank": 10
+        },
+        {
+          "article_id": "8354116",
+          "sentence_id": "8354116_6",
+          "sentence_index": 6,
+          "original_sentence": "Pada kanker padat, misalnya, operasi menjadi salah satu penanganan utama.",
+          "degree": 2,
+          "is_isolated": false,
+          "pagerank_score": 0.04505971989958502,
+          "rank": 11
+        },
+        {
+          "article_id": "8354116",
+          "sentence_id": "8354116_9",
+          "sentence_index": 9,
+          "original_sentence": "Pasien yang semula berpeluang menjalani operasi, misalnya, dapat memerlukan tambahan radioterapi.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.04111301278640456,
+          "rank": 12
+        },
+        {
+          "article_id": "8354116",
+          "sentence_id": "8354116_1",
+          "sentence_index": 1,
+          "original_sentence": "Namun, bukan soal kemampuan dokter maupun alat yang jadi tantangan utama melainkan kebanyakan kanker diketahui sudah stadium lanjut.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.04006232669151921,
+          "rank": 13
+        },
+        {
+          "article_id": "8354116",
+          "sentence_id": "8354116_16",
+          "sentence_index": 16,
+          "original_sentence": "Sehingga tidak menjadi beban,\" ujarnya.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.026264474001649718,
+          "rank": 14
+        },
+        {
+          "article_id": "8354116",
+          "sentence_id": "8354116_10",
+          "sentence_index": 10,
+          "original_sentence": "\"Terus terang saat ini terpaksa, misalkan pasien yang tadinya harus bisa dioperasi, saya akan refer ke Prof Tati (dokter spesialis onkologi radiasi, Prof Soehartati Gondhowiardjo) untuk ditambahkan pengobatan radiasi.",
+          "degree": 1,
+          "is_isolated": false,
+          "pagerank_score": 0.02564188094316148,
+          "rank": 15
+        },
+        {
+          "article_id": "8354116",
+          "sentence_id": "8354116_3",
+          "sentence_index": 3,
+          "original_sentence": "Itu yang paling utama,\" ujar dokter spesialis bedah konsultan onkologi, Sonar Soni Panigoro.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.00961538461538462,
+          "rank": 16
+        },
+        {
+          "article_id": "8354116",
+          "sentence_id": "8354116_5",
+          "sentence_index": 5,
+          "original_sentence": "Sebelumnya, Sonar menjelaskan bahwa metode pengobatan kanker beragam, bergantung pada jenis dan kondisi penyakit pasien.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.00961538461538462,
+          "rank": 17
+        },
+        {
+          "article_id": "8354116",
+          "sentence_id": "8354116_11",
+          "sentence_index": 11,
+          "original_sentence": "Dan itu justru akan memakan biaya yang lebih besar lagi,\" kata Sonar yang juga Chairman Eka Tjipta Widjaja Cancer Center (ETWCC), Eka Hospital BSD pada Senin (14/12/2026).",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.00961538461538462,
+          "rank": 18
+        },
+        {
+          "article_id": "8354116",
+          "sentence_id": "8354116_17",
+          "sentence_index": 17,
+          "original_sentence": "Ia pun mengajak media untuk ikut mengedukasi masyarakat mengenai pentingnya pemeriksaan dan penanganan kanker sejak dini.",
+          "degree": 0,
+          "is_isolated": true,
+          "pagerank_score": 0.00961538461538462,
+          "rank": 19
+        }
+      ]
+    }
+  ]
+}

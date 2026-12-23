@@ -1,0 +1,775 @@
+{
+  "generated_at": "2026-12-18T13:53:30.559029",
+  "summarization_config": {
+    "method": "Extractive TextRank Summarization",
+    "summary_ratio": 0.2,
+    "min_summary_sentences": 3,
+    "rounding": "ceil",
+    "selection_order": "pagerank_score DESC, sentence_index ASC",
+    "output_order": "sentence_index ASC"
+  },
+  "statistics": {
+    "articles_summarized": 10,
+    "total_source_sentences": 261,
+    "total_summary_sentences": 55,
+    "overall_summary_ratio": 0.210727969348659,
+    "all_articles_validated": true
+  },
+  "summaries": [
+    {
+      "article_id": "1",
+      "title": "Asa PBSI Genjot Ubed Demi Tembus ke Olimpiade 2028",
+      "source_url": "https://sport.detik.com/raket/d-8792399/asa-pbsi-genjot-ubed-demi-tembus-ke-olimpiade-2028",
+      "total_sentences": 31,
+      "summary_sentence_count": 7,
+      "configured_summary_ratio": 0.2,
+      "min_summary_sentences": 3,
+      "summary_ratio": 0.22580645161290322,
+      "selected_sentence_indices": [
+        2,
+        3,
+        8,
+        11,
+        13,
+        19,
+        20
+      ],
+      "summary_text": "Zaki Ubaidillah! Perhitungan kualifikasi Olimpiade akan dimulai 3 Mei 2027 hingga 30 April 2028. Zaki Ubaidillah di posisi 20. Zaki Ubaidillah untuk ikut serta. \"Ruang untuk masuk ke dalam tim Olimpiade terbuka sekarang untuk semuanya. Ini sangat terbuka kemungkinan untuk Ubed masuk ke dalam 16 besar,\" ujarnya. \"Itu yang harus kita menuju ke 16 besar ini ada tim khusus nanti yang akan mendampingi Ubed.",
+      "selected_sentences": [
+        {
+          "article_id": "1",
+          "sentence_id": "1_2",
+          "sentence_index": 2,
+          "original_sentence": "Zaki Ubaidillah!",
+          "pagerank_score": 0.052012468258764086,
+          "rank": 3
+        },
+        {
+          "article_id": "1",
+          "sentence_id": "1_3",
+          "sentence_index": 3,
+          "original_sentence": "Perhitungan kualifikasi Olimpiade akan dimulai 3 Mei 2027 hingga 30 April 2028.",
+          "pagerank_score": 0.04132231404958679,
+          "rank": 7
+        },
+        {
+          "article_id": "1",
+          "sentence_id": "1_8",
+          "sentence_index": 8,
+          "original_sentence": "Zaki Ubaidillah di posisi 20.",
+          "pagerank_score": 0.05505704234350481,
+          "rank": 2
+        },
+        {
+          "article_id": "1",
+          "sentence_id": "1_11",
+          "sentence_index": 11,
+          "original_sentence": "Zaki Ubaidillah untuk ikut serta.",
+          "pagerank_score": 0.052012468258764086,
+          "rank": 4
+        },
+        {
+          "article_id": "1",
+          "sentence_id": "1_13",
+          "sentence_index": 13,
+          "original_sentence": "\"Ruang untuk masuk ke dalam tim Olimpiade terbuka sekarang untuk semuanya.",
+          "pagerank_score": 0.04260957058450604,
+          "rank": 6
+        },
+        {
+          "article_id": "1",
+          "sentence_id": "1_19",
+          "sentence_index": 19,
+          "original_sentence": "Ini sangat terbuka kemungkinan untuk Ubed masuk ke dalam 16 besar,\" ujarnya.",
+          "pagerank_score": 0.04847980254212364,
+          "rank": 5
+        },
+        {
+          "article_id": "1",
+          "sentence_id": "1_20",
+          "sentence_index": 20,
+          "original_sentence": "\"Itu yang harus kita menuju ke 16 besar ini ada tim khusus nanti yang akan mendampingi Ubed.",
+          "pagerank_score": 0.0747718131989932,
+          "rank": 1
+        }
+      ],
+      "validation": {
+        "all_from_source": true,
+        "valid_sentence_ids": true,
+        "no_duplicates": true,
+        "no_empty_sentences": true,
+        "original_order_preserved": true,
+        "scores_match_source": true,
+        "count_matches_ratio": true,
+        "no_cross_article_leak": true,
+        "summary_text_exact_join": true
+      }
+    },
+    {
+      "article_id": "2",
+      "title": "Pimpin Perbakin, Ini Komitmen Titiek Soeharto",
+      "source_url": "https://sport.detik.com/sport-lain/d-8795566/pimpin-perbakin-ini-komitmen-titiek-soeharto",
+      "total_sentences": 25,
+      "summary_sentence_count": 5,
+      "configured_summary_ratio": 0.2,
+      "min_summary_sentences": 3,
+      "summary_ratio": 0.2,
+      "selected_sentence_indices": [
+        0,
+        2,
+        16,
+        17,
+        24
+      ],
+      "summary_text": "Titiek Soeharto jadi Ketua Umum PB Perbakin periode 2026-2030. Siti Hediati Soeharto atau yang akrab disapa Titiek Soeharto terpilih secara aklamasi oleh 36 Pengurus Provinsi Persatuan Menembak Indonesia (Perbakin) sebagai Ketua Umum PB.Perbakin periode 2026-2030. Ketiga, memperkuat tata kelola organisasi yang profesional dan solid. Titiek menegaskan PB Perbakin harus menjadi rumah besar bagi seluruh keluarga olahraga menembak Indonesia. Titiek juga menyampaikan apresiasi kepada kepengurusan PB Perbakin periode 2022-2026 atas berbagai capaian yang telah diraih, termasuk pondasi prestasi, penguatan tata kelola organisasi, serta pembangunan fasilitas latihan bertaraf internasional.",
+      "selected_sentences": [
+        {
+          "article_id": "2",
+          "sentence_id": "2_0",
+          "sentence_index": 0,
+          "original_sentence": "Titiek Soeharto jadi Ketua Umum PB Perbakin periode 2026-2030.",
+          "pagerank_score": 0.11249167916165219,
+          "rank": 1
+        },
+        {
+          "article_id": "2",
+          "sentence_id": "2_2",
+          "sentence_index": 2,
+          "original_sentence": "Siti Hediati Soeharto atau yang akrab disapa Titiek Soeharto terpilih secara aklamasi oleh 36 Pengurus Provinsi Persatuan Menembak Indonesia (Perbakin) sebagai Ketua Umum PB.Perbakin periode 2026-2030.",
+          "pagerank_score": 0.07399844957455991,
+          "rank": 3
+        },
+        {
+          "article_id": "2",
+          "sentence_id": "2_16",
+          "sentence_index": 16,
+          "original_sentence": "Ketiga, memperkuat tata kelola organisasi yang profesional dan solid.",
+          "pagerank_score": 0.06854012496117559,
+          "rank": 4
+        },
+        {
+          "article_id": "2",
+          "sentence_id": "2_17",
+          "sentence_index": 17,
+          "original_sentence": "Titiek menegaskan PB Perbakin harus menjadi rumah besar bagi seluruh keluarga olahraga menembak Indonesia.",
+          "pagerank_score": 0.08195864363475873,
+          "rank": 2
+        },
+        {
+          "article_id": "2",
+          "sentence_id": "2_24",
+          "sentence_index": 24,
+          "original_sentence": "Titiek juga menyampaikan apresiasi kepada kepengurusan PB Perbakin periode 2022-2026 atas berbagai capaian yang telah diraih, termasuk pondasi prestasi, penguatan tata kelola organisasi, serta pembangunan fasilitas latihan bertaraf internasional.",
+          "pagerank_score": 0.06585540166163391,
+          "rank": 5
+        }
+      ],
+      "validation": {
+        "all_from_source": true,
+        "valid_sentence_ids": true,
+        "no_duplicates": true,
+        "no_empty_sentences": true,
+        "original_order_preserved": true,
+        "scores_match_source": true,
+        "count_matches_ratio": true,
+        "no_cross_article_leak": true,
+        "summary_text_exact_join": true
+      }
+    },
+    {
+      "article_id": "3",
+      "title": "Anders Antonsen Jadi Nomor 1 Dunia, Lepas dari Bayang-bayang Axelsen!",
+      "source_url": "https://sport.detik.com/raket/d-8802577/anders-antonsen-jadi-nomor-1-dunia-lepas-dari-bayang-bayang-axelsen",
+      "total_sentences": 40,
+      "summary_sentence_count": 8,
+      "configured_summary_ratio": 0.2,
+      "min_summary_sentences": 3,
+      "summary_ratio": 0.2,
+      "selected_sentence_indices": [
+        1,
+        9,
+        11,
+        14,
+        22,
+        27,
+        32,
+        38
+      ],
+      "summary_text": "Pebulutangkis Denmark itu resmi menjadi tunggal putra nomor satu dunia untuk pertama kalinya setelah menjuarai BWF World Tour Finals 2026. Sebelum mencapai peringkat pertama dunia, posisi tertinggi yang pernah ditempatinya adalah peringkat kedua pada 2022. \"Hari ini adalah hari yang istimewa dalam hidupku, di mana aku berhasil mencapai sesuatu yang telah menjadi impianku sejak pertama kali mulai bermain bulutangkis,\" tulis Antonsen dalam unggahan media sosialnya. Perjalanan Antonsen menuju puncak tidak terlepas dari era dominasi senior sekaligus rekan senegaranya, Viktor Axelsen. Ia menjuarai Thailand Open pada Mei, Arctic Open pada Oktober, dan Hong Kong Open pada November. Antonsen mengakui perjalanan menuju pencapaian tersebut tidak mudah. Dan saya bahkan tidak tahu harus mulai dari mana,\" tuturnya. \"Terima kasih kepada semua orang atas pesan dan dukungan yang tak terhitung jumlahnya selama beberapa hari terakhir!",
+      "selected_sentences": [
+        {
+          "article_id": "3",
+          "sentence_id": "3_1",
+          "sentence_index": 1,
+          "original_sentence": "Pebulutangkis Denmark itu resmi menjadi tunggal putra nomor satu dunia untuk pertama kalinya setelah menjuarai BWF World Tour Finals 2026.",
+          "pagerank_score": 0.04582716219224272,
+          "rank": 4
+        },
+        {
+          "article_id": "3",
+          "sentence_id": "3_9",
+          "sentence_index": 9,
+          "original_sentence": "Sebelum mencapai peringkat pertama dunia, posisi tertinggi yang pernah ditempatinya adalah peringkat kedua pada 2022.",
+          "pagerank_score": 0.06934565480812187,
+          "rank": 1
+        },
+        {
+          "article_id": "3",
+          "sentence_id": "3_11",
+          "sentence_index": 11,
+          "original_sentence": "\"Hari ini adalah hari yang istimewa dalam hidupku, di mana aku berhasil mencapai sesuatu yang telah menjadi impianku sejak pertama kali mulai bermain bulutangkis,\" tulis Antonsen dalam unggahan media sosialnya.",
+          "pagerank_score": 0.04710999288198081,
+          "rank": 3
+        },
+        {
+          "article_id": "3",
+          "sentence_id": "3_14",
+          "sentence_index": 14,
+          "original_sentence": "Perjalanan Antonsen menuju puncak tidak terlepas dari era dominasi senior sekaligus rekan senegaranya, Viktor Axelsen.",
+          "pagerank_score": 0.039902920838410724,
+          "rank": 7
+        },
+        {
+          "article_id": "3",
+          "sentence_id": "3_22",
+          "sentence_index": 22,
+          "original_sentence": "Ia menjuarai Thailand Open pada Mei, Arctic Open pada Oktober, dan Hong Kong Open pada November.",
+          "pagerank_score": 0.04512091677138749,
+          "rank": 5
+        },
+        {
+          "article_id": "3",
+          "sentence_id": "3_27",
+          "sentence_index": 27,
+          "original_sentence": "Antonsen mengakui perjalanan menuju pencapaian tersebut tidak mudah.",
+          "pagerank_score": 0.049423386935474,
+          "rank": 2
+        },
+        {
+          "article_id": "3",
+          "sentence_id": "3_32",
+          "sentence_index": 32,
+          "original_sentence": "Dan saya bahkan tidak tahu harus mulai dari mana,\" tuturnya.",
+          "pagerank_score": 0.03899831413777138,
+          "rank": 8
+        },
+        {
+          "article_id": "3",
+          "sentence_id": "3_38",
+          "sentence_index": 38,
+          "original_sentence": "\"Terima kasih kepada semua orang atas pesan dan dukungan yang tak terhitung jumlahnya selama beberapa hari terakhir!",
+          "pagerank_score": 0.04098453230129813,
+          "rank": 6
+        }
+      ],
+      "validation": {
+        "all_from_source": true,
+        "valid_sentence_ids": true,
+        "no_duplicates": true,
+        "no_empty_sentences": true,
+        "original_order_preserved": true,
+        "scores_match_source": true,
+        "count_matches_ratio": true,
+        "no_cross_article_leak": true,
+        "summary_text_exact_join": true
+      }
+    },
+    {
+      "article_id": "4",
+      "title": "CEO Ducati Akui Sudah Dekat Rekrut Raul Fernandez",
+      "source_url": "https://sport.detik.com/moto-gp/d-8802326/ceo-ducati-akui-sudah-dekat-rekrut-raul-fernandez",
+      "total_sentences": 16,
+      "summary_sentence_count": 4,
+      "configured_summary_ratio": 0.2,
+      "min_summary_sentences": 3,
+      "summary_ratio": 0.25,
+      "selected_sentence_indices": [
+        0,
+        1,
+        5,
+        9
+      ],
+      "summary_text": "CEO Ducati Claudio Domenicali mengakui Raul Fernandez sudah dekat bergabung. Ducati dilaporkan sudah menjalin kesepakatan dengan Trackhouse. Domenicali mengungkapkan, proses perekrutan Raul Fernandez masih butuh waktu sebelum diselesaikan. Sekalipun, tidak semua detail sudah diselesaikan,\" sambung Domenicali.",
+      "selected_sentences": [
+        {
+          "article_id": "4",
+          "sentence_id": "4_0",
+          "sentence_index": 0,
+          "original_sentence": "CEO Ducati Claudio Domenicali mengakui Raul Fernandez sudah dekat bergabung.",
+          "pagerank_score": 0.11189804899353409,
+          "rank": 3
+        },
+        {
+          "article_id": "4",
+          "sentence_id": "4_1",
+          "sentence_index": 1,
+          "original_sentence": "Ducati dilaporkan sudah menjalin kesepakatan dengan Trackhouse.",
+          "pagerank_score": 0.19093398592799715,
+          "rank": 1
+        },
+        {
+          "article_id": "4",
+          "sentence_id": "4_5",
+          "sentence_index": 5,
+          "original_sentence": "Domenicali mengungkapkan, proses perekrutan Raul Fernandez masih butuh waktu sebelum diselesaikan.",
+          "pagerank_score": 0.13906810875541015,
+          "rank": 2
+        },
+        {
+          "article_id": "4",
+          "sentence_id": "4_9",
+          "sentence_index": 9,
+          "original_sentence": "Sekalipun, tidak semua detail sudah diselesaikan,\" sambung Domenicali.",
+          "pagerank_score": 0.09570127312062077,
+          "rank": 4
+        }
+      ],
+      "validation": {
+        "all_from_source": true,
+        "valid_sentence_ids": true,
+        "no_duplicates": true,
+        "no_empty_sentences": true,
+        "original_order_preserved": true,
+        "scores_match_source": true,
+        "count_matches_ratio": true,
+        "no_cross_article_leak": true,
+        "summary_text_exact_join": true
+      }
+    },
+    {
+      "article_id": "5",
+      "title": "Ranking BWF Usai Turnamen Penutup, Alwi Jadi Tunggal Nomor 1 Indonesia",
+      "source_url": "https://sport.detik.com/raket/d-8800317/ranking-bwf-usai-turnamen-penutup-alwi-jadi-tunggal-nomor-1-indonesia",
+      "total_sentences": 25,
+      "summary_sentence_count": 5,
+      "configured_summary_ratio": 0.2,
+      "min_summary_sentences": 3,
+      "summary_ratio": 0.2,
+      "selected_sentence_indices": [
+        0,
+        3,
+        5,
+        10,
+        24
+      ],
+      "summary_text": "Alwi Farhan menjadi nomor satu di Indonesia. Ia naik tiga tingkat dengan koleksi 80,019 poin pada pekan ini. Dengan kata lain, Alwi kini menjadi pemain tunggal putra nomor satu di Indonesia. Mereka diganjar kenaikan dua anak tangga dari pekan lalu di posisi 9. Pekan ini, mereka turun dua anak tangga dan kini menempati ranking 11 dunia, dengan 63,020 poin.",
+      "selected_sentences": [
+        {
+          "article_id": "5",
+          "sentence_id": "5_0",
+          "sentence_index": 0,
+          "original_sentence": "Alwi Farhan menjadi nomor satu di Indonesia.",
+          "pagerank_score": 0.06534243281112662,
+          "rank": 2
+        },
+        {
+          "article_id": "5",
+          "sentence_id": "5_3",
+          "sentence_index": 3,
+          "original_sentence": "Ia naik tiga tingkat dengan koleksi 80,019 poin pada pekan ini.",
+          "pagerank_score": 0.053862920956216705,
+          "rank": 5
+        },
+        {
+          "article_id": "5",
+          "sentence_id": "5_5",
+          "sentence_index": 5,
+          "original_sentence": "Dengan kata lain, Alwi kini menjadi pemain tunggal putra nomor satu di Indonesia.",
+          "pagerank_score": 0.05954018819084247,
+          "rank": 4
+        },
+        {
+          "article_id": "5",
+          "sentence_id": "5_10",
+          "sentence_index": 10,
+          "original_sentence": "Mereka diganjar kenaikan dua anak tangga dari pekan lalu di posisi 9.",
+          "pagerank_score": 0.0729409909822806,
+          "rank": 1
+        },
+        {
+          "article_id": "5",
+          "sentence_id": "5_24",
+          "sentence_index": 24,
+          "original_sentence": "Pekan ini, mereka turun dua anak tangga dan kini menempati ranking 11 dunia, dengan 63,020 poin.",
+          "pagerank_score": 0.06182756647564367,
+          "rank": 3
+        }
+      ],
+      "validation": {
+        "all_from_source": true,
+        "valid_sentence_ids": true,
+        "no_duplicates": true,
+        "no_empty_sentences": true,
+        "original_order_preserved": true,
+        "scores_match_source": true,
+        "count_matches_ratio": true,
+        "no_cross_article_leak": true,
+        "summary_text_exact_join": true
+      }
+    },
+    {
+      "article_id": "6",
+      "title": "Dear Arsenal, Saka Jangan Diburu-buru",
+      "source_url": "https://sport.detik.com/sepakbola/liga-inggris/d-8803411/dear-arsenal-saka-jangan-diburu-buru",
+      "total_sentences": 20,
+      "summary_sentence_count": 4,
+      "configured_summary_ratio": 0.2,
+      "min_summary_sentences": 3,
+      "summary_ratio": 0.2,
+      "selected_sentence_indices": [
+        0,
+        11,
+        13,
+        17
+      ],
+      "summary_text": "Arsenal memang membutuhkan tenaga Bukayo Saka di lini serang. Itulah mengapa Mikel Arteta selaku manajer disarankan untuk tidak buru-buru memainkan Saka. \"Ketika Bukayo Saka main, orang-orang mempertanyakan mengapa tidak sama seperti dulu lagi. Kalian terbantu dengan keunggulan cukup jauh di puncak klasemen dan pemain lain bikin gol, sehingga kalian tidak perlu buru-buru memainkannya,\" sambungnya.",
+      "selected_sentences": [
+        {
+          "article_id": "6",
+          "sentence_id": "6_0",
+          "sentence_index": 0,
+          "original_sentence": "Arsenal memang membutuhkan tenaga Bukayo Saka di lini serang.",
+          "pagerank_score": 0.10463777803240595,
+          "rank": 3
+        },
+        {
+          "article_id": "6",
+          "sentence_id": "6_11",
+          "sentence_index": 11,
+          "original_sentence": "Itulah mengapa Mikel Arteta selaku manajer disarankan untuk tidak buru-buru memainkan Saka.",
+          "pagerank_score": 0.09763248578776357,
+          "rank": 4
+        },
+        {
+          "article_id": "6",
+          "sentence_id": "6_13",
+          "sentence_index": 13,
+          "original_sentence": "\"Ketika Bukayo Saka main, orang-orang mempertanyakan mengapa tidak sama seperti dulu lagi.",
+          "pagerank_score": 0.14314619904702153,
+          "rank": 1
+        },
+        {
+          "article_id": "6",
+          "sentence_id": "6_17",
+          "sentence_index": 17,
+          "original_sentence": "Kalian terbantu dengan keunggulan cukup jauh di puncak klasemen dan pemain lain bikin gol, sehingga kalian tidak perlu buru-buru memainkannya,\" sambungnya.",
+          "pagerank_score": 0.11664604923268077,
+          "rank": 2
+        }
+      ],
+      "validation": {
+        "all_from_source": true,
+        "valid_sentence_ids": true,
+        "no_duplicates": true,
+        "no_empty_sentences": true,
+        "original_order_preserved": true,
+        "scores_match_source": true,
+        "count_matches_ratio": true,
+        "no_cross_article_leak": true,
+        "summary_text_exact_join": true
+      }
+    },
+    {
+      "article_id": "7",
+      "title": "Jadwal dan Klasemen Liga Italia: Lazio Belum Kalah, Ada Roma Vs Juventus!",
+      "source_url": "https://sport.detik.com/sepakbola/liga-italia/d-8803409/jadwal-dan-klasemen-liga-italia-lazio-belum-kalah-ada-roma-vs-juventus",
+      "total_sentences": 30,
+      "summary_sentence_count": 6,
+      "configured_summary_ratio": 0.2,
+      "min_summary_sentences": 3,
+      "summary_ratio": 0.2,
+      "selected_sentence_indices": [
+        1,
+        2,
+        11,
+        19,
+        22,
+        23
+      ],
+      "summary_text": "Biancocelesti belum terkalahkan dan kini unggul lima poin atas Inter Milan serta AC Milan yang menempati posisi kedua dan ketiga. Lazio mengoleksi 39 poin dari 15 pertandingan. Kedua tim hanya terpaut dua poin sehingga hasil pertandingan tersebut berpotensi memengaruhi posisi di lima besar. 02.45 WIB: Lecce vs Inter Milan 00.00 WIB: AC Milan vs Como 02.45 WIB: AS Roma vs Juventus",
+      "selected_sentences": [
+        {
+          "article_id": "7",
+          "sentence_id": "7_1",
+          "sentence_index": 1,
+          "original_sentence": "Biancocelesti belum terkalahkan dan kini unggul lima poin atas Inter Milan serta AC Milan yang menempati posisi kedua dan ketiga.",
+          "pagerank_score": 0.04842475197638979,
+          "rank": 3
+        },
+        {
+          "article_id": "7",
+          "sentence_id": "7_2",
+          "sentence_index": 2,
+          "original_sentence": "Lazio mengoleksi 39 poin dari 15 pertandingan.",
+          "pagerank_score": 0.04611760861457066,
+          "rank": 4
+        },
+        {
+          "article_id": "7",
+          "sentence_id": "7_11",
+          "sentence_index": 11,
+          "original_sentence": "Kedua tim hanya terpaut dua poin sehingga hasil pertandingan tersebut berpotensi memengaruhi posisi di lima besar.",
+          "pagerank_score": 0.04491398723632946,
+          "rank": 5
+        },
+        {
+          "article_id": "7",
+          "sentence_id": "7_19",
+          "sentence_index": 19,
+          "original_sentence": "02.45 WIB: Lecce vs Inter Milan",
+          "pagerank_score": 0.07456427935930632,
+          "rank": 1
+        },
+        {
+          "article_id": "7",
+          "sentence_id": "7_22",
+          "sentence_index": 22,
+          "original_sentence": "00.00 WIB: AC Milan vs Como",
+          "pagerank_score": 0.06303204366178021,
+          "rank": 2
+        },
+        {
+          "article_id": "7",
+          "sentence_id": "7_23",
+          "sentence_index": 23,
+          "original_sentence": "02.45 WIB: AS Roma vs Juventus",
+          "pagerank_score": 0.04272380537568987,
+          "rank": 6
+        }
+      ],
+      "validation": {
+        "all_from_source": true,
+        "valid_sentence_ids": true,
+        "no_duplicates": true,
+        "no_empty_sentences": true,
+        "original_order_preserved": true,
+        "scores_match_source": true,
+        "count_matches_ratio": true,
+        "no_cross_article_leak": true,
+        "summary_text_exact_join": true
+      }
+    },
+    {
+      "article_id": "8",
+      "title": "Pujian Mourinho untuk Endrick yang Mau Cabut",
+      "source_url": "https://sport.detik.com/sepakbola/liga-spanyol/d-8803405/pujian-mourinho-untuk-endrick-yang-mau-cabut",
+      "total_sentences": 17,
+      "summary_sentence_count": 4,
+      "configured_summary_ratio": 0.2,
+      "min_summary_sentences": 3,
+      "summary_ratio": 0.23529411764705882,
+      "selected_sentence_indices": [
+        5,
+        7,
+        10,
+        15
+      ],
+      "summary_text": "Dia cuma tampil sekali sebagai starter dari 6 penampilan di Liga Spanyol. Mourinho menanggapi itu dengan menurunkan Endrick sebagai starter kala bertemu Avila di Copa del Rey, Jumat (18/12) dini hari WIB. Curhat Endrick itu lantas ditanggapi Mourinho. \"Terkadang kita bilang pemain punya peran itu ketika bikin satu atau dua gol.",
+      "selected_sentences": [
+        {
+          "article_id": "8",
+          "sentence_id": "8_5",
+          "sentence_index": 5,
+          "original_sentence": "Dia cuma tampil sekali sebagai starter dari 6 penampilan di Liga Spanyol.",
+          "pagerank_score": 0.11764705882352935,
+          "rank": 2
+        },
+        {
+          "article_id": "8",
+          "sentence_id": "8_7",
+          "sentence_index": 7,
+          "original_sentence": "Mourinho menanggapi itu dengan menurunkan Endrick sebagai starter kala bertemu Avila di Copa del Rey, Jumat (18/12) dini hari WIB.",
+          "pagerank_score": 0.11764705882352935,
+          "rank": 3
+        },
+        {
+          "article_id": "8",
+          "sentence_id": "8_10",
+          "sentence_index": 10,
+          "original_sentence": "Curhat Endrick itu lantas ditanggapi Mourinho.",
+          "pagerank_score": 0.11764705882352935,
+          "rank": 4
+        },
+        {
+          "article_id": "8",
+          "sentence_id": "8_15",
+          "sentence_index": 15,
+          "original_sentence": "\"Terkadang kita bilang pemain punya peran itu ketika bikin satu atau dua gol.",
+          "pagerank_score": 0.17169747651173542,
+          "rank": 1
+        }
+      ],
+      "validation": {
+        "all_from_source": true,
+        "valid_sentence_ids": true,
+        "no_duplicates": true,
+        "no_empty_sentences": true,
+        "original_order_preserved": true,
+        "scores_match_source": true,
+        "count_matches_ratio": true,
+        "no_cross_article_leak": true,
+        "summary_text_exact_join": true
+      }
+    },
+    {
+      "article_id": "9",
+      "title": "Jadwal dan Klasemen Liga Inggris: Arsenal Vs MU Big Match Pekan Ini",
+      "source_url": "https://sport.detik.com/sepakbola/liga-inggris/d-8803402/jadwal-dan-klasemen-liga-inggris-arsenal-vs-mu-big-match-pekan-ini",
+      "total_sentences": 32,
+      "summary_sentence_count": 7,
+      "configured_summary_ratio": 0.2,
+      "min_summary_sentences": 3,
+      "summary_ratio": 0.21875,
+      "selected_sentence_indices": [
+        0,
+        10,
+        15,
+        19,
+        21,
+        22,
+        27
+      ],
+      "summary_text": "Persaingan Premier League 2026/2027 memasuki pekan berikutnya. Manchester City juga akan bermain dengan menjamu Hull City pada Sabtu (19/12). Jumlah tersebut sama dengan Fulham dan menjadi yang paling sedikit di Premier League sejauh ini. 22.00 WIB: Manchester City vs Hull City 22.00 WIB: Leeds United vs Fulham Minggu, 20 Desember 2026 23.30 WIB: Arsenal vs Manchester United",
+      "selected_sentences": [
+        {
+          "article_id": "9",
+          "sentence_id": "9_0",
+          "sentence_index": 0,
+          "original_sentence": "Persaingan Premier League 2026/2027 memasuki pekan berikutnya.",
+          "pagerank_score": 0.047285057290405816,
+          "rank": 4
+        },
+        {
+          "article_id": "9",
+          "sentence_id": "9_10",
+          "sentence_index": 10,
+          "original_sentence": "Manchester City juga akan bermain dengan menjamu Hull City pada Sabtu (19/12).",
+          "pagerank_score": 0.04571263693104888,
+          "rank": 7
+        },
+        {
+          "article_id": "9",
+          "sentence_id": "9_15",
+          "sentence_index": 15,
+          "original_sentence": "Jumlah tersebut sama dengan Fulham dan menjadi yang paling sedikit di Premier League sejauh ini.",
+          "pagerank_score": 0.04575326323651156,
+          "rank": 6
+        },
+        {
+          "article_id": "9",
+          "sentence_id": "9_19",
+          "sentence_index": 19,
+          "original_sentence": "22.00 WIB: Manchester City vs Hull City",
+          "pagerank_score": 0.07913104514897747,
+          "rank": 1
+        },
+        {
+          "article_id": "9",
+          "sentence_id": "9_21",
+          "sentence_index": 21,
+          "original_sentence": "22.00 WIB: Leeds United vs Fulham",
+          "pagerank_score": 0.04817321755928834,
+          "rank": 2
+        },
+        {
+          "article_id": "9",
+          "sentence_id": "9_22",
+          "sentence_index": 22,
+          "original_sentence": "Minggu, 20 Desember 2026",
+          "pagerank_score": 0.04813930293626327,
+          "rank": 3
+        },
+        {
+          "article_id": "9",
+          "sentence_id": "9_27",
+          "sentence_index": 27,
+          "original_sentence": "23.30 WIB: Arsenal vs Manchester United",
+          "pagerank_score": 0.04683489105156159,
+          "rank": 5
+        }
+      ],
+      "validation": {
+        "all_from_source": true,
+        "valid_sentence_ids": true,
+        "no_duplicates": true,
+        "no_empty_sentences": true,
+        "original_order_preserved": true,
+        "scores_match_source": true,
+        "count_matches_ratio": true,
+        "no_cross_article_leak": true,
+        "summary_text_exact_join": true
+      }
+    },
+    {
+      "article_id": "10",
+      "title": "In this Economy, Piala Dunia di Netflix Bikin Masyarakat AS Ngamuk",
+      "source_url": "https://sport.detik.com/sepakbola/bola-dunia/d-8803306/in-this-economy-piala-dunia-di-netflix-bikin-masyarakat-as-ngamuk",
+      "total_sentences": 25,
+      "summary_sentence_count": 5,
+      "configured_summary_ratio": 0.2,
+      "min_summary_sentences": 3,
+      "summary_ratio": 0.2,
+      "selected_sentence_indices": [
+        0,
+        2,
+        9,
+        22,
+        24
+      ],
+      "summary_text": "Amerika Serikat akan menyiarkan Piala Dunia 2030 dan 2034 lewat platform berbayar Netflix . FIFA akhirnya resmi mengumumkan Netflix menjadi pemegang hak siar Piala Dunia 2030 dan 2034 untuk wilayah AS. Menempatkan Piala Dunia 2030 dan 2034 di balik sistem berlangganan Netflix akan menjadi kesalahan. Dalam pernyataannya, Netflix beralasan ingin membawa siaran Piala Dunia 2030 dan 2034 melampaui batas generasi, bahasa, dan negara di AS. \"Dengan ditayangkannya Piala Dunia FIFA dan Piala Dunia Wanita FIFA di Netflix di Amerika Serikat, kami dapat memberikan sesuatu yang semakin langka dalam dunia olahraga saat ini kepada para penonton: setiap pertandingan, dalam berbagai bahasa, di satu tempat; Netflix, layanan hiburan yang paling luas jangkauannya dan paling mudah diakses di dunia,\" ujarnya.",
+      "selected_sentences": [
+        {
+          "article_id": "10",
+          "sentence_id": "10_0",
+          "sentence_index": 0,
+          "original_sentence": "Amerika Serikat akan menyiarkan Piala Dunia 2030 dan 2034 lewat platform berbayar Netflix .",
+          "pagerank_score": 0.11266064272974352,
+          "rank": 2
+        },
+        {
+          "article_id": "10",
+          "sentence_id": "10_2",
+          "sentence_index": 2,
+          "original_sentence": "FIFA akhirnya resmi mengumumkan Netflix menjadi pemegang hak siar Piala Dunia 2030 dan 2034 untuk wilayah AS.",
+          "pagerank_score": 0.12095918865962915,
+          "rank": 1
+        },
+        {
+          "article_id": "10",
+          "sentence_id": "10_9",
+          "sentence_index": 9,
+          "original_sentence": "Menempatkan Piala Dunia 2030 dan 2034 di balik sistem berlangganan Netflix akan menjadi kesalahan.",
+          "pagerank_score": 0.08840634621150557,
+          "rank": 5
+        },
+        {
+          "article_id": "10",
+          "sentence_id": "10_22",
+          "sentence_index": 22,
+          "original_sentence": "Dalam pernyataannya, Netflix beralasan ingin membawa siaran Piala Dunia 2030 dan 2034 melampaui batas generasi, bahasa, dan negara di AS.",
+          "pagerank_score": 0.08939785940406504,
+          "rank": 4
+        },
+        {
+          "article_id": "10",
+          "sentence_id": "10_24",
+          "sentence_index": 24,
+          "original_sentence": "\"Dengan ditayangkannya Piala Dunia FIFA dan Piala Dunia Wanita FIFA di Netflix di Amerika Serikat, kami dapat memberikan sesuatu yang semakin langka dalam dunia olahraga saat ini kepada para penonton: setiap pertandingan, dalam berbagai bahasa, di satu tempat; Netflix, layanan hiburan yang paling luas jangkauannya dan paling mudah diakses di dunia,\" ujarnya.",
+          "pagerank_score": 0.10005380429613062,
+          "rank": 3
+        }
+      ],
+      "validation": {
+        "all_from_source": true,
+        "valid_sentence_ids": true,
+        "no_duplicates": true,
+        "no_empty_sentences": true,
+        "original_order_preserved": true,
+        "scores_match_source": true,
+        "count_matches_ratio": true,
+        "no_cross_article_leak": true,
+        "summary_text_exact_join": true
+      }
+    }
+  ]
+}

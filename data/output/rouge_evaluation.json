@@ -1,0 +1,140 @@
+{
+  "evaluated_at": "2026-12-18T13:53:30.600252",
+  "library": {
+    "name": "rouge-score",
+    "version": "0.1.2"
+  },
+  "evaluation_config": {
+    "metrics": [
+      "rouge1",
+      "rouge2",
+      "rougeL"
+    ],
+    "aggregation_level": "summary-level (keseluruhan teks ringkasan per artikel, macro-averaged lintas artikel)",
+    "use_stemmer": false,
+    "stopword_removal": false,
+    "tokenization": "rouge_score default lowercase alphanumeric regex ([^a-z0-9]+)"
+  },
+  "evaluation_status": "provisional",
+  "is_final": false,
+  "article_count": 0,
+  "reference_status_summary": {
+    "total": 10,
+    "status_counts": {
+      "pending": 10,
+      "reviewed": 0,
+      "approved": 0
+    },
+    "all_approved": false
+  },
+  "per_article_results": [],
+  "unannotated_articles": [
+    {
+      "article_id": "1",
+      "title": "Asa PBSI Genjot Ubed Demi Tembus ke Olimpiade 2028",
+      "source_url": "https://sport.detik.com/raket/d-8792399/asa-pbsi-genjot-ubed-demi-tembus-ke-olimpiade-2028",
+      "annotation_status": "pending",
+      "system_sentence_count": 7,
+      "reference_sentence_count": 0,
+      "note": "Menunggu pengisian Human Reference Summary oleh anotator."
+    },
+    {
+      "article_id": "2",
+      "title": "Pimpin Perbakin, Ini Komitmen Titiek Soeharto",
+      "source_url": "https://sport.detik.com/sport-lain/d-8795566/pimpin-perbakin-ini-komitmen-titiek-soeharto",
+      "annotation_status": "pending",
+      "system_sentence_count": 5,
+      "reference_sentence_count": 0,
+      "note": "Menunggu pengisian Human Reference Summary oleh anotator."
+    },
+    {
+      "article_id": "3",
+      "title": "Anders Antonsen Jadi Nomor 1 Dunia, Lepas dari Bayang-bayang Axelsen!",
+      "source_url": "https://sport.detik.com/raket/d-8802577/anders-antonsen-jadi-nomor-1-dunia-lepas-dari-bayang-bayang-axelsen",
+      "annotation_status": "pending",
+      "system_sentence_count": 8,
+      "reference_sentence_count": 0,
+      "note": "Menunggu pengisian Human Reference Summary oleh anotator."
+    },
+    {
+      "article_id": "4",
+      "title": "CEO Ducati Akui Sudah Dekat Rekrut Raul Fernandez",
+      "source_url": "https://sport.detik.com/moto-gp/d-8802326/ceo-ducati-akui-sudah-dekat-rekrut-raul-fernandez",
+      "annotation_status": "pending",
+      "system_sentence_count": 4,
+      "reference_sentence_count": 0,
+      "note": "Menunggu pengisian Human Reference Summary oleh anotator."
+    },
+    {
+      "article_id": "5",
+      "title": "Ranking BWF Usai Turnamen Penutup, Alwi Jadi Tunggal Nomor 1 Indonesia",
+      "source_url": "https://sport.detik.com/raket/d-8800317/ranking-bwf-usai-turnamen-penutup-alwi-jadi-tunggal-nomor-1-indonesia",
+      "annotation_status": "pending",
+      "system_sentence_count": 5,
+      "reference_sentence_count": 0,
+      "note": "Menunggu pengisian Human Reference Summary oleh anotator."
+    },
+    {
+      "article_id": "6",
+      "title": "Dear Arsenal, Saka Jangan Diburu-buru",
+      "source_url": "https://sport.detik.com/sepakbola/liga-inggris/d-8803411/dear-arsenal-saka-jangan-diburu-buru",
+      "annotation_status": "pending",
+      "system_sentence_count": 4,
+      "reference_sentence_count": 0,
+      "note": "Menunggu pengisian Human Reference Summary oleh anotator."
+    },
+    {
+      "article_id": "7",
+      "title": "Jadwal dan Klasemen Liga Italia: Lazio Belum Kalah, Ada Roma Vs Juventus!",
+      "source_url": "https://sport.detik.com/sepakbola/liga-italia/d-8803409/jadwal-dan-klasemen-liga-italia-lazio-belum-kalah-ada-roma-vs-juventus",
+      "annotation_status": "pending",
+      "system_sentence_count": 6,
+      "reference_sentence_count": 0,
+      "note": "Menunggu pengisian Human Reference Summary oleh anotator."
+    },
+    {
+      "article_id": "8",
+      "title": "Pujian Mourinho untuk Endrick yang Mau Cabut",
+      "source_url": "https://sport.detik.com/sepakbola/liga-spanyol/d-8803405/pujian-mourinho-untuk-endrick-yang-mau-cabut",
+      "annotation_status": "pending",
+      "system_sentence_count": 4,
+      "reference_sentence_count": 0,
+      "note": "Menunggu pengisian Human Reference Summary oleh anotator."
+    },
+    {
+      "article_id": "9",
+      "title": "Jadwal dan Klasemen Liga Inggris: Arsenal Vs MU Big Match Pekan Ini",
+      "source_url": "https://sport.detik.com/sepakbola/liga-inggris/d-8803402/jadwal-dan-klasemen-liga-inggris-arsenal-vs-mu-big-match-pekan-ini",
+      "annotation_status": "pending",
+      "system_sentence_count": 7,
+      "reference_sentence_count": 0,
+      "note": "Menunggu pengisian Human Reference Summary oleh anotator."
+    },
+    {
+      "article_id": "10",
+      "title": "In this Economy, Piala Dunia di Netflix Bikin Masyarakat AS Ngamuk",
+      "source_url": "https://sport.detik.com/sepakbola/bola-dunia/d-8803306/in-this-economy-piala-dunia-di-netflix-bikin-masyarakat-as-ngamuk",
+      "annotation_status": "pending",
+      "system_sentence_count": 5,
+      "reference_sentence_count": 0,
+      "note": "Menunggu pengisian Human Reference Summary oleh anotator."
+    }
+  ],
+  "macro_average": {
+    "rouge1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "rouge2": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "rougeL": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  }
+}

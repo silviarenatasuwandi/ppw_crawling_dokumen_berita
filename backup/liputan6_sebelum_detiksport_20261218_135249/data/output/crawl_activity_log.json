@@ -1,0 +1,46 @@
+{
+  "runs": [
+    {
+      "timestamp": "2026-12-18T12:42:48.010479",
+      "action": "run_article_pipeline",
+      "status": "completed",
+      "detail": "Pipeline artikel 8354116 selesai hingga Summarization (4/19 kalimat), ROUGE=provisional"
+    },
+    {
+      "timestamp": "2026-12-18T12:42:44.113274",
+      "action": "crawl_single_url",
+      "status": "extracted",
+      "detail": "Berhasil mengambil & menyimpan artikel 8354116: Dokter Ungkap Tantangan Utama Penanganan Kanker"
+    },
+    {
+      "timestamp": "2026-12-18T12:40:48.272314",
+      "action": "crawl_single_url",
+      "status": "extracted",
+      "detail": "Berhasil mengambil artikel: Tips Aman Bepergian dengan Bayi saat Liburan"
+    },
+    {
+      "timestamp": "2026-12-18T12:31:07.567901",
+      "action": "collect_urls",
+      "status": "success",
+      "detail": "Mengumpulkan 5 URL dari https://kesehatan.liputan6.com/"
+    },
+    {
+      "timestamp": "2026-12-18T12:30:09.199421",
+      "action": "crawl_single_url",
+      "status": "extracted",
+      "detail": "Berhasil mengambil artikel: Gejala GERD Kerap Bikin Pasien Panik hingga Datang ke IGD"
+    },
+    {
+      "timestamp": "2026-12-18T12:01:45.678670",
+      "action": "crawl_single_url",
+      "status": "extracted",
+      "detail": "Berhasil mengambil artikel: Berat Badan Turun Drastis, Kulit Wajah Bisa Kendur"
+    },
+    {
+      "timestamp": "2026-12-18T12:01:30.364056",
+      "action": "collect_urls",
+      "status": "success",
+      "detail": "Mengumpulkan 10 URL dari https://kesehatan.liputan6.com/"
+    }
+  ]
+}

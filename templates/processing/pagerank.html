@@ -1,0 +1,118 @@
+{% extends "base.html" %}
+{% from "_macros.html" import icon, article_picker %}
+
+{% block content %}
+{% if error %}
+<div class="alert alert-error" role="alert">{{ icon('info', 18) }}<span>{{ error }}</span></div>
+{% endif %}
+
+<section class="page-intro">
+  <div>
+    <p class="page-kicker">Tahap 4 Pipeline</p>
+    <h2 class="page-title">Skor PageRank / TextRank</h2>
+    <p class="page-desc">Lihat peringkat setiap kalimat berdasarkan skor PageRank pada graf kemiripan artikel. Kalimat dengan skor tertinggi menjadi kandidat utama ringkasan ekstraktif.</p>
+  </div>
+  {% if overall_stats %}
+  <div class="page-intro-actions">
+    <span class="count-pill">{{ icon('pagerank', 16) }} {{ overall_stats.total_nodes_scored or 0 }} Node Diskor</span>
+    <span class="count-pill">{{ icon('trending', 16) }} Skor Maks {{ "%.4f"|format(overall_stats.max_score_overall or 0) }}</span>
+  </div>
+  {% endif %}
+</section>
+
+<section class="card article-picker-card">
+  {{ article_picker(articles, 'processing.pagerank_view', selected_article, 'Pilih artikel untuk melihat peringkat PageRank') }}
+</section>
+
+{% if selected_article %}
+<section class="stats-grid stats-grid--four">
+  <article class="stat-card">
+    <div class="stat-card-top">
+      <span class="stat-label">Node Diskor</span>
+      <span class="stat-icon">{{ icon('layers', 18) }}</span>
+    </div>
+    <div class="stat-value">{{ selected_article.node_count }}</div>
+    <div class="stat-note">{{ selected_article.isolated_node_count }} node terisolasi tetap diskor</div>
+  </article>
+  <article class="stat-card">
+    <div class="stat-card-top">
+      <span class="stat-label">Edge Graf</span>
+      <span class="stat-icon">{{ icon('graph', 18) }}</span>
+    </div>
+    <div class="stat-value">{{ selected_article.edge_count }}</div>
+    <div class="stat-note">Edge lolos threshold penelitian</div>
+  </article>
+  <article class="stat-card stat-card--accent">
+    <div class="stat-card-top">
+      <span class="stat-label">Skor Maksimum</span>
+      <span class="stat-icon">{{ icon('trending', 18) }}</span>
+    </div>
+    <div class="stat-value stat-value--score">{{ "%.6f"|format(selected_article.max_score) }}</div>
+    <div class="stat-note">Rata-rata skor {{ "%.6f"|format(selected_article.mean_score) }}</div>
+  </article>
+  <article class="stat-card">
+    <div class="stat-card-top">
+      <span class="stat-label">Total Skor (Konvergensi)</span>
+      <span class="stat-icon">{{ icon('check', 18) }}</span>
+    </div>
+    <div class="stat-value stat-value--score">{{ "%.6f"|format(selected_article.total_score) }}</div>
+    <div class="stat-note">{{ selected_article.valid_score_count }} skor valid · skor minimum {{ "%.6f"|format(selected_article.min_score) }}</div>
+  </article>
+</section>
+
+<div class="alert alert-info">
+  {{ icon('info', 18) }}
+  <div>
+    <strong>Konfigurasi PageRank:</strong>
+    algoritma <code>{{ pagerank_config.algorithm or 'PageRank' }}</code>,
+    damping factor <code>α = {{ pagerank_config.damping_factor }}</code>,
+    maksimum iterasi <code>{{ pagerank_config.max_iterations }}</code>,
+    toleransi <code>{{ pagerank_config.tolerance }}</code>,
+    atribut bobot <code>{{ pagerank_config.weight_attribute or 'weight' }}</code>.
+    Perhitungan dilakukan terisolasi per artikel.
+  </div>
+</div>
+
+<section class="card">
+  <div class="card-header">
+    <div>
+      <p class="card-kicker">Peringkat Kalimat</p>
+      <h2 class="card-title">Peringkat PageRank Artikel {{ selected_article.article_id }} ({{ selected_article.ranked_sentences | length }} Kalimat)</h2>
+    </div>
+    <span class="badge badge-primary">Diurutkan dari skor tertinggi</span>
+  </div>
+  <div class="table-wrap">
+    <table class="pagerank-table">
+      <thead>
+        <tr>
+          <th class="num">Peringkat</th>
+          <th>ID Kalimat</th>
+          <th>Kalimat Asli</th>
+          <th class="num">Skor PageRank</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for sentence in selected_article.ranked_sentences %}
+        <tr class="{% if sentence.rank <= 3 %}rank-highlight{% endif %}">
+          <td class="num">
+            <span class="rank-badge {% if sentence.rank == 1 %}rank-badge--gold{% elif sentence.rank == 2 %}rank-badge--silver{% elif sentence.rank == 3 %}rank-badge--bronze{% endif %}">#{{ sentence.rank }}</span>
+          </td>
+          <td><code>{{ sentence.sentence_id }}</code></td>
+          <td>{{ sentence.original_sentence }}</td>
+          <td class="num"><strong>{{ "%.6f"|format(sentence.pagerank_score) }}</strong></td>
+        </tr>
+        {% else %}
+        <tr><td colspan="4">Belum ada skor PageRank untuk artikel ini.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% elif not error %}
+<section class="card empty-state">
+  <div class="empty-icon">{{ icon('pagerank', 26) }}</div>
+  <h3>Belum ada data PageRank</h3>
+  <p>Artefak skor PageRank belum tersedia untuk ditampilkan.</p>
+</section>
+{% endif %}
+{% endblock %}

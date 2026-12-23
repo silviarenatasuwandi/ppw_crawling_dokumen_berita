@@ -1,0 +1,176 @@
+{% extends "base.html" %}
+{% from "_macros.html" import icon, article_picker %}
+
+{% block content %}
+{% if error %}
+<div class="alert alert-error" role="alert">{{ icon('info', 18) }}<span>{{ error }}</span></div>
+{% endif %}
+
+<section class="page-intro">
+  <div>
+    <p class="page-kicker">Tahap 5 Pipeline</p>
+    <h2 class="page-title">Hasil Ringkasan Otomatis</h2>
+    <p class="page-desc">Bandingkan artikel asli DetikSport dengan ringkasan ekstraktif TextRank. Kalimat ringkasan diambil persis dari artikel sumber berdasarkan peringkat PageRank.</p>
+  </div>
+  {% if statistics %}
+  <div class="page-intro-actions">
+    <span class="count-pill">{{ icon('summary', 16) }} {{ statistics.total_summary_sentences or 0 }} Kalimat Ringkasan</span>
+    <span class="count-pill">{{ icon('articles', 16) }} {{ statistics.articles_summarized or 0 }} Artikel</span>
+  </div>
+  {% endif %}
+</section>
+
+<section class="card article-picker-card">
+  {{ article_picker(summaries, 'summarization.summarization_view', selected_summary, 'Pilih artikel untuk membandingkan artikel asli dan ringkasan') }}
+  {% if statistics %}
+  <div class="picker-summary">
+    <span>{{ icon('layers', 15) }} Total kalimat sumber: <strong>{{ statistics.total_source_sentences or 0 }}</strong></span>
+    <span>{{ icon('summary', 15) }} Total kalimat ringkasan: <strong>{{ statistics.total_summary_sentences or 0 }}</strong></span>
+    <span>{{ icon('trending', 15) }} Rata-rata rasio: <strong>{{ "%.2f"|format((statistics.overall_summary_ratio or 0) * 100) }}%</strong></span>
+  </div>
+  {% endif %}
+</section>
+
+{% if selected_summary %}
+<section class="stats-grid stats-grid--four">
+  <article class="stat-card">
+    <div class="stat-card-top">
+      <span class="stat-label">Kalimat Asli</span>
+      <span class="stat-icon">{{ icon('articles', 18) }}</span>
+    </div>
+    <div class="stat-value">{{ selected_summary.total_sentences }}</div>
+    <div class="stat-note">Kalimat sumber artikel {{ selected_summary.article_id }}</div>
+  </article>
+  <article class="stat-card">
+    <div class="stat-card-top">
+      <span class="stat-label">Kalimat Ringkasan</span>
+      <span class="stat-icon">{{ icon('summary', 18) }}</span>
+    </div>
+    <div class="stat-value">{{ selected_summary.summary_sentence_count }}</div>
+    <div class="stat-note">Indeks terpilih: {{ selected_summary.selected_sentence_indices | join(', ') }}</div>
+  </article>
+  <article class="stat-card stat-card--accent">
+    <div class="stat-card-top">
+      <span class="stat-label">Rasio Ringkasan Aktual</span>
+      <span class="stat-icon">{{ icon('trending', 18) }}</span>
+    </div>
+    <div class="stat-value">{{ "%.2f"|format(selected_summary.summary_ratio * 100) }}%</div>
+    <div class="stat-note">Perbandingan kalimat ringkasan terhadap sumber</div>
+  </article>
+  <article class="stat-card">
+    <div class="stat-card-top">
+      <span class="stat-label">Target Konfigurasi</span>
+      <span class="stat-icon">{{ icon('preprocess', 18) }}</span>
+    </div>
+    <div class="stat-value">{{ (selected_summary.configured_summary_ratio * 100) | int }}%</div>
+    <div class="stat-note">Minimum {{ selected_summary.min_summary_sentences }} kalimat ringkasan</div>
+  </article>
+</section>
+
+<section class="card summary-source-bar">
+  <div class="summary-source-main">
+    <div>
+      <p class="card-kicker">Artikel Sumber · ID {{ selected_summary.article_id }}</p>
+      <h2 class="summary-source-title">{{ selected_summary.title }}</h2>
+      <a class="external-link" href="{{ selected_summary.source_url }}" target="_blank" rel="noopener">
+        {{ icon('external', 14) }} {{ selected_summary.source_url }}
+      </a>
+    </div>
+    <span class="badge badge-primary">{{ selected_summary.summary_sentence_count }} dari {{ selected_summary.total_sentences }} kalimat</span>
+  </div>
+</section>
+
+<div class="grid-2 summary-comparison-grid">
+  <section class="card comparison-panel-card">
+    <div class="card-header">
+      <div>
+        <p class="card-kicker">Teks Sumber</p>
+        <h2 class="card-title">Artikel Asli</h2>
+      </div>
+      <span class="badge badge-neutral">{{ selected_summary.total_sentences }} Kalimat</span>
+    </div>
+    <div class="text-box text-box--scroll">
+      {% for paragraph in original_content | paragraphs %}
+      <p>{{ paragraph }}</p>
+      {% else %}
+      <p>Isi artikel asli tidak tersedia pada artefak ekstraksi.</p>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="card comparison-panel-card summary-result-card">
+    <div class="card-header">
+      <div>
+        <p class="card-kicker">Hasil Ekstraktif TextRank</p>
+        <h2 class="card-title">Ringkasan Otomatis</h2>
+      </div>
+      <button type="button" class="btn btn-secondary btn-sm" data-copy-target="summary-output">
+        {{ icon('summary', 14) }} Salin Ringkasan
+      </button>
+    </div>
+    <div class="text-box text-box--quote summary-output" id="summary-output">
+      {% for paragraph in selected_summary.summary_text | paragraphs %}
+      <p>{{ paragraph }}</p>
+      {% else %}
+      <p>Ringkasan tidak tersedia.</p>
+      {% endfor %}
+    </div>
+    <p class="card-caption">Seluruh kalimat pada ringkasan diambil persis dari artikel asli tanpa parafrase.</p>
+  </section>
+</div>
+
+<section class="card">
+  <div class="card-header">
+    <div>
+      <p class="card-kicker">Detail Kalimat Terpilih</p>
+      <h2 class="card-title">Kalimat Ringkasan beserta Skor PageRank</h2>
+    </div>
+    <span class="badge badge-accent">Urutan Asli Artikel</span>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th class="num">Index Asli</th>
+          <th>ID Kalimat</th>
+          <th class="num">Peringkat PageRank</th>
+          <th class="num">Skor PageRank</th>
+          <th>Kalimat Terpilih</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for sentence in selected_summary.selected_sentences %}
+        <tr>
+          <td class="num"><span class="index-pill">S{{ sentence.sentence_index }}</span></td>
+          <td><code>{{ sentence.sentence_id }}</code></td>
+          <td class="num"><span class="rank-badge">#{{ sentence.rank }}</span></td>
+          <td class="num"><strong>{{ "%.6f"|format(sentence.pagerank_score) }}</strong></td>
+          <td>{{ sentence.original_sentence }}</td>
+        </tr>
+        {% else %}
+        <tr><td colspan="5">Belum ada kalimat ringkasan yang terpilih.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<div class="alert alert-info">
+  {{ icon('info', 18) }}
+  <div>
+    <strong>Konfigurasi peringkasan:</strong>
+    metode <code>{{ config_info.method or 'Extractive TextRank' }}</code>,
+    rasio target <code>{{ ((config_info.summary_ratio or 0.2) * 100)|int }}%</code>,
+    minimum <code>{{ config_info.min_summary_sentences or 3 }}</code> kalimat,
+    urutan output <code>{{ config_info.output_order or 'urutan asli artikel' }}</code>.
+    Skor ROUGE belum final selama Human Reference Summary belum seluruhnya disetujui.
+  </div>
+</div>
+{% elif not error %}
+<section class="card empty-state">
+  <div class="empty-icon">{{ icon('summary', 26) }}</div>
+  <h3>Belum ada hasil ringkasan</h3>
+  <p>Artefak ringkasan otomatis TextRank belum tersedia untuk ditampilkan.</p>
+</section>
+{% endif %}
+{% endblock %}

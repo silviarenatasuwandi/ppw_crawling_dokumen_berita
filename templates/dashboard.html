@@ -1,0 +1,331 @@
+{% extends "base.html" %}
+{% from "_macros.html" import icon %}
+
+{% block content %}
+{% if errors %}
+<div class="alert alert-warning" role="alert">
+  {{ icon('info', 18) }}
+  <span>Sebagian artefak belum lengkap: {{ errors | join('; ') }}</span>
+</div>
+{% endif %}
+
+<section class="hero-panel">
+  <div class="hero-copy">
+    <p class="hero-eyebrow">{{ icon('spark', 15) }} Sports News Analytics Dashboard</p>
+    <h2 class="hero-title">TextRank <span>DetikSport</span></h2>
+    <p class="hero-desc">
+      Eksplorasi hasil ringkasan otomatis berita olahraga DetikSport berbasis TextRank:
+      dari preprocessing, TF-IDF, Cosine Similarity, Graph TextRank, hingga PageRank dan ringkasan ekstraktif.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-accent" href="{{ url_for('summarization.summarization_view') }}">
+        Lihat Hasil Ringkasan {{ icon('arrow-right', 16) }}
+      </a>
+      <a class="btn btn-ghost-light" href="{{ url_for('articles.list_articles') }}">Jelajahi Data Artikel</a>
+    </div>
+    <div class="hero-source">
+      <span>Sumber berita:</span>
+      <a href="{{ source_url }}" target="_blank" rel="noopener">{{ source_url }}</a>
+    </div>
+  </div>
+
+  <div class="hero-side">
+    <p class="hero-side-title">Alur Pipeline Penelitian</p>
+    <ol class="flow-list">
+      <li><span class="flow-number">01</span><span>Crawling &amp; Ekstraksi Artikel</span></li>
+      <li><span class="flow-number">02</span><span>Preprocessing &amp; Segmentasi Kalimat</span></li>
+      <li><span class="flow-number">03</span><span>TF-IDF &amp; Cosine Similarity</span></li>
+      <li><span class="flow-number">04</span><span>Graph TextRank &amp; PageRank</span></li>
+      <li><span class="flow-number">05</span><span>Ringkasan Ekstraktif</span></li>
+    </ol>
+    <div class="hero-side-badge">
+      <span>{{ icon('database', 15) }}</span>
+      <span>{{ summary.total_articles }} artikel · {{ summary.total_sentences }} kalimat · {{ summary.graph_overall.get('total_edges_after_filtering', 0) }} edge</span>
+    </div>
+  </div>
+</section>
+
+<section class="stats-grid" aria-label="Ringkasan statistik penelitian">
+  <article class="stat-card">
+    <div class="stat-card-top">
+      <span class="stat-label">Total Artikel</span>
+      <span class="stat-icon">{{ icon('articles', 18) }}</span>
+    </div>
+    <div class="stat-value">{{ summary.total_articles }}</div>
+    <div class="stat-note">{{ summary.processed_articles_count }} artikel berhasil diproses</div>
+  </article>
+  <article class="stat-card">
+    <div class="stat-card-top">
+      <span class="stat-label">Total Kalimat Sumber</span>
+      <span class="stat-icon">{{ icon('layers', 18) }}</span>
+    </div>
+    <div class="stat-value">{{ summary.total_sentences | format_angka }}</div>
+    <div class="stat-note">Hasil segmentasi seluruh artikel DetikSport</div>
+  </article>
+  <article class="stat-card">
+    <div class="stat-card-top">
+      <span class="stat-label">Node Graph TextRank</span>
+      <span class="stat-icon">{{ icon('graph', 18) }}</span>
+    </div>
+    <div class="stat-value">{{ summary.graph_overall.get('total_nodes', 0) | format_angka }}</div>
+    <div class="stat-note">Seluruh kalimat dipertahankan sebagai node</div>
+  </article>
+  <article class="stat-card">
+    <div class="stat-card-top">
+      <span class="stat-label">Edge Lolos Threshold</span>
+      <span class="stat-icon">{{ icon('similarity', 18) }}</span>
+    </div>
+    <div class="stat-value">{{ summary.graph_overall.get('total_edges_after_filtering', 0) | format_angka }}</div>
+    <div class="stat-note">Cosine Similarity ≥ {{ summary.parameters.similarity_threshold }}</div>
+  </article>
+  <article class="stat-card stat-card--accent">
+    <div class="stat-card-top">
+      <span class="stat-label">Kalimat Ringkasan</span>
+      <span class="stat-icon">{{ icon('summary', 18) }}</span>
+    </div>
+    <div class="stat-value">{{ summary.total_summary_sentences | format_angka }}</div>
+    <div class="stat-note">
+      {% if summary.total_sentences %}
+        Rasio aktual {{ "%.2f"|format(summary.total_summary_sentences / summary.total_sentences * 100) }}% dari kalimat sumber
+      {% else %}
+        Belum ada kalimat sumber
+      {% endif %}
+    </div>
+  </article>
+  <article class="stat-card">
+    <div class="stat-card-top">
+      <span class="stat-label">Node Terisolasi</span>
+      <span class="stat-icon">{{ icon('pagerank', 18) }}</span>
+    </div>
+    <div class="stat-value">{{ summary.graph_overall.get('total_isolated_nodes', 0) | format_angka }}</div>
+    <div class="stat-note">{{ summary.graph_overall.get('total_removed_edges', 0) | format_angka }} edge di bawah threshold</div>
+  </article>
+</section>
+
+<div class="grid-2 dashboard-top-grid">
+  <section class="card chart-card">
+    <div class="card-header">
+      <div>
+        <p class="card-kicker">Statistik Artikel</p>
+        <h2 class="card-title">Perbandingan Kalimat Sumber &amp; Ringkasan</h2>
+      </div>
+      <span class="badge badge-primary">Data Aktual</span>
+    </div>
+
+    {% if chart.bars %}
+    <div class="chart-wrap">
+      <svg class="bar-chart" viewBox="0 0 620 220" role="img" aria-label="Grafik jumlah kalimat sumber dan kalimat ringkasan untuk setiap artikel">
+        <title>Grafik jumlah kalimat sumber dan kalimat ringkasan per artikel</title>
+        <line x1="34" y1="26" x2="600" y2="26" class="chart-grid-line"></line>
+        <line x1="34" y1="65.5" x2="600" y2="65.5" class="chart-grid-line"></line>
+        <line x1="34" y1="105" x2="600" y2="105" class="chart-grid-line"></line>
+        <line x1="34" y1="144.5" x2="600" y2="144.5" class="chart-grid-line"></line>
+        <line x1="34" y1="{{ chart.baseline }}" x2="600" y2="{{ chart.baseline }}" class="chart-axis-line"></line>
+        <text x="28" y="29.5" text-anchor="end" class="chart-tick">{{ chart.max_value }}</text>
+        <text x="28" y="69" text-anchor="end" class="chart-tick">{{ (chart.max_value * 0.75)|round(0, 'floor')|int }}</text>
+        <text x="28" y="108.5" text-anchor="end" class="chart-tick">{{ (chart.max_value * 0.5)|round(0, 'floor')|int }}</text>
+        <text x="28" y="148" text-anchor="end" class="chart-tick">{{ (chart.max_value * 0.25)|round(0, 'floor')|int }}</text>
+        <text x="28" y="187.5" text-anchor="end" class="chart-tick">0</text>
+        {% for bar in chart.bars %}
+        <g class="chart-bar-group">
+          <title>Artikel {{ bar.article_id }} — {{ bar.title }}: {{ bar.total }} kalimat sumber, {{ bar.summary }} kalimat ringkasan ({{ "%.2f"|format(bar.ratio_pct) }}%)</title>
+          <rect x="{{ bar.x_total }}" y="{{ bar.y_total }}" width="11" height="{{ bar.h_total }}" rx="3" class="chart-bar-total"></rect>
+          <rect x="{{ bar.x_summary }}" y="{{ bar.y_summary }}" width="11" height="{{ bar.h_summary }}" rx="3" class="chart-bar-summary"></rect>
+          <text x="{{ bar.center_x }}" y="205" text-anchor="middle" class="chart-label">{{ bar.article_id }}</text>
+        </g>
+        {% endfor %}
+      </svg>
+    </div>
+    <div class="chart-legend">
+      <span><i class="legend-dot legend-dot--total"></i>Kalimat sumber</span>
+      <span><i class="legend-dot legend-dot--summary"></i>Kalimat ringkasan</span>
+    </div>
+    <p class="chart-caption">Sumbu horizontal menunjukkan ID artikel (1–{{ chart.bars | length }}). Arahkan kursor ke batang untuk melihat detail judul dan jumlah kalimat.</p>
+    {% else %}
+    <div class="empty-state">
+      <div class="empty-icon">{{ icon('tfidf', 24) }}</div>
+      <p>Belum ada data ringkasan untuk ditampilkan pada grafik.</p>
+    </div>
+    {% endif %}
+  </section>
+
+  <section class="card featured-summary-card">
+    <div class="card-header">
+      <div>
+        <p class="card-kicker">Sorotan</p>
+        <h2 class="card-title">Ringkasan Artikel Terbaru</h2>
+      </div>
+      <span class="badge badge-accent">TextRank</span>
+    </div>
+
+    {% if featured_summary %}
+    <div class="featured-summary-meta">
+      <span class="news-id">ARTIKEL {{ featured_summary.article_id }}</span>
+      <span>{{ featured_summary.summary_sentence_count }} dari {{ featured_summary.total_sentences }} kalimat</span>
+      <span>Rasio {{ "%.2f"|format(featured_summary.summary_ratio * 100) }}%</span>
+    </div>
+    <h3 class="featured-summary-title">{{ featured_summary.title }}</h3>
+    <div class="text-box text-box--quote">{{ featured_summary.summary_text }}</div>
+    <div class="featured-summary-actions">
+      <a class="btn btn-primary" href="{{ url_for('summarization.summarization_view', article_id=featured_summary.article_id) }}">
+        Baca Ringkasan Lengkap {{ icon('arrow-right', 15) }}
+      </a>
+      <a class="btn btn-secondary" href="{{ url_for('articles.article_detail', article_id=featured_summary.article_id) }}">Detail Artikel</a>
+    </div>
+    <a class="external-link" href="{{ featured_summary.source_url }}" target="_blank" rel="noopener">
+      {{ icon('external', 14) }} Buka artikel asli di DetikSport
+    </a>
+    {% else %}
+    <div class="empty-state">
+      <div class="empty-icon">{{ icon('summary', 24) }}</div>
+      <p>Belum ada ringkasan yang dapat ditampilkan.</p>
+    </div>
+    {% endif %}
+  </section>
+</div>
+
+<section class="section-block">
+  <div class="section-heading">
+    <div>
+      <p class="section-kicker">Eksplorasi Berita</p>
+      <h2 class="section-title">Artikel Terbaru</h2>
+    </div>
+    <a class="btn btn-secondary btn-sm" href="{{ url_for('articles.list_articles') }}">
+      Lihat Semua Artikel {{ icon('arrow-right', 15) }}
+    </a>
+  </div>
+
+  {% if latest_articles %}
+  <div class="news-grid">
+    {% for art in latest_articles %}
+    <article class="news-card">
+      <div class="news-card-top">
+        <span class="news-category">{{ art.category }}</span>
+        <span class="news-id">#{{ art.article_id }}</span>
+      </div>
+      <h3 class="news-title">
+        <a href="{{ url_for('articles.article_detail', article_id=art.article_id) }}">{{ art.title }}</a>
+      </h3>
+      <p class="news-excerpt">
+        {% if art.summary_excerpt %}
+          {{ art.summary_excerpt.summary_text | truncate(170, true, '…') }}
+        {% else %}
+          {{ art.content | truncate(170, true, '…') }}
+        {% endif %}
+      </p>
+      <div class="news-meta">
+        <span>{{ icon('calendar', 14) }} {{ art.published_date | format_tanggal(false) }}</span>
+        <span>{{ icon('layers', 14) }} {{ art.sentence_count }} kalimat</span>
+      </div>
+      <div class="news-footer">
+        <a class="link-arrow" href="{{ url_for('articles.article_detail', article_id=art.article_id) }}">
+          Baca Detail {{ icon('arrow-right', 14) }}
+        </a>
+        <a class="external-link" href="{{ art.url }}" target="_blank" rel="noopener">
+          {{ icon('external', 14) }} Artikel Asli
+        </a>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="card empty-state">
+    <div class="empty-icon">{{ icon('articles', 24) }}</div>
+    <p>Belum ada artikel yang dapat ditampilkan.</p>
+  </div>
+  {% endif %}
+</section>
+
+<div class="grid-2 dashboard-bottom-grid">
+  <section class="card">
+    <div class="card-header">
+      <div>
+        <p class="card-kicker">Status Penelitian</p>
+        <h2 class="card-title">Aktivitas Pipeline TextRank</h2>
+      </div>
+      <span class="badge badge-neutral">6 Tahap</span>
+    </div>
+    <div class="table-wrap">
+      <table class="table-compact">
+        <thead>
+          <tr>
+            <th>Tahap Pipeline</th>
+            <th>Ringkasan Aktual</th>
+            <th>Waktu</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for act in summary.pipeline_activity %}
+          {% set status_lower = (act.status or '') | lower %}
+          <tr>
+            <td><strong>{{ act.stage }}</strong></td>
+            <td>{{ act.detail }}</td>
+            <td class="nowrap">{{ act.timestamp | format_tanggal }}</td>
+            <td>
+              <span class="badge {% if status_lower in ['selesai', 'final', 'approved'] %}badge-success{% elif status_lower in ['provisional', 'pending', 'warning'] %}badge-warning{% else %}badge-neutral{% endif %}">
+                {{ status_lower }}
+              </span>
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card status-panel">
+    <div class="card-header">
+      <div>
+        <p class="card-kicker">Parameter &amp; Evaluasi</p>
+        <h2 class="card-title">Status Data Penelitian</h2>
+      </div>
+      <span class="badge {% if summary.is_rouge_final %}badge-success{% else %}badge-warning{% endif %}">
+        {{ summary.rouge_status | upper }}
+      </span>
+    </div>
+
+    <dl class="status-list">
+      <div class="status-row">
+        <dt>Human Reference Summary</dt>
+        <dd>{{ summary.reference_filled }} / {{ summary.reference_total }} terisi</dd>
+      </div>
+      <div class="status-row">
+        <dt>Threshold Similarity (θ)</dt>
+        <dd>{{ summary.parameters.similarity_threshold }}</dd>
+      </div>
+      <div class="status-row">
+        <dt>Damping Factor (α)</dt>
+        <dd>{{ summary.parameters.damping_factor }}</dd>
+      </div>
+      <div class="status-row">
+        <dt>Maksimum Iterasi</dt>
+        <dd>{{ summary.parameters.max_iterations }}</dd>
+      </div>
+      <div class="status-row">
+        <dt>Toleransi Konvergensi</dt>
+        <dd>{{ summary.parameters.tolerance }}</dd>
+      </div>
+      <div class="status-row">
+        <dt>Rasio Ringkasan Target</dt>
+        <dd>{{ (summary.parameters.summary_ratio * 100) | int }}%</dd>
+      </div>
+      <div class="status-row">
+        <dt>Minimum Kalimat Ringkasan</dt>
+        <dd>{{ summary.parameters.min_summary_sentences }} kalimat</dd>
+      </div>
+    </dl>
+
+    <p class="card-caption">
+      {% if summary.is_rouge_final %}
+        Seluruh referensi telah disetujui dan evaluasi ROUGE berstatus final.
+      {% else %}
+        Evaluasi ROUGE berstatus <strong>{{ summary.rouge_status }}</strong> karena Human Reference Summary belum seluruhnya disetujui.
+      {% endif %}
+    </p>
+    <a class="btn btn-secondary btn-block" href="{{ url_for('summarization.summarization_view') }}">
+      Jelajahi Hasil Ringkasan {{ icon('arrow-right', 15) }}
+    </a>
+  </section>
+</div>
+{% endblock %}

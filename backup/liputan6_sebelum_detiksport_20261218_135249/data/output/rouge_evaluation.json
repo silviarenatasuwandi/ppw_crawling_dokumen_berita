@@ -1,0 +1,185 @@
+{
+  "evaluated_at": "2026-12-18T12:42:47.993268",
+  "library": {
+    "name": "rouge-score",
+    "version": "0.1.2"
+  },
+  "evaluation_config": {
+    "metrics": [
+      "rouge1",
+      "rouge2",
+      "rougeL"
+    ],
+    "aggregation_level": "summary-level (keseluruhan teks ringkasan per artikel, macro-averaged lintas artikel)",
+    "use_stemmer": false,
+    "stopword_removal": false,
+    "tokenization": "rouge_score default lowercase alphanumeric regex ([^a-z0-9]+)"
+  },
+  "evaluation_status": "provisional",
+  "is_final": false,
+  "article_count": 5,
+  "reference_status_summary": {
+    "total": 6,
+    "status_counts": {
+      "pending": 5,
+      "reviewed": 0,
+      "approved": 1
+    },
+    "all_approved": false
+  },
+  "per_article_results": [
+    {
+      "article_id": "8355494",
+      "title": "Tantangan Obesitas dan Diabetes Membutuhkan Perubahan Berkelanjutan",
+      "source_url": "https://kesehatan.liputan6.com/info-sehat/read/8355494/tantangan-obesitas-dan-diabetes-membutuhkan-perubahan-berkelanjutan",
+      "annotation_status": "approved",
+      "system_sentence_count": 6,
+      "reference_sentence_count": 5,
+      "scores": {
+        "rouge1": {
+          "precision": 0.4716981132075472,
+          "recall": 0.42016806722689076,
+          "f1": 0.4444444444444445
+        },
+        "rouge2": {
+          "precision": 0.13333333333333333,
+          "recall": 0.11864406779661017,
+          "f1": 0.12556053811659193
+        },
+        "rougeL": {
+          "precision": 0.24528301886792453,
+          "recall": 0.2184873949579832,
+          "f1": 0.2311111111111111
+        }
+      }
+    },
+    {
+      "article_id": "8355219",
+      "title": "7 Selebritas yang Terbuka soal Pengalaman Hidup dengan Gangguan Bipolar",
+      "source_url": "https://kesehatan.liputan6.com/psikologi/read/8355219/7-selebritas-yang-terbuka-soal-pengalaman-hidup-dengan-gangguan-bipolar",
+      "annotation_status": "pending",
+      "system_sentence_count": 11,
+      "reference_sentence_count": 5,
+      "scores": {
+        "rouge1": {
+          "precision": 0.3142857142857143,
+          "recall": 0.5892857142857143,
+          "f1": 0.40993788819875776
+        },
+        "rouge2": {
+          "precision": 0.11961722488038277,
+          "recall": 0.22522522522522523,
+          "f1": 0.15625
+        },
+        "rougeL": {
+          "precision": 0.15714285714285714,
+          "recall": 0.29464285714285715,
+          "f1": 0.20496894409937888
+        }
+      }
+    },
+    {
+      "article_id": "8355375",
+      "title": "6 Manfaat Menonton Ulang Serial Favorit untuk Kesehatan Mental",
+      "source_url": "https://kesehatan.liputan6.com/psikologi/read/8355375/6-manfaat-menonton-ulang-serial-favorit-untuk-kesehatan-mental",
+      "annotation_status": "pending",
+      "system_sentence_count": 9,
+      "reference_sentence_count": 5,
+      "scores": {
+        "rouge1": {
+          "precision": 0.375,
+          "recall": 0.5094339622641509,
+          "f1": 0.432
+        },
+        "rouge2": {
+          "precision": 0.16783216783216784,
+          "recall": 0.22857142857142856,
+          "f1": 0.1935483870967742
+        },
+        "rougeL": {
+          "precision": 0.1736111111111111,
+          "recall": 0.2358490566037736,
+          "f1": 0.2
+        }
+      }
+    },
+    {
+      "article_id": "8355321",
+      "title": "Black Mold Adalah Jamur di Dinding Rumah, Kenali Gejala dan Bahayanya",
+      "source_url": "https://kesehatan.liputan6.com/info-sehat/read/8355321/black-mold-adalah-jamur-di-dinding-rumah-kenali-gejala-dan-bahayanya",
+      "annotation_status": "pending",
+      "system_sentence_count": 11,
+      "reference_sentence_count": 5,
+      "scores": {
+        "rouge1": {
+          "precision": 0.43103448275862066,
+          "recall": 0.4132231404958678,
+          "f1": 0.4219409282700422
+        },
+        "rouge2": {
+          "precision": 0.20869565217391303,
+          "recall": 0.2,
+          "f1": 0.2042553191489362
+        },
+        "rougeL": {
+          "precision": 0.20689655172413793,
+          "recall": 0.19834710743801653,
+          "f1": 0.20253164556962028
+        }
+      }
+    },
+    {
+      "article_id": "8355297",
+      "title": "Mantan Sudah Punya Pacar Baru? Ini 4 Cara agar Cepat Move On",
+      "source_url": "https://kesehatan.liputan6.com/relationship/read/8355297/mantan-sudah-punya-pacar-baru-ini-4-cara-agar-cepat-move-on",
+      "annotation_status": "pending",
+      "system_sentence_count": 9,
+      "reference_sentence_count": 5,
+      "scores": {
+        "rouge1": {
+          "precision": 0.3467741935483871,
+          "recall": 0.38738738738738737,
+          "f1": 0.36595744680851067
+        },
+        "rouge2": {
+          "precision": 0.08943089430894309,
+          "recall": 0.1,
+          "f1": 0.09442060085836909
+        },
+        "rougeL": {
+          "precision": 0.12903225806451613,
+          "recall": 0.14414414414414414,
+          "f1": 0.13617021276595748
+        }
+      }
+    }
+  ],
+  "unannotated_articles": [
+    {
+      "article_id": "8354116",
+      "title": "Dokter Ungkap Tantangan Utama Penanganan Kanker",
+      "source_url": "https://kesehatan.liputan6.com/info-sehat/read/8354116/dokter-ungkap-tantangan-utama-penanganan-kanker",
+      "annotation_status": "pending",
+      "system_sentence_count": 4,
+      "reference_sentence_count": 0,
+      "note": "Menunggu pengisian Human Reference Summary oleh anotator."
+    }
+  ],
+  "macro_average": {
+    "rouge1": {
+      "precision": 0.3877585007600538,
+      "recall": 0.46389965433200225,
+      "f1": 0.41485614154435096
+    },
+    "rouge2": {
+      "precision": 0.14378185450574804,
+      "recall": 0.1744881443186528,
+      "f1": 0.1548069690441343
+    },
+    "rougeL": {
+      "precision": 0.18239315938210937,
+      "recall": 0.21829411205735494,
+      "f1": 0.1949563827092135
+    }
+  }
+}

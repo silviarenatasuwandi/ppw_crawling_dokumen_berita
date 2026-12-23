@@ -1,0 +1,4 @@
+metric,precision,recall,f1,evaluation_status,article_count
+rouge1,0.0,0.0,0.0,provisional,0
+rouge2,0.0,0.0,0.0,provisional,0
+rougeL,0.0,0.0,0.0,provisional,0

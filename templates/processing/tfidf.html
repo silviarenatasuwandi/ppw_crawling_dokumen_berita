@@ -1,0 +1,196 @@
+{% extends "base.html" %}
+{% from "_macros.html" import icon, article_picker %}
+
+{% block content %}
+{% if error %}
+<div class="alert alert-error" role="alert">{{ icon('info', 18) }}<span>{{ error }}</span></div>
+{% endif %}
+
+<section class="page-intro">
+  <div>
+    <p class="page-kicker">Tahap 3 Pipeline</p>
+    <h2 class="page-title">Pembobotan Kata TF-IDF</h2>
+    <p class="page-desc">Lihat representasi vektor setiap kalimat berdasarkan Term Frequency–Inverse Document Frequency yang dihitung terpisah untuk masing-masing artikel.</p>
+  </div>
+  {% if statistics %}
+  <div class="page-intro-actions">
+    <span class="count-pill">{{ icon('tfidf', 16) }} {{ statistics.total_sentences or 0 }} Kalimat</span>
+    <span class="count-pill">{{ icon('spark', 16) }} {{ statistics.total_non_zero_features | format_angka }} Fitur Non-Zero</span>
+  </div>
+  {% endif %}
+</section>
+
+<section class="card article-picker-card">
+  {{ article_picker(articles, 'processing.tfidf_view', selected_article, 'Pilih artikel untuk melihat vektor TF-IDF') }}
+  {% if statistics %}
+  <div class="picker-summary">
+    <span>{{ icon('articles', 15) }} <strong>{{ statistics.articles_processed or 0 }}</strong> artikel divectorisasi</span>
+    <span>{{ icon('check', 15) }} <strong>{{ statistics.non_empty_vectors or 0 }}</strong> vektor tidak kosong</span>
+    <span>{{ icon('info', 15) }} <strong>{{ statistics.empty_vectors or 0 }}</strong> vektor kosong</span>
+    <span>{{ icon('layers', 15) }} Rata-rata <strong>{{ statistics.average_non_zero_per_sentence or 0 }}</strong> fitur/kalimat</span>
+  </div>
+  {% endif %}
+</section>
+
+{% if selected_article %}
+<section class="stats-grid stats-grid--four">
+  <article class="stat-card">
+    <div class="stat-card-top">
+      <span class="stat-label">Ukuran Vocabulary</span>
+      <span class="stat-icon">{{ icon('articles', 18) }}</span>
+    </div>
+    <div class="stat-value">{{ selected_article.vocabulary_size }}</div>
+    <div class="stat-note">Kata unik hasil stemming artikel ini</div>
+  </article>
+  <article class="stat-card">
+    <div class="stat-card-top">
+      <span class="stat-label">Dimensi Vektor</span>
+      <span class="stat-icon">{{ icon('tfidf', 18) }}</span>
+    </div>
+    <div class="stat-value">{{ selected_article.vector_dimension }}</div>
+    <div class="stat-note">Panjang vektor TF-IDF per kalimat</div>
+  </article>
+  <article class="stat-card">
+    <div class="stat-card-top">
+      <span class="stat-label">Total Fitur Non-Zero</span>
+      <span class="stat-icon">{{ icon('spark', 18) }}</span>
+    </div>
+    <div class="stat-value">{{ selected_article.total_non_zero_features | format_angka }}</div>
+    <div class="stat-note">Akumulasi seluruh kalimat artikel</div>
+  </article>
+  <article class="stat-card">
+    <div class="stat-card-top">
+      <span class="stat-label">Vektor Kosong</span>
+      <span class="stat-icon">{{ icon('info', 18) }}</span>
+    </div>
+    <div class="stat-value">{{ selected_article.empty_vector_count }}</div>
+    <div class="stat-note">Kalimat tanpa kata tersisa setelah preprocessing</div>
+  </article>
+</section>
+
+<div class="grid-2 tfidf-grid">
+  <section class="card">
+    <div class="card-header">
+      <div>
+        <p class="card-kicker">Contoh Term &amp; Bobot</p>
+        <h2 class="card-title">Top 20 Kata Berdasarkan Akumulasi TF-IDF</h2>
+      </div>
+      <span class="badge badge-primary">Artikel {{ selected_article.article_id }}</span>
+    </div>
+    <div class="table-wrap">
+      <table class="table-compact">
+        <thead>
+          <tr>
+            <th class="num">#</th>
+            <th>Kata Dasar</th>
+            <th class="num">DF (Kalimat)</th>
+            <th class="num">IDF</th>
+            <th class="num">Akumulasi TF-IDF</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for term in top_terms %}
+          <tr>
+            <td class="num">{{ loop.index }}</td>
+            <td><span class="term-chip">{{ term.term }}</span></td>
+            <td class="num">{{ term.sentence_freq }}</td>
+            <td class="num">{{ "%.4f"|format(term.idf) }}</td>
+            <td class="num"><strong>{{ "%.4f"|format(term.total_tfidf) }}</strong></td>
+          </tr>
+          {% else %}
+          <tr><td colspan="5">Belum ada term dengan bobot non-zero.</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card formula-card">
+    <div class="card-header">
+      <div>
+        <p class="card-kicker">Konfigurasi</p>
+        <h2 class="card-title">Formula Pembobotan TF-IDF</h2>
+      </div>
+      <span class="badge badge-neutral">{{ config_info.method or 'TF-IDF' }}</span>
+    </div>
+    <dl class="formula-list">
+      <div>
+        <dt>Term Frequency</dt>
+        <dd><code>{{ config_info.tf_formula or '-' }}</code></dd>
+      </div>
+      <div>
+        <dt>Inverse Document Frequency</dt>
+        <dd><code>{{ config_info.idf_formula or '-' }}</code></dd>
+      </div>
+      <div>
+        <dt>Bobot TF-IDF</dt>
+        <dd><code>{{ config_info.tfidf_formula or '-' }}</code></dd>
+      </div>
+      <div>
+        <dt>Normalisasi</dt>
+        <dd><code>{{ config_info.normalization or '-' }}</code></dd>
+      </div>
+      <div>
+        <dt>Sumber Token</dt>
+        <dd><code>{{ config_info.token_source or '-' }}</code></dd>
+      </div>
+    </dl>
+    <div class="info-callout">
+      {{ icon('info', 17) }}
+      <p>Perhitungan TF-IDF dilakukan per artikel. IDF setiap kata dihitung dari jumlah kalimat dalam artikel yang sama, bukan dari seluruh korpus.</p>
+    </div>
+  </section>
+</div>
+
+<section class="card">
+  <div class="card-header">
+    <div>
+      <p class="card-kicker">Daftar Kalimat</p>
+      <h2 class="card-title">Fitur TF-IDF per Kalimat ({{ selected_article.sentence_count }} Kalimat)</h2>
+    </div>
+    <span class="badge badge-neutral">Menampilkan hingga 6 fitur non-zero teratas</span>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th class="num">Index</th>
+          <th>Kalimat Asli</th>
+          <th class="num">L2 Norm</th>
+          <th>Contoh Term &amp; Bobot TF-IDF</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for sentence in selected_article.sentences %}
+        <tr>
+          <td class="num"><span class="index-pill">S{{ sentence.sentence_index }}</span></td>
+          <td>{{ sentence.original_sentence }}</td>
+          <td class="num">{{ "%.6f"|format(sentence.vector_norm) }}</td>
+          <td>
+            {% if sentence.non_zero_features %}
+            <div class="token-list token-list--inline">
+              {% for feature in sentence.non_zero_features[:6] %}
+              <span class="token-chip token-chip--small">{{ feature.term }}: {{ "%.4f"|format(feature.tfidf) }}</span>
+              {% endfor %}
+            </div>
+            {% if sentence.non_zero_features | length > 6 %}
+            <span class="panel-note">+{{ (sentence.non_zero_features | length) - 6 }} fitur lain</span>
+            {% endif %}
+            {% else %}
+            <span class="badge badge-warning">Vektor nol</span>
+            {% endif %}
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% elif not error %}
+<section class="card empty-state">
+  <div class="empty-icon">{{ icon('tfidf', 26) }}</div>
+  <h3>Belum ada data TF-IDF</h3>
+  <p>Artefak vektor TF-IDF belum tersedia untuk ditampilkan.</p>
+</section>
+{% endif %}
+{% endblock %}
